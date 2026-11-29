@@ -1,6 +1,6 @@
 {
  "site": "https://realtorvini.com",
- "generated": "2026-11-28T10:57:42Z",
+ "generated": "2026-11-29T11:04:40Z",
  "files": [
   {
    "path": "404.html",
@@ -34,13 +34,13 @@
   },
   {
    "path": "blog/daily/feed.xml",
-   "size": 9589,
-   "sha1": "07309f82b2e604a7f0c59d7c330fb0af29060b15"
+   "size": 10165,
+   "sha1": "99c879943b2deb5de620714a8f5058cc7a425bad"
   },
   {
    "path": "blog/daily/index.html",
-   "size": 22179,
-   "sha1": "1ea3ec90e1cf5b1c11b77b22b00301d8a12bf928"
+   "size": 23061,
+   "sha1": "b32ba9080e02d5aab43e8c13999c785418007703"
   },
   {
    "path": "blog/daily/miami-real-estate-news-november-11-2026.html",
@@ -118,19 +118,24 @@
    "sha1": "90b5509033610214ae2b306efce3da22d20d75c9"
   },
   {
+   "path": "blog/daily/miami-real-estate-news-november-29-2026.html",
+   "size": 26749,
+   "sha1": "c4fe2ae25200cfd83b54c32b53c07d8361f20c9d"
+  },
+  {
    "path": "blog/daily/miami-real-estate-news-october-29-2026.html",
    "size": 22624,
    "sha1": "9ff2fd78c40d44e1b49046804b47d68b3fbbe647"
   },
   {
    "path": "blog/daily/posts.json",
-   "size": 7413,
-   "sha1": "3eacb2896fc64618602bded452775c778582d608"
+   "size": 7877,
+   "sha1": "048b9b15ba352ed0dd0d71b322275c1203c54c06"
   },
   {
    "path": "blog/index.html",
-   "size": 10120,
-   "sha1": "45df717bf222f4d35bb9114d167bf864fe4bc923"
+   "size": 10129,
+   "sha1": "42bd6c8e0bc6b204ebe80da5b4b1efc068aa8388"
   },
   {
    "path": "buy.html",
@@ -256,6 +261,11 @@
    "path": "images/daily/2026-11-28.jpg",
    "size": 89225,
    "sha1": "ed310c5a59f544e8e92fb2ff5b2b10569ed2d311"
+  },
+  {
+   "path": "images/daily/2026-11-29.jpg",
+   "size": 92511,
+   "sha1": "57671474d6a4031a8c40eb5a7948019f32f0ff62"
   },
   {
    "path": "images/daily/pt-2026-11-11.jpg",
@@ -900,7 +910,7 @@
   {
    "path": "pt/mercado/index.html",
    "size": 10179,
-   "sha1": "7a364aaf6a522e93fc8e8f7833cec8091bd4824a"
+   "sha1": "0ae3c0277c870cfdda8d9c327bf8926c89f82aee"
   },
   {
    "path": "pt/mercado/mercado-imobiliario-miami-semana-11-de-novembro-de-2026.html",
@@ -934,8 +944,8 @@
   },
   {
    "path": "sitemap.xml",
-   "size": 20752,
-   "sha1": "be330838937d9e0cca941a9e93e8f2b0cb91155a"
+   "size": 19898,
+   "sha1": "0521b35a5bd8a58cd360e786aef082ec6bcae507"
   },
   {
    "path": "thank-you.html",
