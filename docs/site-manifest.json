@@ -1,6 +1,6 @@
 {
  "site": "https://realtorvini.com",
- "generated": "2026-11-29T11:04:40Z",
+ "generated": "2026-11-30T11:17:44Z",
  "files": [
   {
    "path": "404.html",
@@ -34,13 +34,13 @@
   },
   {
    "path": "blog/daily/feed.xml",
-   "size": 10165,
-   "sha1": "99c879943b2deb5de620714a8f5058cc7a425bad"
+   "size": 10740,
+   "sha1": "a562d8e58e3e51dc1d94aac83fced2ec26792524"
   },
   {
    "path": "blog/daily/index.html",
-   "size": 23061,
-   "sha1": "b32ba9080e02d5aab43e8c13999c785418007703"
+   "size": 23942,
+   "sha1": "7d29e35b7732cc8796d3417478dd343b1f89e36b"
   },
   {
    "path": "blog/daily/miami-real-estate-news-november-11-2026.html",
@@ -123,19 +123,24 @@
    "sha1": "c4fe2ae25200cfd83b54c32b53c07d8361f20c9d"
   },
   {
+   "path": "blog/daily/miami-real-estate-news-november-30-2026.html",
+   "size": 25577,
+   "sha1": "da5ae939801a2079c20a5e1a253d51d1be75568d"
+  },
+  {
    "path": "blog/daily/miami-real-estate-news-october-29-2026.html",
    "size": 22624,
    "sha1": "9ff2fd78c40d44e1b49046804b47d68b3fbbe647"
   },
   {
    "path": "blog/daily/posts.json",
-   "size": 7877,
-   "sha1": "048b9b15ba352ed0dd0d71b322275c1203c54c06"
+   "size": 8340,
+   "sha1": "650216a4d7ce44dfd001b03e0b98481c2b7084e7"
   },
   {
    "path": "blog/index.html",
-   "size": 10129,
-   "sha1": "42bd6c8e0bc6b204ebe80da5b4b1efc068aa8388"
+   "size": 10122,
+   "sha1": "d77e9fc38db87c1c1688e72561a347bf4dbc0977"
   },
   {
    "path": "buy.html",
@@ -155,7 +160,7 @@
   {
    "path": "data/market.json",
    "size": 89,
-   "sha1": "2547ebb12ba1b6a46d4fb3ba709b6594b36eddea"
+   "sha1": "eca251e68a1d5333c5ab2563032a24e74895f7d2"
   },
   {
    "path": "es/index.html",
@@ -268,6 +273,11 @@
    "sha1": "57671474d6a4031a8c40eb5a7948019f32f0ff62"
   },
   {
+   "path": "images/daily/2026-11-30.jpg",
+   "size": 88076,
+   "sha1": "0ec205000bedbebc989917fb60c8732faec58599"
+  },
+  {
    "path": "images/daily/pt-2026-11-11.jpg",
    "size": 84149,
    "sha1": "bbe5796be3b7b9871faf4bbc1a093c5fe56cc054"
@@ -281,6 +291,11 @@
    "path": "images/daily/pt-2026-11-20.jpg",
    "size": 83887,
    "sha1": "70dfaaaf77b1aeea07f20a21bb90f9df241aaf96"
+  },
+  {
+   "path": "images/daily/pt-2026-11-30.jpg",
+   "size": 90933,
+   "sha1": "f3032d43b945fdfeb2e4bfeeed6b28b93f03b4bf"
   },
   {
    "path": "images/favicon.svg",
@@ -384,8 +399,8 @@
   },
   {
    "path": "journal/articles.json",
-   "size": 2443,
-   "sha1": "af387bf2003fd759f8cdacbfbed7354a4f798fcb"
+   "size": 2938,
+   "sha1": "8b6bac5b1472a1da71a8bda3f1d369f240e9e995"
   },
   {
    "path": "journal/buying-a-home-in-miami-during-the-holidays.html",
@@ -404,13 +419,18 @@
   },
   {
    "path": "journal/index.html",
-   "size": 10634,
-   "sha1": "1f9adaec1309fe2b26b5510345bc5b6d8382e541"
+   "size": 11338,
+   "sha1": "01d17f9a10ad5e86bf669316e214530b8049e786"
   },
   {
    "path": "journal/kendall-real-estate-guide-2026.html",
    "size": 17896,
    "sha1": "90b4763cee138d76f3921c8df80361d0d1494e36"
+  },
+  {
+   "path": "journal/what-d1-soccer-taught-me-about-negotiating.html",
+   "size": 17500,
+   "sha1": "b0650c06ce0c494effc4616344d585bb7dfecda3"
   },
   {
    "path": "journal/why-so-many-brazilians-call-miami-home.html",
@@ -673,6 +693,16 @@
    "sha1": "e64d07aab249abb61871d470ff8a5d52b947897f"
   },
   {
+   "path": "post-pt.json",
+   "size": 9605,
+   "sha1": "5ade978fcaa72d81f2698a3ed19446ef0bc4f370"
+  },
+  {
+   "path": "post.json",
+   "size": 10533,
+   "sha1": "c251e6bc9d34947731ea350381467e6a5d2dad80"
+  },
+  {
    "path": "pt/bairros/aventura/index.html",
    "size": 13420,
    "sha1": "edac8f042418c4fc6df113da3074bcbf5ed26651"
@@ -909,8 +939,8 @@
   },
   {
    "path": "pt/mercado/index.html",
-   "size": 10179,
-   "sha1": "0ae3c0277c870cfdda8d9c327bf8926c89f82aee"
+   "size": 11130,
+   "sha1": "89899c808ee78a7808df4eba6c5a1e60a529dc6d"
   },
   {
    "path": "pt/mercado/mercado-imobiliario-miami-semana-11-de-novembro-de-2026.html",
@@ -928,9 +958,14 @@
    "sha1": "13af7e27e62d9c9c3d76dc0f5ff551f95f496cc1"
   },
   {
+   "path": "pt/mercado/mercado-imobiliario-miami-semana-30-de-novembro-de-2026.html",
+   "size": 24499,
+   "sha1": "6be3d3599bdc12172b81b8a93b4c435bd6f636a1"
+  },
+  {
    "path": "pt/mercado/posts.json",
-   "size": 1512,
-   "sha1": "24d016c8f4ab47c985b813cc968fecd7adbb1ab0"
+   "size": 2036,
+   "sha1": "f099d84150f91da2bbbc8ac8bbfd16acabda8ad8"
   },
   {
    "path": "robots.txt",
@@ -944,8 +979,8 @@
   },
   {
    "path": "sitemap.xml",
-   "size": 19898,
-   "sha1": "0521b35a5bd8a58cd360e786aef082ec6bcae507"
+   "size": 20612,
+   "sha1": "918344274490a0bf7f469b26585e7db7115a2fef"
   },
   {
    "path": "thank-you.html",

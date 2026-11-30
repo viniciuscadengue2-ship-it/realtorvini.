@@ -1,0 +1,87 @@
+{
+  "date": "2026-11-30",
+  "headline": "EDITION Edgewater Demolition Underway as 649-Foot Tower Breaks a Yearslong Stalemate",
+  "description": "Two Roads starts work on a 649-foot EDITION Residences tower in Edgewater; a $54M Kendall deal; and Campbell Soup's widow lists a $170M Miami Beach estate.",
+  "intro": "November ends with motion on three fronts: a court-stalled luxury tower in Edgewater finally breaking ground, a Kendall apartment complex changing hands in one of the suburb's bigger multifamily deals of the year, and a trophy estate tied to one of corporate America's most recognizable brands entering the Miami Beach market at $170 million.",
+  "snapshot": [
+    {"value": "649 ft", "label": "EDITION tower height", "note": "Two Roads Development, Edgewater"},
+    {"value": "$54M", "label": "Kendall apartment sale", "note": "267 units, Ralgo Group acquires"},
+    {"value": "$170M", "label": "Miami Beach asking price", "note": "Campbell Soup chairman's estate"},
+    {"value": "7.21%", "label": "30-year mortgage rate", "note": "Freddie Mac, Nov. 25"},
+    {"value": "Dec. 4", "label": "Next major signal", "note": "November jobs report, ahead of Dec. Fed meeting"}
+  ],
+  "stories": [
+    {
+      "tag": "Luxury Development · Edgewater",
+      "headline": "Two Roads Breaks Ground on 649-Foot EDITION Residences After Settling Biscayne 21 Dispute",
+      "body": [
+        "Two Roads Development has started demolition work on the site of its long-delayed EDITION Residences tower in Miami's Edgewater neighborhood — a 649-foot project that spent years tangled in litigation before a September 2026 settlement with Biscayne 21 condo owners cleared the path. Multi-Housing News reported the developer is now actively working the site after the standoff that began when Two Roads first launched sales on the branded project in 2022.",
+        "The settlement resolved a dispute with the remaining Biscayne 21 residents who had resisted termination of their condo association, blocking demolition of the existing waterfront complex. EDITION Residences carries the brand of the EDITION luxury hotel group and is positioned as an ultra-luxury offering fronting Biscayne Bay in one of Miami's most active development corridors."
+      ],
+      "take": "This is a project buyers put deposits on years ago. Getting the site cleared finally turns a paper contract into a construction timeline. Edgewater has absorbed considerable luxury product — buyers will watch absorption rates closely as the new units eventually come to market.",
+      "sources": [
+        {"name": "Multi-Housing News", "url": "https://www.multihousingnews.com/?p=1005108899"},
+        {"name": "Florida YIMBY", "url": "https://floridayimby.com/?p=41852"}
+      ]
+    },
+    {
+      "tag": "Multifamily · Kendall",
+      "headline": "Ralgo Group Pays $54M for 267-Unit Kendall Apartment Complex",
+      "body": [
+        "A 267-unit apartment complex in Kendall has traded for approximately $54 million, with Ralgo Group of Miami acquiring the property from Merco Group and owner Belinda Meruelo. Commercial Observer reported the deal as one of the larger suburban apartment sales in Miami-Dade this year, reflecting continued investor appetite for Kendall's dense residential base.",
+        "Kendall has drawn steady multifamily capital in 2026 as buyers find per-unit prices well below those in Brickell, Edgewater, and Coconut Grove while still accessing strong tenant demand from South Miami-Dade residents who prefer suburban living. At roughly $202,000 per unit implied by the sale, the deal lands in line with where suburban Miami-Dade multifamily trades today."
+      ],
+      "take": "Kendall rarely makes national headlines, but this deal illustrates something buyers and sellers both need to understand: suburban Miami-Dade is no longer priced at a deep discount. Per-unit values have climbed steadily, and the gap between Kendall and inner-ring neighborhoods has narrowed considerably since 2022.",
+      "sources": [
+        {"name": "Commercial Observer", "url": "https://commercialobserver.com/?p=586212"}
+      ]
+    },
+    {
+      "tag": "Ultra-Luxury · Miami Beach",
+      "headline": "Campbell Soup Chairman's Estate Hits Market at $170M, Among the Highest Residential Asks in Florida History",
+      "body": [
+        "The widow of George Sherman, the late chairman of Campbell Soup, has listed a Miami Beach estate at $170 million. Robb Report confirmed the listing, which immediately positions the property among the most expensive residential offerings in Florida history and continues the trend of ultra-luxury sellers testing nine-figure prices in Miami-Dade.",
+        "Celebrity Net Worth noted the sale would rank among the most significant luxury residential transactions in the country if it closes anywhere near the asking price, placing it alongside a handful of high-profile deals that have redefined expectations for Miami Beach's top-of-market in recent years."
+      ],
+      "take": "A $170 million ask in Miami Beach is a statement about where sellers think the ceiling is — or whether one exists at all. The ultra-luxury buyer pool for a property at this price is small and global. If this closes near ask, it will anchor expectations for the next wave of trophy listings.",
+      "sources": [
+        {"name": "Robb Report", "url": "https://robbreport.com/shelter/celebrity-homes/george-sherman-house-florida-miami-beach-1238844775/"},
+        {"name": "Celebrity Net Worth", "url": "https://www.celebritynetworth.com/articles/celebrity-homes/the-widow-of-campbell-soups-former-chairman-just-listed-their-miami-beach-mansion-for-170-million/"}
+      ]
+    },
+    {
+      "tag": "Mortgage Rates · December Outlook",
+      "headline": "Freddie Mac Puts 30-Year Rate at 7.21% as Buyers Head Into a Quiet December",
+      "body": [
+        "Freddie Mac's November 25 Primary Mortgage Market Survey put the 30-year fixed rate at 7.21%, a slight dip from the prior week. Globe Newswire reported the number on November 25, with multiple rate-tracking sources confirming the reading as buyers and sellers reset expectations heading into what is traditionally Miami's slower season.",
+        "The December 4 jobs report will be the first major economic signal of the month, followed by the December 9 Federal Reserve meeting. Neither is expected to produce a dramatic rate move, but weaker-than-expected jobs data could nudge rates modestly lower — bringing the 30-year closer to the 7% threshold that many buyers cite as a trigger for restarting their home search."
+      ],
+      "take": "7.21% is not the rate buyers hoped for a year ago, but it has held relatively stable since summer. In Miami, December buyers face less competition and often find sellers more willing to negotiate on price and terms. The ones who move this month frequently get better deals than they would in February, even at the same rate.",
+      "sources": [
+        {"name": "Globe Newswire", "url": "https://www.globenewswire.com/news-release/2026/11/25/3410486/0/en/mortgage-rates-dip-to-7-21.html"},
+        {"name": "Norada Real Estate", "url": "https://www.noradarealestate.com/blog/mortgage-rates-drop-7-21-percent-giving-buyers-fresh-relief-ahead-december/"}
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is now a good time to buy a home in Miami with rates at 7.21%?",
+      "a": "Whether it makes sense depends more on your personal situation than the rate alone. At 7.21%, monthly payments on a $600,000 mortgage run roughly $4,100. If you plan to hold for five-plus years, historical data shows waiting for rates to fall while prices climb often costs more than buying now. December specifically tends to bring fewer competing buyers and more motivated sellers in Miami — a combination that can offset a higher rate through better purchase terms."
+    },
+    {
+      "q": "What is the EDITION Residences project and when will it be delivered?",
+      "a": "EDITION Residences is a luxury branded condo tower being developed by Two Roads Development in Miami's Edgewater neighborhood, rising 649 feet along Biscayne Bay. Sales launched in 2022 and construction was held up by litigation with Biscayne 21, the existing condo building on the same site. That dispute settled in September 2026 and demolition is now underway. For a tower of this scale, delivery is typically four to five years from the start of work — suggesting 2030 or 2031 as a realistic completion window."
+    },
+    {
+      "q": "Why is Kendall attracting multifamily investment in 2026?",
+      "a": "Kendall offers investors per-unit prices well below inner-ring Miami-Dade neighborhoods like Brickell or Coconut Grove, combined with strong tenant demand from South Miami-Dade residents who value suburban layouts, good schools, and highway access. As cap rates compressed in core markets, investors moved outward — and Kendall's size, stability, and tenant base have made it one of the more reliable suburban multifamily submarkets in the county."
+    }
+  ],
+  "bottomline": "November closed with South Florida's real estate market demonstrating range: ground broke on a tower that buyers have been waiting on since 2022, Kendall logged another eight-figure multifamily transaction, and the ultra-luxury segment tested a price few properties anywhere in Florida have ever asked. The rate picture heading into December is stable but uninspiring at 7.21%. The buyers most likely to benefit this month are the ones who stop waiting for a signal that is unlikely to arrive before year-end.",
+  "pt_summary": [
+    "O mercado imobiliário de Miami encerrou novembro com movimento em três frentes: a Two Roads Development iniciou a demolição do terreno onde será erguida a torre EDITION Residences, em Edgewater — projeto de 649 pés bloqueado por disputas judiciais desde 2022. No Kendall, um complexo de 267 apartamentos foi vendido por cerca de US$ 54 milhões. E em Miami Beach, a viúva de George Sherman, ex-presidente da Campbell Soup, colocou à venda um imóvel por US$ 170 milhões.",
+    "Na frente de juros, o Freddie Mac registrou 7,21% ao ano para financiamentos de 30 anos na semana de 25 de novembro. Para brasileiros pensando em comprar em Miami: dezembro tende a ter menos concorrência de outros compradores e vendedores mais dispostos a negociar. É uma das janelas mais favoráveis do ano para quem já sabe o que procura e tem o financiamento encaminhado."
+  ],
+  "rate30": 7.21,
+  "rate_date": "2026-11-25"
+}
