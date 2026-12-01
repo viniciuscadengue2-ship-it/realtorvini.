@@ -1,6 +1,6 @@
 {
  "site": "https://realtorvini.com",
- "generated": "2026-12-01T20:01:55Z",
+ "generated": "2026-12-01T20:15:36Z",
  "files": [
   {
    "path": "404.html",
@@ -329,13 +329,13 @@
   },
   {
    "path": "images/hero-video-wide.mp4",
-   "size": 3657468,
-   "sha1": "0871d138f738de2e916bdddfd0a63a9312f6ccd1"
+   "size": 1681801,
+   "sha1": "f76b158be796fb697d83e9c0bde18c97c194b8c0"
   },
   {
    "path": "images/hero-video.mp4",
-   "size": 3239923,
-   "sha1": "5dfc8ca39d68a2d98a4cd9e7046c93e45dde08e0"
+   "size": 1326680,
+   "sha1": "bbc6ba42597d69e0d6ffaa02d0c7adb95704f021"
   },
   {
    "path": "images/og-cover-es.jpg",
@@ -359,8 +359,8 @@
   },
   {
    "path": "images/rsg-logo.svg",
-   "size": 208549,
-   "sha1": "ec82199940344c04399b1d296ade1e796303e705"
+   "size": 20221,
+   "sha1": "3bbb85b1b93208d97de13c59aa0c9881896635a3"
   },
   {
    "path": "images/team/brickell.jpg",
@@ -369,8 +369,8 @@
   },
   {
    "path": "images/team/coconut-grove-waterfront.jpg",
-   "size": 631126,
-   "sha1": "c2baa2998d86bd79b64aa71e234c4ec0801636ae"
+   "size": 357879,
+   "sha1": "1592e5e9239cbfabfc917887d106812351ce5615"
   },
   {
    "path": "images/team/coconut-grove.jpg",
@@ -399,8 +399,8 @@
   },
   {
    "path": "images/vinicius-headshot.jpg",
-   "size": 361529,
-   "sha1": "d23bc9b2d23674128cb61a990cacceffec791186"
+   "size": 90308,
+   "sha1": "15065a89dc54c7ef4f0754b47656166af7772074"
   },
   {
    "path": "imoveis/index.html",
