@@ -1,6 +1,6 @@
 {
  "site": "https://realtorvini.com",
- "generated": "2026-12-01T20:34:00Z",
+ "generated": "2026-12-01T20:38:13Z",
  "files": [
   {
    "path": "404.html",
@@ -149,8 +149,8 @@
   },
   {
    "path": "brazilian-realtor-miami.html",
-   "size": 22061,
-   "sha1": "515b8ecf6cd9227eab3395ef6af07f2445e7b425"
+   "size": 22528,
+   "sha1": "1f2413bac750675145e48b9f9f1d701e8d802634"
   },
   {
    "path": "buy.html",
@@ -629,8 +629,13 @@
   },
   {
    "path": "journal/articles.json",
-   "size": 2938,
-   "sha1": "8b6bac5b1472a1da71a8bda3f1d369f240e9e995"
+   "size": 4361,
+   "sha1": "a5afe5f941d26b30f2f65c0a8f34a9d10c2de1a5"
+  },
+  {
+   "path": "journal/best-neighborhoods-miami-brazilian-families.html",
+   "size": 20426,
+   "sha1": "0ec4e37929619ac91c87af28b03d34f9ca8eceb1"
   },
   {
    "path": "journal/buying-a-home-in-miami-during-the-holidays.html",
@@ -649,13 +654,23 @@
   },
   {
    "path": "journal/index.html",
-   "size": 11718,
-   "sha1": "a005c8228bc1b16683e9d2bcaf4a37aa651c9c15"
+   "size": 13782,
+   "sha1": "2af4eba8845fc5a8ed92bc55f03c643457167d51"
+  },
+  {
+   "path": "journal/investing-in-miami-real-estate-brazilian-investors.html",
+   "size": 23009,
+   "sha1": "11bd7ebe6d6e3ec693c703fa25eb9365fc80d996"
   },
   {
    "path": "journal/kendall-real-estate-guide-2026.html",
    "size": 17943,
    "sha1": "0b20be8980531b7816c2b8742cb1e905d7b3e305"
+  },
+  {
+   "path": "journal/relocating-to-miami-from-brazil.html",
+   "size": 21919,
+   "sha1": "23737a55501a30a5475af19884f3f7f407476f43"
   },
   {
    "path": "journal/what-d1-soccer-taught-me-about-negotiating.html",
@@ -694,8 +709,8 @@
   },
   {
    "path": "llms.txt",
-   "size": 4948,
-   "sha1": "a99e1dc3e56cd6b0fd833b5481edd1d9e0d5791c"
+   "size": 5510,
+   "sha1": "500c10c1737cd287b4f931bd405611bc19e57716"
   },
   {
    "path": "mortgage-calculator/index.html",
@@ -921,6 +936,21 @@
    "path": "portugues/index.html",
    "size": 368,
    "sha1": "e64d07aab249abb61871d470ff8a5d52b947897f"
+  },
+  {
+   "path": "pt/artigos/investir-em-imoveis-em-miami-brasileiros.html",
+   "size": 22337,
+   "sha1": "8a934f4da527f386d35ea05789f96b72985a91d7"
+  },
+  {
+   "path": "pt/artigos/melhores-bairros-miami-familias-brasileiras.html",
+   "size": 20009,
+   "sha1": "ffc1e6cb291cb14be895fb9310f86cc3e02042a3"
+  },
+  {
+   "path": "pt/artigos/mudar-para-miami-do-brasil.html",
+   "size": 21966,
+   "sha1": "59f022e1a7f514354fea74eaa95a76d6bed0360e"
   },
   {
    "path": "pt/bairros/aventura/index.html",
@@ -1154,8 +1184,8 @@
   },
   {
    "path": "pt/index.html",
-   "size": 23667,
-   "sha1": "6e8d757cbab080aa74419524b64f7a3eb52d66e6"
+   "size": 24069,
+   "sha1": "7e10f4b995f20bbb19ce5a9dfa5449ec929497fd"
   },
   {
    "path": "pt/mercado/index.html",
@@ -1199,8 +1229,8 @@
   },
   {
    "path": "sitemap.xml",
-   "size": 28597,
-   "sha1": "61e10342a91445deb378e768e977dd88162e3323"
+   "size": 29691,
+   "sha1": "293d3d9d1d6ce50eaebc9c08db2fe6bc15428eff"
   },
   {
    "path": "thank-you.html",

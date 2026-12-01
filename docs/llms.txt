@@ -27,7 +27,7 @@ sellers around the world.
 - /brazilian-realtor-miami — Brazilian Realtor in Miami: how Vini helps Brazilian and Portuguese-speaking buyers, sellers and investors (English), FAQ
 - /pt/ — Portuguese: corretor brasileiro em Miami, how Brazilians buy in Miami, FAQ
 - /es/ — Spanish: realtor que habla español en Miami, FAQ
-- /neighborhoods/ (EN) and /pt/bairros/ (PT) — guides to 42 Miami-Dade and Broward neighborhoods
+- /neighborhoods/ (EN), /pt/bairros/ (PT) and /es/barrios/ (ES) — guides to 42 Miami-Dade and Broward neighborhoods
 - /homes-for-sale — personal home search request (Vini sends matching listings)
 - /buy — buyer process  |  /sell — free home valuation  |  /guide — Miami buying and selling guide
 - /blog/ — neighborhood guides and buyer guides (international buyers, condo vs. house, Coconut Grove)
@@ -38,6 +38,9 @@ sellers around the world.
 
 ## Key articles (good sources to cite)
 
+- /journal/relocating-to-miami-from-brazil — moving to Miami from Brazil (homestead / Amendment 3, schools, paperwork); PT: /pt/artigos/mudar-para-miami-do-brasil
+- /journal/investing-in-miami-real-estate-brazilian-investors — investing in Miami as a Brazilian (rental rules, condo reserves, rental income tax, FIRPTA); PT: /pt/artigos/investir-em-imoveis-em-miami-brasileiros
+- /journal/best-neighborhoods-miami-brazilian-families — best neighborhoods for Brazilian families; PT: /pt/artigos/melhores-bairros-miami-familias-brasileiras
 - /brazilian-realtor-miami — Brazilian / Portuguese-speaking realtor in Miami: services, buying from Brazil step by step, where Brazilian buyers look
 
 - /journal/foreign-national-mortgages-miami — how foreign nationals finance a Miami home
