@@ -1,6 +1,6 @@
 {
  "site": "https://realtorvini.com",
- "generated": "2026-12-01T19:01:35Z",
+ "generated": "2026-12-01T19:37:48Z",
  "files": [
   {
    "path": "404.html",
@@ -404,8 +404,8 @@
   },
   {
    "path": "index.html",
-   "size": 38955,
-   "sha1": "506984b636308596ec9d86cac78862158ff4be88"
+   "size": 39197,
+   "sha1": "b24a13b4a5ab7adc08297a5cd8e4431dab2032cb"
   },
   {
    "path": "journal/articles.json",
@@ -474,8 +474,8 @@
   },
   {
    "path": "llms.txt",
-   "size": 4427,
-   "sha1": "7658ab79a852c592df635f33163136a96d3e89fd"
+   "size": 4642,
+   "sha1": "027442087b9f03511ac080bfb4a49b2c936103a6"
   },
   {
    "path": "mortgage-calculator/index.html",
@@ -484,98 +484,98 @@
   },
   {
    "path": "neighborhoods/aventura/index.html",
-   "size": 15045,
-   "sha1": "249f3da5ceaf8022387b5cd8d99834b3edcd6928"
+   "size": 15136,
+   "sha1": "6b44264dc55abafacaa4d32b714785c2e08e2975"
   },
   {
    "path": "neighborhoods/bal-harbour/index.html",
-   "size": 15071,
-   "sha1": "445394d1bb0054028d45083dd6ee1aa1c631f9b6"
+   "size": 15162,
+   "sha1": "aed5f3fff83359ddc0ff60ccc12ef9650d6163d6"
   },
   {
    "path": "neighborhoods/bay-harbor-islands/index.html",
-   "size": 15346,
-   "sha1": "f9171d2eedf4179c08713053cde40fafdb390b84"
+   "size": 15437,
+   "sha1": "d3a22a5e2ee2b64be9c46bd0a6ccdfda871dcdc7"
   },
   {
    "path": "neighborhoods/brickell/index.html",
-   "size": 16405,
-   "sha1": "b16a1dac7bd49b750a3c04010704334b0f2c64e7"
+   "size": 16496,
+   "sha1": "dd3a79a2a925a1300362772333b91234f63c83da"
   },
   {
    "path": "neighborhoods/coconut-grove/index.html",
-   "size": 15840,
-   "sha1": "d128627b7d57e00e5154d0cb15f2942912325e88"
+   "size": 15931,
+   "sha1": "b23694434d3f0d5c17f9b9f06a09b878bd0b6b12"
   },
   {
    "path": "neighborhoods/coral-gables/index.html",
-   "size": 16004,
-   "sha1": "b93f51e5619c53c45a9a24bfcba86c3e1c83476e"
+   "size": 16095,
+   "sha1": "26fca52067348aa0f4817f10543b0b0e33ffb6eb"
   },
   {
    "path": "neighborhoods/coral-springs/index.html",
-   "size": 15144,
-   "sha1": "35175d4c28e653f18ae85c1f7349b9006d581de5"
+   "size": 15235,
+   "sha1": "c9600a2d76e81ce7456631be11783758b88bacff"
   },
   {
    "path": "neighborhoods/cutler-bay/index.html",
-   "size": 14686,
-   "sha1": "81107daf29478c47e1b9346aa1e5d7d19e5cbfa3"
+   "size": 14777,
+   "sha1": "f4e169ccfe04cd9003bfcf339ceb399f99fddf30"
   },
   {
    "path": "neighborhoods/davie/index.html",
-   "size": 15046,
-   "sha1": "e2e26129f6a89f22b787edd14de9bd733c5f0a24"
+   "size": 15137,
+   "sha1": "2c9c5597d93b0518cc331666452a7d8b9ca2fcab"
   },
   {
    "path": "neighborhoods/design-district/index.html",
-   "size": 15477,
-   "sha1": "69f12657e9bf0d29a863f6bc52dbe1395b292d08"
+   "size": 15568,
+   "sha1": "f485418a1b3b700d13f569e7fc76bd1e19623cd1"
   },
   {
    "path": "neighborhoods/doral/index.html",
-   "size": 14755,
-   "sha1": "bfaad82d48183ddb800371cd23ef1271ab762979"
+   "size": 14846,
+   "sha1": "c24c8e4cb322a46a80e630bd6d3f4071105daf65"
   },
   {
    "path": "neighborhoods/downtown-miami/index.html",
-   "size": 16014,
-   "sha1": "42b848e444b56839af610b6c83a03136a8e985dc"
+   "size": 16105,
+   "sha1": "3bd4fede56a2ebea9645302125e823d01ec30686"
   },
   {
    "path": "neighborhoods/edgewater/index.html",
-   "size": 15402,
-   "sha1": "2cd17b3aa15ee5acf1e7d8e981d8d01be2b9f154"
+   "size": 15493,
+   "sha1": "6e7e4d378bacd04a47067d72039301db0afd6b7d"
   },
   {
    "path": "neighborhoods/fisher-island/index.html",
-   "size": 15011,
-   "sha1": "14ec0659014ae617838adf1080dc8401c8cbbc81"
+   "size": 15102,
+   "sha1": "eab44bf388eba119d47667dba86818bf997b797f"
   },
   {
    "path": "neighborhoods/fort-lauderdale/index.html",
-   "size": 15836,
-   "sha1": "3aa162f814e3c473dc1bb530c970ddba25f2d74d"
+   "size": 15927,
+   "sha1": "308435cb047d87bde7a0847fca7c8b9c803bd96b"
   },
   {
    "path": "neighborhoods/hallandale-beach/index.html",
-   "size": 15710,
-   "sha1": "9cf3a1007a5298b51b3d38989d847b4e8bc08ca3"
+   "size": 15801,
+   "sha1": "d859b6f8a98fb31bce1011d8381e80da025bfffd"
   },
   {
    "path": "neighborhoods/hialeah/index.html",
-   "size": 14513,
-   "sha1": "a913edc0b2a2ce677689c364ce3b1efb2f0aac58"
+   "size": 14604,
+   "sha1": "c431fa207de28ceaa1b9b7f9d114016d684144d4"
   },
   {
    "path": "neighborhoods/hollywood/index.html",
-   "size": 15342,
-   "sha1": "d9a974c8a750848c1d6051156e84c94fe6c2bb57"
+   "size": 15433,
+   "sha1": "1c1916d90f301ca61a892fe09db12860ea2490a8"
   },
   {
    "path": "neighborhoods/homestead/index.html",
-   "size": 14862,
-   "sha1": "920412fb74fae09d661e4b0792c009f742018609"
+   "size": 14953,
+   "sha1": "66e70b70cd1ded1da085582362acaad9cca66046"
   },
   {
    "path": "neighborhoods/index.html",
@@ -584,118 +584,118 @@
   },
   {
    "path": "neighborhoods/kendall/index.html",
-   "size": 15464,
-   "sha1": "f5192f44876c947eeaf9694eddaac0db101d5b2c"
+   "size": 15555,
+   "sha1": "eb499e89a1990bfb93c58e0890bfbcbbcbcb30c9"
   },
   {
    "path": "neighborhoods/key-biscayne/index.html",
-   "size": 16119,
-   "sha1": "1190650a9e995e39867a0e1d7d70605d6cbdf57c"
+   "size": 16210,
+   "sha1": "b5efa44125d5d4b219fe2dd6b1b46eb921f46d32"
   },
   {
    "path": "neighborhoods/lighthouse-point/index.html",
-   "size": 15494,
-   "sha1": "5359bd6ae4c8d8c1fa9db2e662602dce40821c0f"
+   "size": 15585,
+   "sha1": "50c72e5803209d3c22738b760e79f30baf79c02f"
   },
   {
    "path": "neighborhoods/little-havana/index.html",
-   "size": 15282,
-   "sha1": "98ba404efd4e66a26fd6c1777d5206c1bb3e49e0"
+   "size": 15373,
+   "sha1": "4a4915f5754b46c2b8239d042b51c28ca107f500"
   },
   {
    "path": "neighborhoods/miami-beach/index.html",
-   "size": 16129,
-   "sha1": "72a2f9dc75be3b6975f7dda1feffc2599bb112a7"
+   "size": 16220,
+   "sha1": "b4bc9ea91b380a83dc97673ecd4bfe8126b52daf"
   },
   {
    "path": "neighborhoods/miami-lakes/index.html",
-   "size": 14566,
-   "sha1": "3cb7e7911359cba04998e9a4e24f0dc3963242fe"
+   "size": 14657,
+   "sha1": "4229aa5ba040163a333adc511a040653f0307090"
   },
   {
    "path": "neighborhoods/miami-shores/index.html",
-   "size": 14789,
-   "sha1": "431da174b750e5bc8b605c6864927c09c586439c"
+   "size": 14880,
+   "sha1": "0bf5de8fe7fcbb8475199224331f38f090cb4c40"
   },
   {
    "path": "neighborhoods/midtown/index.html",
-   "size": 15168,
-   "sha1": "448d8a9ca6566b90f9d4a46ff5e78041fc5a7a81"
+   "size": 15259,
+   "sha1": "27350d472b35a18f7f906d02cda2d7b7f87dcf0a"
   },
   {
    "path": "neighborhoods/miramar/index.html",
-   "size": 14948,
-   "sha1": "e1a0daa3c33e8c7ef3b0eca5f7f45a1f8e274a85"
+   "size": 15039,
+   "sha1": "265c3c66b861c6dde2bd61f2b7b5a15a960f3757"
   },
   {
    "path": "neighborhoods/north-miami/index.html",
-   "size": 14670,
-   "sha1": "e8054eed64fdfaabfcaee886b9da0c1f85bdc708"
+   "size": 14761,
+   "sha1": "6c41b391b747efadb02a2f74736b255de02e83b0"
   },
   {
    "path": "neighborhoods/palmetto-bay/index.html",
-   "size": 14919,
-   "sha1": "c61b3d6f51aca8a97c42d893c981a5a42b14d91f"
+   "size": 15010,
+   "sha1": "74c65cc4a333bba8991f68d05e8fa3bddf66d9c4"
   },
   {
    "path": "neighborhoods/parkland/index.html",
-   "size": 14961,
-   "sha1": "be1c5d6502300d98c3441c884b8a3a0a2ddbc587"
+   "size": 15052,
+   "sha1": "d826e777fdb3a30bae311993fdea58af9b2c5fab"
   },
   {
    "path": "neighborhoods/pembroke-pines/index.html",
-   "size": 15351,
-   "sha1": "0464062016d040e034fd13206866d07d8bf654f9"
+   "size": 15442,
+   "sha1": "5835b4e6383050e1dcd277fd1d6c50b4b15bae8d"
   },
   {
    "path": "neighborhoods/pinecrest/index.html",
-   "size": 14814,
-   "sha1": "17254ee873ae9c5788ed8e11adebc2462d7dfaa7"
+   "size": 14905,
+   "sha1": "49aafaa330fe315f7dc497bb7cde3531a0bea4d1"
   },
   {
    "path": "neighborhoods/plantation/index.html",
-   "size": 15141,
-   "sha1": "bcee49388d84d0f47f0196e2e7c95145e534349d"
+   "size": 15232,
+   "sha1": "b6d6d2bf28ea168f8cceb4f5a5d9f296a6b4913c"
   },
   {
    "path": "neighborhoods/pompano-beach/index.html",
-   "size": 15346,
-   "sha1": "d3e8ab43df27e5978b9f935635fea22fa205c681"
+   "size": 15437,
+   "sha1": "e5f4946ce841b22f1dc2b8c70f211d9b980f0c5e"
   },
   {
    "path": "neighborhoods/south-miami/index.html",
-   "size": 14952,
-   "sha1": "02b468a28d5793cbe2b2bce1b192f3eeb787480c"
+   "size": 15043,
+   "sha1": "d0927854e986587ead586ab6af6b505fac584bcf"
   },
   {
    "path": "neighborhoods/sunny-isles-beach/index.html",
-   "size": 15632,
-   "sha1": "fc01d4cbd1f379d316a5eabb96a406a046102e53"
+   "size": 15723,
+   "sha1": "3d2c82a8afe056da08fd7ebfc8238ea671979484"
   },
   {
    "path": "neighborhoods/surfside/index.html",
-   "size": 15080,
-   "sha1": "bdaa9299118d388d9ba07c8affdadc851077926a"
+   "size": 15171,
+   "sha1": "db431e78cebd6a4649ee0e712295ada64cfaa379"
   },
   {
    "path": "neighborhoods/upper-east-side/index.html",
-   "size": 15573,
-   "sha1": "4d8f6f2fb9e317caba99442fea0200a87357ef23"
+   "size": 15664,
+   "sha1": "bdb177380eed68b37a20e0de495e95f9d82ddc66"
   },
   {
    "path": "neighborhoods/westchester/index.html",
-   "size": 14679,
-   "sha1": "54e1cffdfb1574cf753175eb690ab72a230197fb"
+   "size": 14770,
+   "sha1": "5fcc22afd4c97cf26bbcc8b68cb773ee9123bc8d"
   },
   {
    "path": "neighborhoods/weston/index.html",
-   "size": 15286,
-   "sha1": "8c8de374571f864dbc309bb842deb1ace2f2efd1"
+   "size": 15377,
+   "sha1": "77cb4d2a84a202498e3a2227f03a8d34508a78dd"
   },
   {
    "path": "neighborhoods/wynwood/index.html",
-   "size": 15110,
-   "sha1": "fd4d4010820aa42d353b4a678d15ee608cd80ea7"
+   "size": 15201,
+   "sha1": "e6025828c07abee90e0ab6f3e8507927e07c1eb7"
   },
   {
    "path": "portugues/index.html",
@@ -704,98 +704,98 @@
   },
   {
    "path": "pt/bairros/aventura/index.html",
-   "size": 15246,
-   "sha1": "f78051f6ccf2e7fce8ce44974702f900a19643a8"
+   "size": 15346,
+   "sha1": "52a003319ed3c5eb2088b080587af667ef6c3d56"
   },
   {
    "path": "pt/bairros/bal-harbour/index.html",
-   "size": 15335,
-   "sha1": "5d782b72b697414b9134566ed82d929202e66fc5"
+   "size": 15435,
+   "sha1": "7086b754eb3cb66799e559ac05dedff34d173235"
   },
   {
    "path": "pt/bairros/bay-harbor-islands/index.html",
-   "size": 15461,
-   "sha1": "da8fa401aba0e9b3147482437274710f52b7c2e4"
+   "size": 15561,
+   "sha1": "e605350a7efff02bc277e7003b250244d17719bd"
   },
   {
    "path": "pt/bairros/brickell/index.html",
-   "size": 16726,
-   "sha1": "41fc587b9f255b83e2560b953646d5025b6e1d03"
+   "size": 16826,
+   "sha1": "ce37a23c19e2ed66b438d2cfc377b73bcf5ef5c2"
   },
   {
    "path": "pt/bairros/coconut-grove/index.html",
-   "size": 15911,
-   "sha1": "011e20f687d8e42574220636eae8b2e8e994bee2"
+   "size": 16011,
+   "sha1": "800809aa8857f58d3bfb884a2029a2e3c80d95e5"
   },
   {
    "path": "pt/bairros/coral-gables/index.html",
-   "size": 16246,
-   "sha1": "7b5a511f38cea7cdc5d54b1a4bce835d56eda6cc"
+   "size": 16346,
+   "sha1": "6e35e44b593271c277116154158ba31ba6f331d7"
   },
   {
    "path": "pt/bairros/coral-springs/index.html",
-   "size": 15355,
-   "sha1": "4e296ecc4a08947ef6a73b7e340df1f9681520fb"
+   "size": 15455,
+   "sha1": "95ea1a4080e057e92aec933baf512361fbc67646"
   },
   {
    "path": "pt/bairros/cutler-bay/index.html",
-   "size": 14912,
-   "sha1": "7506ca8972c5247e96c2284e87b6a2a085192465"
+   "size": 15012,
+   "sha1": "7c8d3eb0c1b4c7ed0a9bcda881f8290eef060db4"
   },
   {
    "path": "pt/bairros/davie/index.html",
-   "size": 15211,
-   "sha1": "3d2fcfc474933761388b4c0d591c893e784c3348"
+   "size": 15311,
+   "sha1": "49e3bf14808563a690fddd44fb7048bdd79a3b6d"
   },
   {
    "path": "pt/bairros/design-district/index.html",
-   "size": 15488,
-   "sha1": "5e6481a62d8b2a1c1f1a98a814710f6823329807"
+   "size": 15588,
+   "sha1": "d2f01e5c24d014a0aa5906fac1f69651b06c22dc"
   },
   {
    "path": "pt/bairros/doral/index.html",
-   "size": 14994,
-   "sha1": "03ddff6ad289db201c70b34d41f18afa6264e8c0"
+   "size": 15094,
+   "sha1": "227e14512baed0873027ce5781e20caeded235ae"
   },
   {
    "path": "pt/bairros/downtown-miami/index.html",
-   "size": 16138,
-   "sha1": "940eeab2f9b853086b1fa8d80f73e66b782d9848"
+   "size": 16238,
+   "sha1": "6bb0ed14c5b5c99d8aa911f6e8c03cd4d57c7f20"
   },
   {
    "path": "pt/bairros/edgewater/index.html",
-   "size": 15650,
-   "sha1": "bb610b4abd97535d417aa86ca98f62f73317df32"
+   "size": 15750,
+   "sha1": "7d88ec3186b59e0e9529d53ccd700e8b09c4dc40"
   },
   {
    "path": "pt/bairros/fisher-island/index.html",
-   "size": 15168,
-   "sha1": "9d5d8d8a42893583461329ac84e385a4f7b9f310"
+   "size": 15268,
+   "sha1": "0414c133e8daa38ad7542ecf93f4fa7e83a78583"
   },
   {
    "path": "pt/bairros/fort-lauderdale/index.html",
-   "size": 15984,
-   "sha1": "c17240113410602a228deb4ba9154f39fe9a57c9"
+   "size": 16084,
+   "sha1": "a7d215377c0212cad3cc42b00adfeadcfc58cd11"
   },
   {
    "path": "pt/bairros/hallandale-beach/index.html",
-   "size": 15856,
-   "sha1": "76f566197cf663a0c670d0d881ed36af8a9ea10d"
+   "size": 15956,
+   "sha1": "4372153e0a461f0554314d28638e8706ccae735e"
   },
   {
    "path": "pt/bairros/hialeah/index.html",
-   "size": 14684,
-   "sha1": "c53da55e87f550aa2f7c59ad6a10c26df75858d1"
+   "size": 14784,
+   "sha1": "20c092925f06e258391a7f2a6e52a3329b4fa613"
   },
   {
    "path": "pt/bairros/hollywood/index.html",
-   "size": 15537,
-   "sha1": "c1d5ef859f70c5b7ca36e5426ebe12abaf236869"
+   "size": 15637,
+   "sha1": "18bea1001404a7ec78b4f781c16866c3bc27b769"
   },
   {
    "path": "pt/bairros/homestead/index.html",
-   "size": 15084,
-   "sha1": "f5aa3de8f1c78ef851dd80510b7b4e1b906b719c"
+   "size": 15184,
+   "sha1": "83572c4edf07e64c4440e1fc0afdf60a25b6d41a"
   },
   {
    "path": "pt/bairros/index.html",
@@ -804,118 +804,118 @@
   },
   {
    "path": "pt/bairros/kendall/index.html",
-   "size": 15420,
-   "sha1": "a7edb755dee9845ab2574474ceb7a668135b7b97"
+   "size": 15520,
+   "sha1": "829a93ee828bb807febd20479a6089bdc60b3154"
   },
   {
    "path": "pt/bairros/key-biscayne/index.html",
-   "size": 16239,
-   "sha1": "778b441f72d5036f761db5fb7290e7cf08c2920b"
+   "size": 16339,
+   "sha1": "90d27cf98c1c5485c5b1df0cb29d85f332be20ee"
   },
   {
    "path": "pt/bairros/lighthouse-point/index.html",
-   "size": 15641,
-   "sha1": "3700692c10c299e93ac9eebf0b9332dfd08a3ade"
+   "size": 15741,
+   "sha1": "3c85bb6862351e9d77f9114fff754289c184deca"
   },
   {
    "path": "pt/bairros/little-havana/index.html",
-   "size": 15515,
-   "sha1": "be2c13f28295d5dce8c35cea6b35b65490e32b08"
+   "size": 15615,
+   "sha1": "40160e753d074f7c286755728419f48a82cce976"
   },
   {
    "path": "pt/bairros/miami-beach/index.html",
-   "size": 16401,
-   "sha1": "7d89f34ac5f20aa684028981c51507eeb60efa8c"
+   "size": 16501,
+   "sha1": "ad433bb35961c51f6ecccecaac3101e14ae1b98c"
   },
   {
    "path": "pt/bairros/miami-lakes/index.html",
-   "size": 14757,
-   "sha1": "47f3aaf9e1531557a85beeccdfb476caf90af75f"
+   "size": 14857,
+   "sha1": "3882d35273796c940cab5a7d0426ef6ce0ec178e"
   },
   {
    "path": "pt/bairros/miami-shores/index.html",
-   "size": 14968,
-   "sha1": "368b5608db173a5051f569a97fb9149b27c928dc"
+   "size": 15068,
+   "sha1": "6eb1673b3b7a420ab535dda17e88eaafccad5423"
   },
   {
    "path": "pt/bairros/midtown/index.html",
-   "size": 15328,
-   "sha1": "8750b4d7044a5120452d1712d6f4c2b9a84b9291"
+   "size": 15428,
+   "sha1": "42fbd040c13c83dd669e4e048c54c826a35f025d"
   },
   {
    "path": "pt/bairros/miramar/index.html",
-   "size": 15190,
-   "sha1": "4202db393260757f2550950725915bd174fd7b1d"
+   "size": 15290,
+   "sha1": "b5d66d9363d254bf4b8e95fd2bd9463c86f6bbf2"
   },
   {
    "path": "pt/bairros/north-miami/index.html",
-   "size": 14890,
-   "sha1": "84f6054ec3222c183fffeb36b9066dfacf7e909e"
+   "size": 14990,
+   "sha1": "b89cb593102cfc9d6bd2c131797d761c33aea4bb"
   },
   {
    "path": "pt/bairros/palmetto-bay/index.html",
-   "size": 15170,
-   "sha1": "c6f1c233dbe6649582c97d2bd0069cf8eb300655"
+   "size": 15270,
+   "sha1": "bdc2c303134cda3a2a57147cd5115e023e0bd7a8"
   },
   {
    "path": "pt/bairros/parkland/index.html",
-   "size": 15202,
-   "sha1": "652722a1aa3c2e1bf91ad83cff62106a09bff8f4"
+   "size": 15302,
+   "sha1": "bfc7d636461885ff0ff95db295e72e4cdc8a57ed"
   },
   {
    "path": "pt/bairros/pembroke-pines/index.html",
-   "size": 15574,
-   "sha1": "8f30ac9d82bdd9bfc7d66cd84fd8802d53a3fa9c"
+   "size": 15674,
+   "sha1": "112f765985f54736feec5742ccbe64baefdbd34c"
   },
   {
    "path": "pt/bairros/pinecrest/index.html",
-   "size": 15128,
-   "sha1": "22a0dd404d5ca8376f9c05717dc5e77c60a7a0e5"
+   "size": 15228,
+   "sha1": "7e7bf27a320f3d9191a3702563240cbb135a98bf"
   },
   {
    "path": "pt/bairros/plantation/index.html",
-   "size": 15289,
-   "sha1": "ea874d370849e12dc587bdcea0477ec747455c90"
+   "size": 15389,
+   "sha1": "192dea81ac5bd2595bb996408e85666d82e5b84a"
   },
   {
    "path": "pt/bairros/pompano-beach/index.html",
-   "size": 15508,
-   "sha1": "c854079ded3db089a334a5486800e019bca12cf6"
+   "size": 15608,
+   "sha1": "4ab1bf6a6550c9cb815623f1367318a8c31d8379"
   },
   {
    "path": "pt/bairros/south-miami/index.html",
-   "size": 15105,
-   "sha1": "e961ee17fba88f4f052349e090739955453e2621"
+   "size": 15205,
+   "sha1": "69163f2165ffbd1fd269f0d9a3b0a7fabbf69d47"
   },
   {
    "path": "pt/bairros/sunny-isles-beach/index.html",
-   "size": 15846,
-   "sha1": "c29a51e21c5ef6f390545825efb6eea910df4cfb"
+   "size": 15946,
+   "sha1": "0710a877c87f2be023b592122eb38106ea4aec15"
   },
   {
    "path": "pt/bairros/surfside/index.html",
-   "size": 15386,
-   "sha1": "dd5ddf8fbc52756c825fcec79fa69eeb9dffa64c"
+   "size": 15486,
+   "sha1": "6bf56476448b470de5f0eac956feed4e6b0c5558"
   },
   {
    "path": "pt/bairros/upper-east-side/index.html",
-   "size": 15700,
-   "sha1": "69577f650ca63c348604ea90f2bcdd9517e98ae5"
+   "size": 15800,
+   "sha1": "28404a9423d4c7489403dee040e820a188da1f6a"
   },
   {
    "path": "pt/bairros/westchester/index.html",
-   "size": 14867,
-   "sha1": "dd6b66a2eae2c919b72009cbac4d9e0a4ca293fe"
+   "size": 14967,
+   "sha1": "98b38922544eac4f3b0f97ee6b51d5b8deec8457"
   },
   {
    "path": "pt/bairros/weston/index.html",
-   "size": 15542,
-   "sha1": "d83614c71173544dd1e62222f2b2b6917d990341"
+   "size": 15642,
+   "sha1": "d68c1d0180e90c85ff63a67f7c1d4010d681f621"
   },
   {
    "path": "pt/bairros/wynwood/index.html",
-   "size": 15275,
-   "sha1": "d39c011e8d58d6a8afd8784a48a08bd4447e9157"
+   "size": 15375,
+   "sha1": "26e6864aa4c5ca23302912c06ee7f603aee25e45"
   },
   {
    "path": "pt/calculadora/index.html",
@@ -934,8 +934,8 @@
   },
   {
    "path": "pt/index.html",
-   "size": 23419,
-   "sha1": "4c9b6d1e33e6e6e77c23ec7ef952891bfaf16b6a"
+   "size": 23667,
+   "sha1": "6e8d757cbab080aa74419524b64f7a3eb52d66e6"
   },
   {
    "path": "pt/mercado/index.html",
