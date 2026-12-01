@@ -1,6 +1,6 @@
 {
  "site": "https://realtorvini.com",
- "generated": "2026-11-30T11:17:44Z",
+ "generated": "2026-12-01T11:07:14Z",
  "files": [
   {
    "path": "404.html",
@@ -34,13 +34,18 @@
   },
   {
    "path": "blog/daily/feed.xml",
-   "size": 10740,
-   "sha1": "a562d8e58e3e51dc1d94aac83fced2ec26792524"
+   "size": 11383,
+   "sha1": "cfa569e5e2815ffdd22660878d4f909a7160839a"
   },
   {
    "path": "blog/daily/index.html",
-   "size": 23942,
-   "sha1": "7d29e35b7732cc8796d3417478dd343b1f89e36b"
+   "size": 24892,
+   "sha1": "34c78f81702bbb74660c869733dfba32fec0b0cf"
+  },
+  {
+   "path": "blog/daily/miami-real-estate-news-december-1-2026.html",
+   "size": 27613,
+   "sha1": "915fb11ab72ab720529b4a46a29f3604a5ff221a"
   },
   {
    "path": "blog/daily/miami-real-estate-news-november-11-2026.html",
@@ -134,13 +139,13 @@
   },
   {
    "path": "blog/daily/posts.json",
-   "size": 8340,
-   "sha1": "650216a4d7ce44dfd001b03e0b98481c2b7084e7"
+   "size": 8872,
+   "sha1": "68f434cc869284be4de14c5d2a2ce8fee8c0d77b"
   },
   {
    "path": "blog/index.html",
-   "size": 10122,
-   "sha1": "d77e9fc38db87c1c1688e72561a347bf4dbc0977"
+   "size": 10190,
+   "sha1": "58a986fe3f188696078150b668fecea3a958171d"
   },
   {
    "path": "buy.html",
@@ -160,7 +165,7 @@
   {
    "path": "data/market.json",
    "size": 89,
-   "sha1": "eca251e68a1d5333c5ab2563032a24e74895f7d2"
+   "sha1": "8084ee451414efddbd6029b39ff55c578c5c1235"
   },
   {
    "path": "es/index.html",
@@ -276,6 +281,11 @@
    "path": "images/daily/2026-11-30.jpg",
    "size": 88076,
    "sha1": "0ec205000bedbebc989917fb60c8732faec58599"
+  },
+  {
+   "path": "images/daily/2026-12-01.jpg",
+   "size": 99414,
+   "sha1": "8bc917ac5606ff9228c7801d0035e95118b789cb"
   },
   {
    "path": "images/daily/pt-2026-11-11.jpg",
@@ -699,8 +709,8 @@
   },
   {
    "path": "post.json",
-   "size": 10533,
-   "sha1": "c251e6bc9d34947731ea350381467e6a5d2dad80"
+   "size": 11814,
+   "sha1": "69cad009e9c1d0fe21fb475de4e72f7d024008b0"
   },
   {
    "path": "pt/bairros/aventura/index.html",
@@ -979,8 +989,8 @@
   },
   {
    "path": "sitemap.xml",
-   "size": 20612,
-   "sha1": "918344274490a0bf7f469b26585e7db7115a2fef"
+   "size": 20474,
+   "sha1": "a3d59cc3a6fa299e5463345eb2758858192f45dc"
   },
   {
    "path": "thank-you.html",

@@ -1,86 +1,77 @@
 {
-  "date": "2026-11-30",
-  "headline": "EDITION Edgewater Demolition Underway as 649-Foot Tower Breaks a Yearslong Stalemate",
-  "description": "Two Roads starts work on a 649-foot EDITION Residences tower in Edgewater; a $54M Kendall deal; and Campbell Soup's widow lists a $170M Miami Beach estate.",
-  "intro": "November ends with motion on three fronts: a court-stalled luxury tower in Edgewater finally breaking ground, a Kendall apartment complex changing hands in one of the suburb's bigger multifamily deals of the year, and a trophy estate tied to one of corporate America's most recognizable brands entering the Miami Beach market at $170 million.",
+  "date": "2026-12-01",
+  "headline": "December Opens at 7.21% — Condo Milestone Inspections Hit a 30-Year Deadline and Investors Eye Amendment 3 Tax Caps",
+  "description": "Rates hold at 7.21% heading into December. Mid-1990s condo buildings face a December 31 milestone inspection deadline, and rental property investors gain from Amendment 3's new assessment caps.",
+  "intro": "December opens on three distinct notes for Miami real estate: mortgage rates are frozen at 7.21% with forecasters calling 7% the floor through 2027, condo buildings that opened in 1996 hit a Florida-law milestone inspection deadline at the end of this month, and rental property investors are running the numbers on the tax cap benefits that Amendment 3 delivered last month.",
   "snapshot": [
-    {"value": "649 ft", "label": "EDITION tower height", "note": "Two Roads Development, Edgewater"},
-    {"value": "$54M", "label": "Kendall apartment sale", "note": "267 units, Ralgo Group acquires"},
-    {"value": "$170M", "label": "Miami Beach asking price", "note": "Campbell Soup chairman's estate"},
-    {"value": "7.21%", "label": "30-year mortgage rate", "note": "Freddie Mac, Nov. 25"},
-    {"value": "Dec. 4", "label": "Next major signal", "note": "November jobs report, ahead of Dec. Fed meeting"}
+    {"value": "7.21%", "label": "30-year mortgage rate", "note": "Freddie Mac, Nov. 25, 2026"},
+    {"value": "Dec. 31", "label": "Condo milestone inspection deadline", "note": "30-year buildings under FL statute 553.899"},
+    {"value": "7%+", "label": "MBA mortgage rate forecast", "note": "Through all of 2027"}
   ],
   "stories": [
     {
-      "tag": "Luxury Development · Edgewater",
-      "headline": "Two Roads Breaks Ground on 649-Foot EDITION Residences After Settling Biscayne 21 Dispute",
+      "tag": "Condo Law · Miami-Dade",
+      "headline": "Florida's 30-Year Condo Inspection Deadline Falls on December 31 — What Every Buyer and Seller Should Know",
       "body": [
-        "Two Roads Development has started demolition work on the site of its long-delayed EDITION Residences tower in Miami's Edgewater neighborhood — a 649-foot project that spent years tangled in litigation before a September 2026 settlement with Biscayne 21 condo owners cleared the path. Multi-Housing News reported the developer is now actively working the site after the standoff that began when Two Roads first launched sales on the branded project in 2022.",
-        "The settlement resolved a dispute with the remaining Biscayne 21 residents who had resisted termination of their condo association, blocking demolition of the existing waterfront complex. EDITION Residences carries the brand of the EDITION luxury hotel group and is positioned as an ultra-luxury offering fronting Biscayne Bay in one of Miami's most active development corridors."
+        "Florida Statute 553.899 requires a milestone structural inspection for condo buildings within 30 years of receiving their certificate of occupancy. That means buildings that opened in 1996 hit their mandatory first inspection deadline on December 31, 2026 — this month. Shane Van Anderson's 2026 overview of milestone inspections and SIRS reports confirmed the ongoing wave of compliance deadlines rolling through Miami's 1990s condo inventory, and Berger Singerman's law firm alert called them 'crucial deadlines approaching' on structural integrity reserve requirements. HB 913 (signed 2025) further modified the condo safety framework under a Mondaq analysis titled 'Florida HB 913 Guide: 2026 Impacts.'",
+        "For buyers, the practical question is whether the building under contract has completed its milestone inspection and what the engineer found. A first milestone inspection that reveals structural deficiencies triggers a Phase 2 inspection within 180 days. A building that has not yet completed its Phase 1 inspection but is at the 30-year mark faces state penalties and, critically, potential lender scrutiny. Associations that have not funded reserves to the level indicated in their Structural Integrity Reserve Study may face special assessments — a material fact for any unit sale."
       ],
-      "take": "This is a project buyers put deposits on years ago. Getting the site cleared finally turns a paper contract into a construction timeline. Edgewater has absorbed considerable luxury product — buyers will watch absorption rates closely as the new units eventually come to market.",
+      "take": "Every condo offer I write includes a due-diligence checklist that starts with the milestone inspection status and the reserve study. For 1990s buildings, those two documents will tell you more about the real cost of ownership than the list price will. If your agent isn't pulling them, that's worth asking about.",
       "sources": [
-        {"name": "Multi-Housing News", "url": "https://www.multihousingnews.com/?p=1005108899"},
-        {"name": "Florida YIMBY", "url": "https://floridayimby.com/?p=41852"}
+        {"name": "Shane Van Anderson", "url": "https://shanevanderson.com/blog/florida-condo-milestone-inspections-and-sirs-reports-in-2026"},
+        {"name": "Berger Singerman", "url": "https://bergersingerman.com/news-insights/crucial-deadlines-are-approaching-relating-to-the-structural-integrity-reserve-study-required-for-condominiums"},
+        {"name": "Mondaq (HB 913 Guide)", "url": "https://www.mondaq.com/unitedstates/real-estate/1766686/florida-hb-913-guide-2026-impacts"}
       ]
     },
     {
-      "tag": "Multifamily · Kendall",
-      "headline": "Ralgo Group Pays $54M for 267-Unit Kendall Apartment Complex",
+      "tag": "Tax Policy · Investors",
+      "headline": "Amendment 3 Passed — Miami Rental Property Owners Stand to Gain, but the Full Picture Is More Complicated",
       "body": [
-        "A 267-unit apartment complex in Kendall has traded for approximately $54 million, with Ralgo Group of Miami acquiring the property from Merco Group and owner Belinda Meruelo. Commercial Observer reported the deal as one of the larger suburban apartment sales in Miami-Dade this year, reflecting continued investor appetite for Kendall's dense residential base.",
-        "Kendall has drawn steady multifamily capital in 2026 as buyers find per-unit prices well below those in Brickell, Edgewater, and Coconut Grove while still accessing strong tenant demand from South Miami-Dade residents who prefer suburban living. At roughly $202,000 per unit implied by the sale, the deal lands in line with where suburban Miami-Dade multifamily trades today."
+        "Florida voters approved Amendment 3 in November 2026, delivering what Fox 13 described as 'historic property tax caps.' Florida Realtors, which ran a 'Vote Yes on 3' campaign, confirmed passage. For homestead owners the benefit is clear. But Bay News 9 reported that the amendment could also offer meaningful tax savings for investors who own rental properties, as the caps extend to non-homestead holdings. That investor angle has received less attention than the owner-occupied benefits.",
+        "Newsweek ran a piece warning the Florida property tax change is 'bad news for renters,' noting that landlords gaining tax relief have little regulatory incentive to pass those savings to tenants. Bisnow separately reported that commercial real estate could bear a higher share of local tax burdens as capped residential assessments shift the revenue math for county and municipal governments. For investors evaluating Miami rental properties, Amendment 3 is a tailwind — but the net benefit depends on how Miami-Dade's commission responds on millage rates."
       ],
-      "take": "Kendall rarely makes national headlines, but this deal illustrates something buyers and sellers both need to understand: suburban Miami-Dade is no longer priced at a deep discount. Per-unit values have climbed steadily, and the gap between Kendall and inner-ring neighborhoods has narrowed considerably since 2022.",
+      "take": "Tax caps that reduce annual assessment growth are real savings on a rental property held for ten years. But Miami-Dade can adjust millage rates to compensate for lower assessed values, which means the benefit isn't guaranteed forever. I underwrite every rental deal with current and projected tax figures. Don't assume last year's tax bill is next year's.",
       "sources": [
-        {"name": "Commercial Observer", "url": "https://commercialobserver.com/?p=586212"}
+        {"name": "Fox 13 News", "url": "https://www.fox13news.com/news/florida-amendment-3-voters-pass-historic-property-tax-caps"},
+        {"name": "Bay News 9", "url": "https://baynews9.com/fl/tampa/news/2026/09/30/amendment--could-offer-tax-savings-for-investors-that-own-rental-properties"},
+        {"name": "Newsweek", "url": "https://www.newsweek.com/florida-property-tax-change-bad-news-renters-12303736"},
+        {"name": "Florida Realtors", "url": "https://www.floridarealtors.org/news-media/news-articles/2026/11/florida-voters-approve-amendment-3"}
       ]
     },
     {
-      "tag": "Ultra-Luxury · Miami Beach",
-      "headline": "Campbell Soup Chairman's Estate Hits Market at $170M, Among the Highest Residential Asks in Florida History",
+      "tag": "Mortgage Rates · 2027 Outlook",
+      "headline": "7.21% Holds Into December and Forecasters Say Rates Stay Above 7% Through 2027",
       "body": [
-        "The widow of George Sherman, the late chairman of Campbell Soup, has listed a Miami Beach estate at $170 million. Robb Report confirmed the listing, which immediately positions the property among the most expensive residential offerings in Florida history and continues the trend of ultra-luxury sellers testing nine-figure prices in Miami-Dade.",
-        "Celebrity Net Worth noted the sale would rank among the most significant luxury residential transactions in the country if it closes anywhere near the asking price, placing it alongside a handful of high-profile deals that have redefined expectations for Miami Beach's top-of-market in recent years."
+        "The 30-year fixed rate stood at 7.21% in the November 25 Freddie Mac Primary Mortgage Market Survey — the last reading before December begins, with the next one due Thursday, December 4. Globe Newswire confirmed the number on November 25; Norada Real Estate added that buyers heading into December face the same rate picture that has persisted since late summer.",
+        "The outlook for relief is not encouraging. The Mortgage Bankers Association, as reported by NowBAM, forecasts mortgage rates above 7% through all of 2027. National Mortgage News cited MBA's posture: 'with 7% rates into 2027.' MPA Magazine reported that Fannie Mae has dramatically raised its 2027 mortgage rate expectations. For Miami buyers, this means December's low-competition market — fewer buyers touring, more motivated sellers — may be more valuable than a rate drop that isn't coming until 2028."
       ],
-      "take": "A $170 million ask in Miami Beach is a statement about where sellers think the ceiling is — or whether one exists at all. The ultra-luxury buyer pool for a property at this price is small and global. If this closes near ask, it will anchor expectations for the next wave of trophy listings.",
-      "sources": [
-        {"name": "Robb Report", "url": "https://robbreport.com/shelter/celebrity-homes/george-sherman-house-florida-miami-beach-1238844775/"},
-        {"name": "Celebrity Net Worth", "url": "https://www.celebritynetworth.com/articles/celebrity-homes/the-widow-of-campbell-soups-former-chairman-just-listed-their-miami-beach-mansion-for-170-million/"}
-      ]
-    },
-    {
-      "tag": "Mortgage Rates · December Outlook",
-      "headline": "Freddie Mac Puts 30-Year Rate at 7.21% as Buyers Head Into a Quiet December",
-      "body": [
-        "Freddie Mac's November 25 Primary Mortgage Market Survey put the 30-year fixed rate at 7.21%, a slight dip from the prior week. Globe Newswire reported the number on November 25, with multiple rate-tracking sources confirming the reading as buyers and sellers reset expectations heading into what is traditionally Miami's slower season.",
-        "The December 4 jobs report will be the first major economic signal of the month, followed by the December 9 Federal Reserve meeting. Neither is expected to produce a dramatic rate move, but weaker-than-expected jobs data could nudge rates modestly lower — bringing the 30-year closer to the 7% threshold that many buyers cite as a trigger for restarting their home search."
-      ],
-      "take": "7.21% is not the rate buyers hoped for a year ago, but it has held relatively stable since summer. In Miami, December buyers face less competition and often find sellers more willing to negotiate on price and terms. The ones who move this month frequently get better deals than they would in February, even at the same rate.",
+      "take": "7.21% is the floor now, not a ceiling. The buyers getting the best deals in Miami this December are the ones who stopped waiting for a signal that the data says won't arrive for at least a year. December in Miami has historically rewarded buyers who show up when others don't.",
       "sources": [
         {"name": "Globe Newswire", "url": "https://www.globenewswire.com/news-release/2026/11/25/3410486/0/en/mortgage-rates-dip-to-7-21.html"},
-        {"name": "Norada Real Estate", "url": "https://www.noradarealestate.com/blog/mortgage-rates-drop-7-21-percent-giving-buyers-fresh-relief-ahead-december/"}
+        {"name": "Norada Real Estate", "url": "https://www.noradarealestate.com/blog/mortgage-rates-drop-7-21-percent-giving-buyers-fresh-relief-ahead-december/"},
+        {"name": "NowBAM (MBA Forecast)", "url": "https://nowbam.com/mortgage-rates-above-7-through-2027-according-to-mbas-latest-forecast/"},
+        {"name": "MPA Magazine", "url": "https://www.mpamag.com/us/mortgage-industry/market-updates/fannie-mae-just-dramatically-upped-its-2027-mortgage-rate-expectations/593529"}
       ]
     }
   ],
   "faq": [
     {
-      "q": "Is now a good time to buy a home in Miami with rates at 7.21%?",
-      "a": "Whether it makes sense depends more on your personal situation than the rate alone. At 7.21%, monthly payments on a $600,000 mortgage run roughly $4,100. If you plan to hold for five-plus years, historical data shows waiting for rates to fall while prices climb often costs more than buying now. December specifically tends to bring fewer competing buyers and more motivated sellers in Miami — a combination that can offset a higher rate through better purchase terms."
+      "q": "What is a milestone inspection for Florida condos and what happens if a building misses the deadline?",
+      "a": "A milestone inspection is a structural integrity inspection required by Florida Statute 553.899 for condo buildings at their 25th or 30th year of age (depending on proximity to saltwater). Buildings that opened in 1996 have a December 31, 2026 deadline for their first milestone inspection. A building that misses it faces state penalties. If the inspection reveals structural problems, a more detailed Phase 2 inspection is required within 180 days. For buyers, an upcoming or overdue milestone inspection is a material disclosure issue — it can affect the association's insurance, the building's ability to pass lending requirements, and the risk of future special assessments."
     },
     {
-      "q": "What is the EDITION Residences project and when will it be delivered?",
-      "a": "EDITION Residences is a luxury branded condo tower being developed by Two Roads Development in Miami's Edgewater neighborhood, rising 649 feet along Biscayne Bay. Sales launched in 2022 and construction was held up by litigation with Biscayne 21, the existing condo building on the same site. That dispute settled in September 2026 and demolition is now underway. For a tower of this scale, delivery is typically four to five years from the start of work — suggesting 2030 or 2031 as a realistic completion window."
+      "q": "How does Florida Amendment 3 affect people who own investment properties and rental condos in Miami?",
+      "a": "Amendment 3, approved by Florida voters in November 2026, established new property tax assessment caps that go beyond the homestead exemption. Bay News 9 reported that investors with rental properties stand to benefit from the caps' extension to non-homestead holdings. The practical effect is that your rental property's assessed value — the basis for your annual property tax bill — will grow more slowly than it has in recent years. That said, Miami-Dade's commission sets the local millage rate, and if the county faces revenue shortfalls from capped residential assessments, it can raise millage rates. Investors should model their returns under both a full-benefit and a partial-benefit scenario."
     },
     {
-      "q": "Why is Kendall attracting multifamily investment in 2026?",
-      "a": "Kendall offers investors per-unit prices well below inner-ring Miami-Dade neighborhoods like Brickell or Coconut Grove, combined with strong tenant demand from South Miami-Dade residents who value suburban layouts, good schools, and highway access. As cap rates compressed in core markets, investors moved outward — and Kendall's size, stability, and tenant base have made it one of the more reliable suburban multifamily submarkets in the county."
+      "q": "Should I buy a condo in Miami in December 2026 given rates at 7.21%?",
+      "a": "December in Miami typically offers a window that buyers in other months don't get: fewer competing offers, more motivated sellers, and year-end pricing concessions. At 7.21%, the monthly payment on a $400,000 mortgage runs roughly $2,720. The MBA forecasts rates staying above 7% through 2027, which means waiting for a better rate likely costs you a year of appreciation and competitive spring market dynamics instead. If you're evaluating a condo specifically, make sure the building has completed its milestone inspection and has an up-to-date reserve study — that due diligence matters more than timing the market right now."
     }
   ],
-  "bottomline": "November closed with South Florida's real estate market demonstrating range: ground broke on a tower that buyers have been waiting on since 2022, Kendall logged another eight-figure multifamily transaction, and the ultra-luxury segment tested a price few properties anywhere in Florida have ever asked. The rate picture heading into December is stable but uninspiring at 7.21%. The buyers most likely to benefit this month are the ones who stop waiting for a signal that is unlikely to arrive before year-end.",
+  "bottomline": "December 2026 opens with rates locked at 7.21%, a condo inspection deadline 30 days away, and a new tax cap that investors are still parsing. The buyers who act in December often do better than the ones who wait for February's competition and identical rates. For condo purchases specifically, inspection compliance and reserve funding are the filters that separate safe deals from expensive surprises — in any month, at any rate.",
   "pt_summary": [
-    "O mercado imobiliário de Miami encerrou novembro com movimento em três frentes: a Two Roads Development iniciou a demolição do terreno onde será erguida a torre EDITION Residences, em Edgewater — projeto de 649 pés bloqueado por disputas judiciais desde 2022. No Kendall, um complexo de 267 apartamentos foi vendido por cerca de US$ 54 milhões. E em Miami Beach, a viúva de George Sherman, ex-presidente da Campbell Soup, colocou à venda um imóvel por US$ 170 milhões.",
-    "Na frente de juros, o Freddie Mac registrou 7,21% ao ano para financiamentos de 30 anos na semana de 25 de novembro. Para brasileiros pensando em comprar em Miami: dezembro tende a ter menos concorrência de outros compradores e vendedores mais dispostos a negociar. É uma das janelas mais favoráveis do ano para quem já sabe o que procura e tem o financiamento encaminhado."
+    "Dezembro começa com a taxa de financiamento de 30 anos travada em 7,21% ao ano, confirmada pelo Freddie Mac em 25 de novembro. O Mortgage Bankers Association projeta juros acima de 7% ao longo de 2027 inteiro — ou seja, esperar por uma queda dramática provavelmente significa perder um ano de valorização e enfrentar mais concorrência na primavera.",
+    "Dois assuntos urgentes para quem avalia apartamentos em condomínio na Flórida: primeiro, prédios inaugurados em 1996 têm prazo até 31 de dezembro de 2026 para realizar a inspeção de integridade estrutural exigida pela lei estadual (Florida Statute 553.899). Prédios sem a inspeção completa enfrentam penalidades e potenciais dificuldades de financiamento — o que afeta diretamente a venda e compra de unidades. Segundo, a Emenda 3, aprovada em novembro, cria benefícios fiscais para investidores com imóveis de aluguel — mas o efeito real depende de como o condado ajusta as alíquotas. Antes de fazer qualquer oferta em apartamento em Miami, peço sempre o relatório de reservas e o status da inspeção estrutural."
   ],
   "rate30": 7.21,
   "rate_date": "2026-11-25"
