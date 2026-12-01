@@ -1,6 +1,6 @@
 {
  "site": "https://realtorvini.com",
- "generated": "2026-12-01T11:07:14Z",
+ "generated": "2026-12-01T19:01:35Z",
  "files": [
   {
    "path": "404.html",
@@ -19,18 +19,18 @@
   },
   {
    "path": "blog/buying-real-estate-in-miami-as-an-international-buyer.html",
-   "size": 11135,
-   "sha1": "a0d36b29047271ebf09e9737d788b525a125ab1e"
+   "size": 11244,
+   "sha1": "062b9cc806f4050e8a15245e8d35d53345bf0bec"
   },
   {
    "path": "blog/coconut-grove-real-estate-guide.html",
-   "size": 11125,
-   "sha1": "b6eaf0d65090305c1a26aaa7d5c9444e2e5bb6f0"
+   "size": 11234,
+   "sha1": "364a4ba9abbb40cccbfbbf41ee557265fc456bec"
   },
   {
    "path": "blog/condo-vs-single-family-home-in-miami.html",
-   "size": 10849,
-   "sha1": "4da15e78d7e7d1cc82f19fa6f481892602fbe10a"
+   "size": 10958,
+   "sha1": "51537e11e5c036b18a943475b9fe47d9c981f7f4"
   },
   {
    "path": "blog/daily/feed.xml",
@@ -44,98 +44,98 @@
   },
   {
    "path": "blog/daily/miami-real-estate-news-december-1-2026.html",
-   "size": 27613,
-   "sha1": "915fb11ab72ab720529b4a46a29f3604a5ff221a"
+   "size": 26915,
+   "sha1": "da171320709437cdc5eb331a4f89ba76c818f9f8"
   },
   {
    "path": "blog/daily/miami-real-estate-news-november-11-2026.html",
-   "size": 23893,
-   "sha1": "7e0acecf769d7f2ac3a2eccc6bde783ade2b9bf6"
+   "size": 23195,
+   "sha1": "6d74c3f7a17ea079a9dc8e3fea7408ee264f6034"
   },
   {
    "path": "blog/daily/miami-real-estate-news-november-12-2026.html",
-   "size": 26397,
-   "sha1": "da612cf900e4ca227cb280cd551f723a6941ee34"
+   "size": 25699,
+   "sha1": "6c468acf9e7f968d572f46608a70920941d5450f"
   },
   {
    "path": "blog/daily/miami-real-estate-news-november-13-2026.html",
-   "size": 25842,
-   "sha1": "a06be6a6f8f34cc9cf0ac4fb4c0a390ea8c22178"
+   "size": 25144,
+   "sha1": "cc023e4e50834cd4e78c977acb832802e9c20d6b"
   },
   {
    "path": "blog/daily/miami-real-estate-news-november-14-2026.html",
-   "size": 25369,
-   "sha1": "5513b7017996e84eab4efd47e69a3f4eea07cacb"
+   "size": 24671,
+   "sha1": "41124b789da0b3e4767c77b6a2d041cd074bbc8a"
   },
   {
    "path": "blog/daily/miami-real-estate-news-november-15-2026.html",
-   "size": 25250,
-   "sha1": "3ad9f0f0eff4adf858b4cad4b6a084030cd2abba"
+   "size": 24552,
+   "sha1": "fc3b043a2caa4c07ef59e8b1b9b19d04d85144b4"
   },
   {
    "path": "blog/daily/miami-real-estate-news-november-16-2026.html",
-   "size": 26253,
-   "sha1": "cbe996aed2f848abb35c5d59866d5e715503db50"
+   "size": 25555,
+   "sha1": "d65c66257c5ac31466d31abd18f172718cfd0535"
   },
   {
    "path": "blog/daily/miami-real-estate-news-november-17-2026.html",
-   "size": 26576,
-   "sha1": "0f34e98713d3b48629a029830a33f0258c32601c"
+   "size": 25878,
+   "sha1": "f99385c02b5663f13d8dcb8cff07b63185cf0e13"
   },
   {
    "path": "blog/daily/miami-real-estate-news-november-20-2026.html",
-   "size": 25170,
-   "sha1": "60f09e810dedab0d1d3864d021671d20fc8463a9"
+   "size": 24472,
+   "sha1": "662cb89c76988aaa53d8baa02690903731678dfa"
   },
   {
    "path": "blog/daily/miami-real-estate-news-november-21-2026.html",
-   "size": 26075,
-   "sha1": "da30b341492ac1aa6ecf492f3e70c40cf92d7bc3"
+   "size": 25377,
+   "sha1": "6fd9a64847efecb09608b49a1cbbadca402ceab5"
   },
   {
    "path": "blog/daily/miami-real-estate-news-november-22-2026.html",
-   "size": 25820,
-   "sha1": "68789b35555e27465b541eaa60df7993c831cd31"
+   "size": 25122,
+   "sha1": "cf50f2ed5f1c20bb050ec9254e21a277fb6c4a5e"
   },
   {
    "path": "blog/daily/miami-real-estate-news-november-23-2026.html",
-   "size": 26096,
-   "sha1": "2427d357ce3f5f45f7aad729ced76c04614d92df"
+   "size": 25398,
+   "sha1": "433f35801615abe240600b45cf0ca1f913db9858"
   },
   {
    "path": "blog/daily/miami-real-estate-news-november-24-2026.html",
-   "size": 27207,
-   "sha1": "f8fac8e378ef869f2bca65a85e73a5f58c20ec7b"
+   "size": 26509,
+   "sha1": "fb71d05d796bc9616973db339e7de4781efe1195"
   },
   {
    "path": "blog/daily/miami-real-estate-news-november-25-2026.html",
-   "size": 25696,
-   "sha1": "544f362c6250cc729088bf553667a19aef0351cb"
+   "size": 24998,
+   "sha1": "5fd44d71f7cf24c85dca717b3563c95b2cafe534"
   },
   {
    "path": "blog/daily/miami-real-estate-news-november-26-2026.html",
-   "size": 25295,
-   "sha1": "26c8b262b43b9b60154ddc142f9d6bfcdf98b858"
+   "size": 24597,
+   "sha1": "05d5dd42bde97bf7b53216b3fb9a037d4e3f6307"
   },
   {
    "path": "blog/daily/miami-real-estate-news-november-28-2026.html",
-   "size": 26496,
-   "sha1": "90b5509033610214ae2b306efce3da22d20d75c9"
+   "size": 25798,
+   "sha1": "fb9a52f1ab6355d8396b54315ac6739af2ba6dcf"
   },
   {
    "path": "blog/daily/miami-real-estate-news-november-29-2026.html",
-   "size": 26749,
-   "sha1": "c4fe2ae25200cfd83b54c32b53c07d8361f20c9d"
+   "size": 26051,
+   "sha1": "5e523ff5d62db713e34f713ebddcd2636b1891d7"
   },
   {
    "path": "blog/daily/miami-real-estate-news-november-30-2026.html",
-   "size": 25577,
-   "sha1": "da5ae939801a2079c20a5e1a253d51d1be75568d"
+   "size": 24879,
+   "sha1": "8cce419d053e6f2202a620af239060ce5970c5c8"
   },
   {
    "path": "blog/daily/miami-real-estate-news-october-29-2026.html",
-   "size": 22624,
-   "sha1": "9ff2fd78c40d44e1b49046804b47d68b3fbbe647"
+   "size": 21561,
+   "sha1": "1554aef785934a7b71ade1faa39ddaf47d24eab3"
   },
   {
    "path": "blog/daily/posts.json",
@@ -144,13 +144,13 @@
   },
   {
    "path": "blog/index.html",
-   "size": 10190,
-   "sha1": "58a986fe3f188696078150b668fecea3a958171d"
+   "size": 10562,
+   "sha1": "68e0b1d90014132e75657fe6aec55c1ae20c558d"
   },
   {
    "path": "buy.html",
-   "size": 8844,
-   "sha1": "665ec6a5b48cdedd647e09b39ac8f6a77a36d0f7"
+   "size": 10304,
+   "sha1": "a6c165fa6b8cf56f3a6b263a96095392e6889fc2"
   },
   {
    "path": "css/journal.css",
@@ -189,8 +189,8 @@
   },
   {
    "path": "homes-for-sale.html",
-   "size": 15714,
-   "sha1": "578032253d8d7c1f84db8faf83e8a5e629a06724"
+   "size": 17137,
+   "sha1": "22d5599df7dea196dcb8e13aa7107c130f484165"
   },
   {
    "path": "images/compass-logo.png",
@@ -404,8 +404,8 @@
   },
   {
    "path": "index.html",
-   "size": 37466,
-   "sha1": "87c9a3dd65c8bc018746e5ba7decbceb2d0c2ef7"
+   "size": 38955,
+   "sha1": "506984b636308596ec9d86cac78862158ff4be88"
   },
   {
    "path": "journal/articles.json",
@@ -414,38 +414,38 @@
   },
   {
    "path": "journal/buying-a-home-in-miami-during-the-holidays.html",
-   "size": 14391,
-   "sha1": "5946ba91d52241965d53c92016be9e99e2fcd695"
+   "size": 14462,
+   "sha1": "aef3737c3f7acebf6ef1789fc45cd25fad377dff"
   },
   {
    "path": "journal/firpta-explained-what-foreign-sellers-keep-at-closing.html",
-   "size": 18106,
-   "sha1": "93812dd31c4dc6df9e038fca437eacd03f0c1999"
+   "size": 18153,
+   "sha1": "30cdd9d723eae7b7085149ab241a5ad9dea5bdc1"
   },
   {
    "path": "journal/foreign-national-mortgages-miami.html",
-   "size": 18038,
-   "sha1": "2c7fbda43ee0e6a10a9d26b879a3479289c0433b"
+   "size": 18085,
+   "sha1": "090edab22cc4623a5a31967837514837663d1f6f"
   },
   {
    "path": "journal/index.html",
-   "size": 11338,
-   "sha1": "01d17f9a10ad5e86bf669316e214530b8049e786"
+   "size": 11718,
+   "sha1": "a005c8228bc1b16683e9d2bcaf4a37aa651c9c15"
   },
   {
    "path": "journal/kendall-real-estate-guide-2026.html",
-   "size": 17896,
-   "sha1": "90b4763cee138d76f3921c8df80361d0d1494e36"
+   "size": 17943,
+   "sha1": "0b20be8980531b7816c2b8742cb1e905d7b3e305"
   },
   {
    "path": "journal/what-d1-soccer-taught-me-about-negotiating.html",
-   "size": 17500,
-   "sha1": "b0650c06ce0c494effc4616344d585bb7dfecda3"
+   "size": 17547,
+   "sha1": "60496aa2c4ae22518fcceec4052ea13c426d1bcc"
   },
   {
    "path": "journal/why-so-many-brazilians-call-miami-home.html",
-   "size": 19029,
-   "sha1": "a43b254814279859e84e0bca4d0e6ba8cc452e76"
+   "size": 19076,
+   "sha1": "f6b4ee08d26a5526601db201fe049551809c8d01"
   },
   {
    "path": "js/form-relay.js",
@@ -474,8 +474,8 @@
   },
   {
    "path": "llms.txt",
-   "size": 2712,
-   "sha1": "0055ef20718e3b0e68a0b8199cd5d49e7969f85f"
+   "size": 4427,
+   "sha1": "7658ab79a852c592df635f33163136a96d3e89fd"
   },
   {
    "path": "mortgage-calculator/index.html",
@@ -484,98 +484,98 @@
   },
   {
    "path": "neighborhoods/aventura/index.html",
-   "size": 13249,
-   "sha1": "c2a37f3180c3337803bb31038de8fa55554b8ff3"
+   "size": 15045,
+   "sha1": "249f3da5ceaf8022387b5cd8d99834b3edcd6928"
   },
   {
    "path": "neighborhoods/bal-harbour/index.html",
-   "size": 13263,
-   "sha1": "5cf88bf95402f3211e0ab7263c6d38ea4881db3c"
+   "size": 15071,
+   "sha1": "445394d1bb0054028d45083dd6ee1aa1c631f9b6"
   },
   {
    "path": "neighborhoods/bay-harbor-islands/index.html",
-   "size": 13510,
-   "sha1": "01d789fed5336cbba7ef8e0e1122881528a81ac5"
+   "size": 15346,
+   "sha1": "f9171d2eedf4179c08713053cde40fafdb390b84"
   },
   {
    "path": "neighborhoods/brickell/index.html",
-   "size": 14609,
-   "sha1": "662f1a98d377b48c29f8885b6caead4b696c69e8"
+   "size": 16405,
+   "sha1": "b16a1dac7bd49b750a3c04010704334b0f2c64e7"
   },
   {
    "path": "neighborhoods/coconut-grove/index.html",
-   "size": 14024,
-   "sha1": "4084365d261bf24a4546eeff6f107824205f3ebf"
+   "size": 15840,
+   "sha1": "d128627b7d57e00e5154d0cb15f2942912325e88"
   },
   {
    "path": "neighborhoods/coral-gables/index.html",
-   "size": 14192,
-   "sha1": "2c9c6654363e0f8c644fa8aa6a3005aea7cf8fd9"
+   "size": 16004,
+   "sha1": "b93f51e5619c53c45a9a24bfcba86c3e1c83476e"
   },
   {
    "path": "neighborhoods/coral-springs/index.html",
-   "size": 13331,
-   "sha1": "b24a31c85256e3229af7b115bebe6e52b1eb70ec"
+   "size": 15144,
+   "sha1": "35175d4c28e653f18ae85c1f7349b9006d581de5"
   },
   {
    "path": "neighborhoods/cutler-bay/index.html",
-   "size": 12882,
-   "sha1": "159c4b898d32b51aad488341afede7b2e589bb25"
+   "size": 14686,
+   "sha1": "81107daf29478c47e1b9346aa1e5d7d19e5cbfa3"
   },
   {
    "path": "neighborhoods/davie/index.html",
-   "size": 13265,
-   "sha1": "8f9b2f329ab0d03aefe4b99ef1c2ae7ddb4acf06"
+   "size": 15046,
+   "sha1": "e2e26129f6a89f22b787edd14de9bd733c5f0a24"
   },
   {
    "path": "neighborhoods/design-district/index.html",
-   "size": 13629,
-   "sha1": "915dd5506ad9eb47368df8ac9caaae7b630ec6cf"
+   "size": 15477,
+   "sha1": "69f12657e9bf0d29a863f6bc52dbe1395b292d08"
   },
   {
    "path": "neighborhoods/doral/index.html",
-   "size": 12971,
-   "sha1": "90878901af13dd7766ed60e25c72012134bf577f"
+   "size": 14755,
+   "sha1": "bfaad82d48183ddb800371cd23ef1271ab762979"
   },
   {
    "path": "neighborhoods/downtown-miami/index.html",
-   "size": 14194,
-   "sha1": "4918634b3deacb373e180a091f93f59eaf1770c9"
+   "size": 16014,
+   "sha1": "42b848e444b56839af610b6c83a03136a8e985dc"
   },
   {
    "path": "neighborhoods/edgewater/index.html",
-   "size": 13602,
-   "sha1": "d95d95e4b1a504ccf632658c6b0f9aa74375e395"
+   "size": 15402,
+   "sha1": "2cd17b3aa15ee5acf1e7d8e981d8d01be2b9f154"
   },
   {
    "path": "neighborhoods/fisher-island/index.html",
-   "size": 13195,
-   "sha1": "1945af50bab116cb81e0873466a0016fd4936dc5"
+   "size": 15011,
+   "sha1": "14ec0659014ae617838adf1080dc8401c8cbbc81"
   },
   {
    "path": "neighborhoods/fort-lauderdale/index.html",
-   "size": 14015,
-   "sha1": "0becad7ee858deaac1a8f9e3566343eb51cc7039"
+   "size": 15836,
+   "sha1": "3aa162f814e3c473dc1bb530c970ddba25f2d74d"
   },
   {
    "path": "neighborhoods/hallandale-beach/index.html",
-   "size": 13885,
-   "sha1": "6af4b95eafeba42d62aac05f1c5e532ee5d2ca38"
+   "size": 15710,
+   "sha1": "9cf3a1007a5298b51b3d38989d847b4e8bc08ca3"
   },
   {
    "path": "neighborhoods/hialeah/index.html",
-   "size": 12721,
-   "sha1": "fda575651aa3f149d0f99abbc6f10bc988b9dbdd"
+   "size": 14513,
+   "sha1": "a913edc0b2a2ce677689c364ce3b1efb2f0aac58"
   },
   {
    "path": "neighborhoods/hollywood/index.html",
-   "size": 13545,
-   "sha1": "8b4170867b20dbf9a43ce0665b1030849ff965b8"
+   "size": 15342,
+   "sha1": "d9a974c8a750848c1d6051156e84c94fe6c2bb57"
   },
   {
    "path": "neighborhoods/homestead/index.html",
-   "size": 13062,
-   "sha1": "e684d98ac1797699a1b76b105b9831d8fba310ea"
+   "size": 14862,
+   "sha1": "920412fb74fae09d661e4b0792c009f742018609"
   },
   {
    "path": "neighborhoods/index.html",
@@ -584,118 +584,118 @@
   },
   {
    "path": "neighborhoods/kendall/index.html",
-   "size": 13493,
-   "sha1": "af08f3575922a016c8a7fe71fb62faaa411eb298"
+   "size": 15464,
+   "sha1": "f5192f44876c947eeaf9694eddaac0db101d5b2c"
   },
   {
    "path": "neighborhoods/key-biscayne/index.html",
-   "size": 14307,
-   "sha1": "4443d6eccf5fc91b30815d577ec12d0dae223aa6"
+   "size": 16119,
+   "sha1": "1190650a9e995e39867a0e1d7d70605d6cbdf57c"
   },
   {
    "path": "neighborhoods/lighthouse-point/index.html",
-   "size": 13669,
-   "sha1": "7e4cfa2c41b137a0f5b16b34515d7d60cfc5ddc0"
+   "size": 15494,
+   "sha1": "5359bd6ae4c8d8c1fa9db2e662602dce40821c0f"
   },
   {
    "path": "neighborhoods/little-havana/index.html",
-   "size": 13466,
-   "sha1": "6fd1fdedde7352d297cf5d5d43b7d58fcc2afcac"
+   "size": 15282,
+   "sha1": "98ba404efd4e66a26fd6c1777d5206c1bb3e49e0"
   },
   {
    "path": "neighborhoods/miami-beach/index.html",
-   "size": 14321,
-   "sha1": "b6e179aba39c0fcb730829c293a5e8cce9931ce4"
+   "size": 16129,
+   "sha1": "72a2f9dc75be3b6975f7dda1feffc2599bb112a7"
   },
   {
    "path": "neighborhoods/miami-lakes/index.html",
-   "size": 12758,
-   "sha1": "cf2959d630e58da5fe7e0bbb502be6bb9daf4a7f"
+   "size": 14566,
+   "sha1": "3cb7e7911359cba04998e9a4e24f0dc3963242fe"
   },
   {
    "path": "neighborhoods/miami-shores/index.html",
-   "size": 12977,
-   "sha1": "0a8e114eb5806ff4d696763401949b5164f88ebf"
+   "size": 14789,
+   "sha1": "431da174b750e5bc8b605c6864927c09c586439c"
   },
   {
    "path": "neighborhoods/midtown/index.html",
-   "size": 13352,
-   "sha1": "9db8a4a81545c8911cdb09317a34e039a1d8b09d"
+   "size": 15168,
+   "sha1": "448d8a9ca6566b90f9d4a46ff5e78041fc5a7a81"
   },
   {
    "path": "neighborhoods/miramar/index.html",
-   "size": 13159,
-   "sha1": "421debdc7b5dc5cfda3e9b48c8893db057038f87"
+   "size": 14948,
+   "sha1": "e1a0daa3c33e8c7ef3b0eca5f7f45a1f8e274a85"
   },
   {
    "path": "neighborhoods/north-miami/index.html",
-   "size": 12862,
-   "sha1": "3a76a52086c8aac1fde6a158c32c6304879a895d"
+   "size": 14670,
+   "sha1": "e8054eed64fdfaabfcaee886b9da0c1f85bdc708"
   },
   {
    "path": "neighborhoods/palmetto-bay/index.html",
-   "size": 13107,
-   "sha1": "6f02e857b160b4baa49b7df25bdf29800716f089"
+   "size": 14919,
+   "sha1": "c61b3d6f51aca8a97c42d893c981a5a42b14d91f"
   },
   {
    "path": "neighborhoods/parkland/index.html",
-   "size": 13168,
-   "sha1": "4d1a80e987caa297850652fc46fc14f45f45a98b"
+   "size": 14961,
+   "sha1": "be1c5d6502300d98c3441c884b8a3a0a2ddbc587"
   },
   {
    "path": "neighborhoods/pembroke-pines/index.html",
-   "size": 13534,
-   "sha1": "fe6ae001ae333f23c7ee1b818ce4356470b4ef3f"
+   "size": 15351,
+   "sha1": "0464062016d040e034fd13206866d07d8bf654f9"
   },
   {
    "path": "neighborhoods/pinecrest/index.html",
-   "size": 13014,
-   "sha1": "90041f930499e974bb443e456d090034ff57268d"
+   "size": 14814,
+   "sha1": "17254ee873ae9c5788ed8e11adebc2462d7dfaa7"
   },
   {
    "path": "neighborhoods/plantation/index.html",
-   "size": 13340,
-   "sha1": "9ed832047679b79ea37eaaa33a7904ef4edf98f8"
+   "size": 15141,
+   "sha1": "bcee49388d84d0f47f0196e2e7c95145e534349d"
   },
   {
    "path": "neighborhoods/pompano-beach/index.html",
-   "size": 13533,
-   "sha1": "ba3300d28af3ddc00a6d65050b9ee1ff21803653"
+   "size": 15346,
+   "sha1": "d3e8ab43df27e5978b9f935635fea22fa205c681"
   },
   {
    "path": "neighborhoods/south-miami/index.html",
-   "size": 13144,
-   "sha1": "246c6a699996fdb2ad7f798baa5757319761a4c9"
+   "size": 14952,
+   "sha1": "02b468a28d5793cbe2b2bce1b192f3eeb787480c"
   },
   {
    "path": "neighborhoods/sunny-isles-beach/index.html",
-   "size": 13800,
-   "sha1": "dbb7bf619a2abbeb27c06a518a1da710d9173fcd"
+   "size": 15632,
+   "sha1": "fc01d4cbd1f379d316a5eabb96a406a046102e53"
   },
   {
    "path": "neighborhoods/surfside/index.html",
-   "size": 13284,
-   "sha1": "b6ba55031d41c29192bfdf0233875d24e2b3c707"
+   "size": 15080,
+   "sha1": "bdaa9299118d388d9ba07c8affdadc851077926a"
   },
   {
    "path": "neighborhoods/upper-east-side/index.html",
-   "size": 13709,
-   "sha1": "76ff09aeec017c422a6fe4e903dd7a75018258a1"
+   "size": 15573,
+   "sha1": "4d8f6f2fb9e317caba99442fea0200a87357ef23"
   },
   {
    "path": "neighborhoods/westchester/index.html",
-   "size": 12871,
-   "sha1": "a15f5f32245fa20b388923673ae60291e2679c31"
+   "size": 14679,
+   "sha1": "54e1cffdfb1574cf753175eb690ab72a230197fb"
   },
   {
    "path": "neighborhoods/weston/index.html",
-   "size": 13501,
-   "sha1": "3a4848e377a3df177e5a4e1c208df2a07757624c"
+   "size": 15286,
+   "sha1": "8c8de374571f864dbc309bb842deb1ace2f2efd1"
   },
   {
    "path": "neighborhoods/wynwood/index.html",
-   "size": 13318,
-   "sha1": "ae368514c68367d8f911b65ff07a9e409ded107f"
+   "size": 15110,
+   "sha1": "fd4d4010820aa42d353b4a678d15ee608cd80ea7"
   },
   {
    "path": "portugues/index.html",
@@ -703,109 +703,99 @@
    "sha1": "e64d07aab249abb61871d470ff8a5d52b947897f"
   },
   {
-   "path": "post-pt.json",
-   "size": 9605,
-   "sha1": "5ade978fcaa72d81f2698a3ed19446ef0bc4f370"
-  },
-  {
-   "path": "post.json",
-   "size": 11814,
-   "sha1": "69cad009e9c1d0fe21fb475de4e72f7d024008b0"
-  },
-  {
    "path": "pt/bairros/aventura/index.html",
-   "size": 13420,
-   "sha1": "edac8f042418c4fc6df113da3074bcbf5ed26651"
+   "size": 15246,
+   "sha1": "f78051f6ccf2e7fce8ce44974702f900a19643a8"
   },
   {
    "path": "pt/bairros/bal-harbour/index.html",
-   "size": 13500,
-   "sha1": "b28a46ba7c14b15ecc7304fe9330cbef972615d9"
+   "size": 15335,
+   "sha1": "5d782b72b697414b9134566ed82d929202e66fc5"
   },
   {
    "path": "pt/bairros/bay-harbor-islands/index.html",
-   "size": 13659,
-   "sha1": "128f7aca4808b73c13dcf8057d1f2c480f4e08ac"
+   "size": 15461,
+   "sha1": "da8fa401aba0e9b3147482437274710f52b7c2e4"
   },
   {
    "path": "pt/bairros/brickell/index.html",
-   "size": 14900,
-   "sha1": "d07fd7ddc358466eeee5c6a04f81fa7f04c9548f"
+   "size": 16726,
+   "sha1": "41fc587b9f255b83e2560b953646d5025b6e1d03"
   },
   {
    "path": "pt/bairros/coconut-grove/index.html",
-   "size": 14070,
-   "sha1": "7c1ae03a0304487bf494497ba5560d4805b0e798"
+   "size": 15911,
+   "sha1": "011e20f687d8e42574220636eae8b2e8e994bee2"
   },
   {
    "path": "pt/bairros/coral-gables/index.html",
-   "size": 14408,
-   "sha1": "fc661294b3dd3f962eeb1632061ee435f8afcdc9"
+   "size": 16246,
+   "sha1": "7b5a511f38cea7cdc5d54b1a4bce835d56eda6cc"
   },
   {
    "path": "pt/bairros/coral-springs/index.html",
-   "size": 13517,
-   "sha1": "e045b4b68d3a3374309f519aeb247d0d8ea3e886"
+   "size": 15355,
+   "sha1": "4e296ecc4a08947ef6a73b7e340df1f9681520fb"
   },
   {
    "path": "pt/bairros/cutler-bay/index.html",
-   "size": 13080,
-   "sha1": "0c4e1f91a923480a899a8b846d6b90edb2d40df6"
+   "size": 14912,
+   "sha1": "7506ca8972c5247e96c2284e87b6a2a085192465"
   },
   {
    "path": "pt/bairros/davie/index.html",
-   "size": 13397,
-   "sha1": "0af69654e6369ef48b59721e85810c45bf794ffb"
+   "size": 15211,
+   "sha1": "3d2fcfc474933761388b4c0d591c893e784c3348"
   },
   {
    "path": "pt/bairros/design-district/index.html",
-   "size": 13677,
-   "sha1": "8c4492c80dc866c545b3f372544f47db02fbf34f"
+   "size": 15488,
+   "sha1": "5e6481a62d8b2a1c1f1a98a814710f6823329807"
   },
   {
    "path": "pt/bairros/doral/index.html",
-   "size": 13177,
-   "sha1": "646f443c00296b1e4bbc2297d451e3d15c98be8d"
+   "size": 14994,
+   "sha1": "03ddff6ad289db201c70b34d41f18afa6264e8c0"
   },
   {
    "path": "pt/bairros/downtown-miami/index.html",
-   "size": 14294,
-   "sha1": "f6650d3a723b0eeacd43f2726cb2019ef885d8c5"
+   "size": 16138,
+   "sha1": "940eeab2f9b853086b1fa8d80f73e66b782d9848"
   },
   {
    "path": "pt/bairros/edgewater/index.html",
-   "size": 13821,
-   "sha1": "54d04b0321642132a72e91a93b34d22d606ebb2f"
+   "size": 15650,
+   "sha1": "bb610b4abd97535d417aa86ca98f62f73317df32"
   },
   {
    "path": "pt/bairros/fisher-island/index.html",
-   "size": 13327,
-   "sha1": "2e51fc9144b9731343fa1e83272e901ac7b9d654"
+   "size": 15168,
+   "sha1": "9d5d8d8a42893583461329ac84e385a4f7b9f310"
   },
   {
    "path": "pt/bairros/fort-lauderdale/index.html",
-   "size": 14194,
-   "sha1": "37f1b2ca303d7a8c28a668f600b2b9edf513bec4"
+   "size": 15984,
+   "sha1": "c17240113410602a228deb4ba9154f39fe9a57c9"
   },
   {
    "path": "pt/bairros/hallandale-beach/index.html",
-   "size": 14063,
-   "sha1": "4ef442f63c899e7c005f39068aac68878e19a5b6"
+   "size": 15856,
+   "sha1": "76f566197cf663a0c670d0d881ed36af8a9ea10d"
   },
   {
    "path": "pt/bairros/hialeah/index.html",
-   "size": 12861,
-   "sha1": "6988b4be2ae39947fbe06ad95762b4a7d845c1ff"
+   "size": 14684,
+   "sha1": "c53da55e87f550aa2f7c59ad6a10c26df75858d1"
   },
   {
    "path": "pt/bairros/hollywood/index.html",
-   "size": 13711,
-   "sha1": "23453f7b3ebd4c29cc1c16ef5305c3b398b4fca8"
+   "size": 15537,
+   "sha1": "c1d5ef859f70c5b7ca36e5426ebe12abaf236869"
   },
   {
    "path": "pt/bairros/homestead/index.html",
-   "size": 13255,
-   "sha1": "0cf18236d584a40fdbb06a9ee75a9ce0f4fc7afe"
+   "size": 15084,
+   "sha1": "f5aa3de8f1c78ef851dd80510b7b4e1b906b719c"
   },
   {
    "path": "pt/bairros/index.html",
@@ -814,118 +804,118 @@
   },
   {
    "path": "pt/bairros/kendall/index.html",
-   "size": 13572,
-   "sha1": "9e92c7371d2112cb769edb4e6cfe31e28d2545d5"
+   "size": 15420,
+   "sha1": "a7edb755dee9845ab2574474ceb7a668135b7b97"
   },
   {
    "path": "pt/bairros/key-biscayne/index.html",
-   "size": 14401,
-   "sha1": "f94972b18954c7b5f3fe29e53962bceee1769157"
+   "size": 16239,
+   "sha1": "778b441f72d5036f761db5fb7290e7cf08c2920b"
   },
   {
    "path": "pt/bairros/lighthouse-point/index.html",
-   "size": 13848,
-   "sha1": "b0cce793a7db8b2721fbc8d2b9f78d9f6c25819a"
+   "size": 15641,
+   "sha1": "3700692c10c299e93ac9eebf0b9332dfd08a3ade"
   },
   {
    "path": "pt/bairros/little-havana/index.html",
-   "size": 13674,
-   "sha1": "fe059bcd98e8e901f8cc67945a22231f5bf2c271"
+   "size": 15515,
+   "sha1": "be2c13f28295d5dce8c35cea6b35b65490e32b08"
   },
   {
    "path": "pt/bairros/miami-beach/index.html",
-   "size": 14566,
-   "sha1": "75b075046cdcd5d092bdbab2d6138012b28f7bb2"
+   "size": 16401,
+   "sha1": "7d89f34ac5f20aa684028981c51507eeb60efa8c"
   },
   {
    "path": "pt/bairros/miami-lakes/index.html",
-   "size": 12922,
-   "sha1": "d99bc7bb4eda95d0f1d3f9fa4b459c861254d515"
+   "size": 14757,
+   "sha1": "47f3aaf9e1531557a85beeccdfb476caf90af75f"
   },
   {
    "path": "pt/bairros/miami-shores/index.html",
-   "size": 13130,
-   "sha1": "6cf16fc0c31e0264aa35ce8a44216a6837db2f24"
+   "size": 14968,
+   "sha1": "368b5608db173a5051f569a97fb9149b27c928dc"
   },
   {
    "path": "pt/bairros/midtown/index.html",
-   "size": 13487,
-   "sha1": "aac68181b64f3554f814af86c35b6fcb15d57d64"
+   "size": 15328,
+   "sha1": "8750b4d7044a5120452d1712d6f4c2b9a84b9291"
   },
   {
    "path": "pt/bairros/miramar/index.html",
-   "size": 13370,
-   "sha1": "40be2c619a159e5699a3daf7ea0acfbff9ed6ce6"
+   "size": 15190,
+   "sha1": "4202db393260757f2550950725915bd174fd7b1d"
   },
   {
    "path": "pt/bairros/north-miami/index.html",
-   "size": 13055,
-   "sha1": "9942b90b3d1921da14ff2517160947a296917e09"
+   "size": 14890,
+   "sha1": "84f6054ec3222c183fffeb36b9066dfacf7e909e"
   },
   {
    "path": "pt/bairros/palmetto-bay/index.html",
-   "size": 13332,
-   "sha1": "a53f7c2327c9f5603cde74fe7923c3474137f345"
+   "size": 15170,
+   "sha1": "c6f1c233dbe6649582c97d2bd0069cf8eb300655"
   },
   {
    "path": "pt/bairros/parkland/index.html",
-   "size": 13379,
-   "sha1": "b2efdfd827f78578b3e0d1c297d4d13c7b9a668a"
+   "size": 15202,
+   "sha1": "652722a1aa3c2e1bf91ad83cff62106a09bff8f4"
   },
   {
    "path": "pt/bairros/pembroke-pines/index.html",
-   "size": 13733,
-   "sha1": "2b7aec7838de9d94c9b3a6d9448f210a81ea6ce0"
+   "size": 15574,
+   "sha1": "8f30ac9d82bdd9bfc7d66cd84fd8802d53a3fa9c"
   },
   {
    "path": "pt/bairros/pinecrest/index.html",
-   "size": 13299,
-   "sha1": "ad8196fcac597f758cdbd332fd41efe71a69beb5"
+   "size": 15128,
+   "sha1": "22a0dd404d5ca8376f9c05717dc5e77c60a7a0e5"
   },
   {
    "path": "pt/bairros/plantation/index.html",
-   "size": 13460,
-   "sha1": "62af86983310a475f9472de1f14cfa0e1061010a"
+   "size": 15289,
+   "sha1": "ea874d370849e12dc587bdcea0477ec747455c90"
   },
   {
    "path": "pt/bairros/pompano-beach/index.html",
-   "size": 13670,
-   "sha1": "8b2218980c9073f12fa8923e53edb407f6d9b8e2"
+   "size": 15508,
+   "sha1": "c854079ded3db089a334a5486800e019bca12cf6"
   },
   {
    "path": "pt/bairros/south-miami/index.html",
-   "size": 13270,
-   "sha1": "36f94e788ddd181694e4c5ab5e8984b1e0d7524b"
+   "size": 15105,
+   "sha1": "e961ee17fba88f4f052349e090739955453e2621"
   },
   {
    "path": "pt/bairros/sunny-isles-beach/index.html",
-   "size": 14047,
-   "sha1": "90bd4e965847ee4361d2989c568021fc49274f3c"
+   "size": 15846,
+   "sha1": "c29a51e21c5ef6f390545825efb6eea910df4cfb"
   },
   {
    "path": "pt/bairros/surfside/index.html",
-   "size": 13560,
-   "sha1": "dfa08552ea9e0b960ca48762bf2db1fe67716cd5"
+   "size": 15386,
+   "sha1": "dd5ddf8fbc52756c825fcec79fa69eeb9dffa64c"
   },
   {
    "path": "pt/bairros/upper-east-side/index.html",
-   "size": 13878,
-   "sha1": "5fb7e26194fcf11164a84140a609e66134cfdec7"
+   "size": 15700,
+   "sha1": "69577f650ca63c348604ea90f2bcdd9517e98ae5"
   },
   {
    "path": "pt/bairros/westchester/index.html",
-   "size": 13032,
-   "sha1": "9bdfe9c5d4ee2e42fb9af6385c5da389b0abf99c"
+   "size": 14867,
+   "sha1": "dd6b66a2eae2c919b72009cbac4d9e0a4ca293fe"
   },
   {
    "path": "pt/bairros/weston/index.html",
-   "size": 13725,
-   "sha1": "911cb20a0f10b0813aeee5d6c7ff6ce01b613b76"
+   "size": 15542,
+   "sha1": "d83614c71173544dd1e62222f2b2b6917d990341"
   },
   {
    "path": "pt/bairros/wynwood/index.html",
-   "size": 13452,
-   "sha1": "29677c2e45bed09d09a8883b350b7519f90c5cac"
+   "size": 15275,
+   "sha1": "d39c011e8d58d6a8afd8784a48a08bd4447e9157"
   },
   {
    "path": "pt/calculadora/index.html",
@@ -954,23 +944,23 @@
   },
   {
    "path": "pt/mercado/mercado-imobiliario-miami-semana-11-de-novembro-de-2026.html",
-   "size": 20989,
-   "sha1": "603db8b7d73004b67593d5076827d1ed0d813616"
+   "size": 20267,
+   "sha1": "cbd91caf99fd7152c89e1db5dafc06a10b7e78ab"
   },
   {
    "path": "pt/mercado/mercado-imobiliario-miami-semana-13-de-novembro-de-2026.html",
-   "size": 21019,
-   "sha1": "d5e46a6a741f29433261d0656cceecaaf1566915"
+   "size": 20297,
+   "sha1": "8f14b68d8253c39cb6ce30c6cdb758d7456888dd"
   },
   {
    "path": "pt/mercado/mercado-imobiliario-miami-semana-20-de-novembro-de-2026.html",
-   "size": 21962,
-   "sha1": "13af7e27e62d9c9c3d76dc0f5ff551f95f496cc1"
+   "size": 21240,
+   "sha1": "253208d87e59b858ed7cafcc394c32e08b6bc31d"
   },
   {
    "path": "pt/mercado/mercado-imobiliario-miami-semana-30-de-novembro-de-2026.html",
-   "size": 24499,
-   "sha1": "6be3d3599bdc12172b81b8a93b4c435bd6f636a1"
+   "size": 23777,
+   "sha1": "89f505c3c6f038356515c98a8dfb65a41e5bf25e"
   },
   {
    "path": "pt/mercado/posts.json",
@@ -979,18 +969,18 @@
   },
   {
    "path": "robots.txt",
-   "size": 69,
-   "sha1": "992902518333d87726edbc3e0ca2c7089c4dddf4"
+   "size": 550,
+   "sha1": "962f7986ab5b555007a68001517bd1096cedbd74"
   },
   {
    "path": "sell.html",
-   "size": 13239,
-   "sha1": "25cda0f0fa1bb97e21fd70ef9793754994881834"
+   "size": 14664,
+   "sha1": "fa908139f01d80463c804c685580e2f9f7ea001f"
   },
   {
    "path": "sitemap.xml",
-   "size": 20474,
-   "sha1": "a3d59cc3a6fa299e5463345eb2758858192f45dc"
+   "size": 21705,
+   "sha1": "287a737826ad7ea10dd6b5dfc298fb8233460c1a"
   },
   {
    "path": "thank-you.html",
