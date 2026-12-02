@@ -1,6 +1,6 @@
 {
  "site": "https://realtorvini.com",
- "generated": "2026-12-01T20:38:13Z",
+ "generated": "2026-12-02T11:04:34Z",
  "files": [
   {
    "path": "404.html",
@@ -144,8 +144,8 @@
   },
   {
    "path": "blog/index.html",
-   "size": 10562,
-   "sha1": "68e0b1d90014132e75657fe6aec55c1ae20c558d"
+   "size": 10538,
+   "sha1": "1a5e17178db73077a50a2650604d3fe5ca907364"
   },
   {
    "path": "brazilian-realtor-miami.html",
@@ -629,8 +629,8 @@
   },
   {
    "path": "journal/articles.json",
-   "size": 4361,
-   "sha1": "a5afe5f941d26b30f2f65c0a8f34a9d10c2de1a5"
+   "size": 4804,
+   "sha1": "53133126370515c339a7450fb43b2d22137e0866"
   },
   {
    "path": "journal/best-neighborhoods-miami-brazilian-families.html",
@@ -654,8 +654,8 @@
   },
   {
    "path": "journal/index.html",
-   "size": 13782,
-   "sha1": "2af4eba8845fc5a8ed92bc55f03c643457167d51"
+   "size": 13912,
+   "sha1": "22d3d5f961815453dd5d1cbc6d869ac8f167268c"
   },
   {
    "path": "journal/investing-in-miami-real-estate-brazilian-investors.html",
@@ -671,6 +671,11 @@
    "path": "journal/relocating-to-miami-from-brazil.html",
    "size": 21919,
    "sha1": "23737a55501a30a5475af19884f3f7f407476f43"
+  },
+  {
+   "path": "journal/selling-without-an-agent-miami-numbers.html",
+   "size": 18543,
+   "sha1": "34eb426aa9379060d3cadd03641a83fb84f7d62d"
   },
   {
    "path": "journal/what-d1-soccer-taught-me-about-negotiating.html",
@@ -1229,8 +1234,8 @@
   },
   {
    "path": "sitemap.xml",
-   "size": 29691,
-   "sha1": "293d3d9d1d6ce50eaebc9c08db2fe6bc15428eff"
+   "size": 29870,
+   "sha1": "ddc99b31a9e00188eb71bc728cefa92ee5190768"
   },
   {
    "path": "thank-you.html",
