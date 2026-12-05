@@ -1,6 +1,6 @@
 {
  "site": "https://realtorvini.com",
- "generated": "2026-12-02T11:13:39Z",
+ "generated": "2026-12-05T16:53:07Z",
  "files": [
   {
    "path": "404.html",
@@ -34,13 +34,13 @@
   },
   {
    "path": "blog/daily/feed.xml",
-   "size": 12009,
-   "sha1": "8351c2f0945f09f35007608d86f3d24b9e3827b4"
+   "size": 12613,
+   "sha1": "bb407edd7da5c9bb14755b39e1761dd7a6148e48"
   },
   {
    "path": "blog/daily/index.html",
-   "size": 25825,
-   "sha1": "5ec5e205363294074dac1e5583a47fb8f1ff26c9"
+   "size": 26734,
+   "sha1": "d8bb21656e91860146e3337dea612435b6039f45"
   },
   {
    "path": "blog/daily/miami-real-estate-news-december-1-2026.html",
@@ -51,6 +51,11 @@
    "path": "blog/daily/miami-real-estate-news-december-2-2026.html",
    "size": 28595,
    "sha1": "ca2f44a01168f75a6503692f84857e64b9e41bcc"
+  },
+  {
+   "path": "blog/daily/miami-real-estate-news-december-5-2026.html",
+   "size": 25559,
+   "sha1": "907a2401642be4454156bf563dfc7137a05846bd"
   },
   {
    "path": "blog/daily/miami-real-estate-news-november-11-2026.html",
@@ -144,18 +149,23 @@
   },
   {
    "path": "blog/daily/posts.json",
-   "size": 9392,
-   "sha1": "ee36f241ee6eb8b766bd76cf2c276b4f61c7dee7"
+   "size": 9880,
+   "sha1": "65694a114e9998d27716ee2d936077788f99972c"
   },
   {
    "path": "blog/index.html",
-   "size": 10521,
-   "sha1": "2b2f2a142fb4f007e552fce2f690e461b87d8055"
+   "size": 10499,
+   "sha1": "14fbb1f28b0f6faaeccf572ddcc705f457a6ba9f"
   },
   {
    "path": "brazilian-realtor-miami.html",
    "size": 22528,
    "sha1": "1f2413bac750675145e48b9f9f1d701e8d802634"
+  },
+  {
+   "path": "build_daily.py",
+   "size": 24757,
+   "sha1": "428cec697935cd8c622b424b24aa809f50772dab"
   },
   {
    "path": "buy.html",
@@ -174,8 +184,8 @@
   },
   {
    "path": "data/market.json",
-   "size": 89,
-   "sha1": "8084ee451414efddbd6029b39ff55c578c5c1235"
+   "size": 88,
+   "sha1": "24caf3d246d759129a1d07d980a5c370897f9e87"
   },
   {
    "path": "es/barrios/aventura/index.html",
@@ -403,6 +413,11 @@
    "sha1": "df9f3c9435599735fde47875c87539c39e80c1da"
   },
   {
+   "path": "gh_pages.py",
+   "size": 2494,
+   "sha1": "9de9b6c2735354bab9a3ed48c305678bb8db4ede"
+  },
+  {
    "path": "guias/guia-comprador-brasileiro-miami.pdf",
    "size": 671159,
    "sha1": "21901c32ec5e3ac41eb2dd60e9fd735731648644"
@@ -516,6 +531,11 @@
    "path": "images/daily/2026-12-02.jpg",
    "size": 84581,
    "sha1": "0d80a69718150c77b8d977e1dd98b6e0002cd87a"
+  },
+  {
+   "path": "images/daily/2026-12-05.jpg",
+   "size": 87894,
+   "sha1": "576105993c0e28d8b4f39f1a7cdf9d656db04e02"
   },
   {
    "path": "images/daily/pt-2026-11-11.jpg",
@@ -948,6 +968,11 @@
    "sha1": "71b449dd77b26638ee825b2295010c2f91cf2a9e"
   },
   {
+   "path": "patch_site.py",
+   "size": 14025,
+   "sha1": "30e5bea46eab641c72975370a27fa76934e6ce8e"
+  },
+  {
    "path": "portugues/index.html",
    "size": 368,
    "sha1": "e64d07aab249abb61871d470ff8a5d52b947897f"
@@ -1243,9 +1268,19 @@
    "sha1": "fa908139f01d80463c804c685580e2f9f7ea001f"
   },
   {
+   "path": "seo_geo.py",
+   "size": 20325,
+   "sha1": "875d697384d7b11e73fa00930eda82a679cdd9b4"
+  },
+  {
    "path": "sitemap.xml",
-   "size": 30057,
-   "sha1": "2619c6d7e423217ee4ea395f95453df8b3e7174a"
+   "size": 30243,
+   "sha1": "ffc266d7a7e5fbd590b3cbdd11002700c349adfa"
+  },
+  {
+   "path": "sync_site.py",
+   "size": 4187,
+   "sha1": "1ad12629fbc94cfb913031e84e8597a6854faf0f"
   },
   {
    "path": "thank-you.html",

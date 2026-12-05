@@ -1,78 +1,97 @@
 {
-  "date": "2026-12-01",
-  "headline": "December Opens at 7.21% — Condo Milestone Inspections Hit a 30-Year Deadline and Investors Eye Amendment 3 Tax Caps",
-  "description": "Rates hold at 7.21% heading into December. Mid-1990s condo buildings face a December 31 milestone inspection deadline, and rental property investors gain from Amendment 3's new assessment caps.",
-  "intro": "December opens on three distinct notes for Miami real estate: mortgage rates are frozen at 7.21% with forecasters calling 7% the floor through 2027, condo buildings that opened in 1996 hit a Florida-law milestone inspection deadline at the end of this month, and rental property investors are running the numbers on the tax cap benefits that Amendment 3 delivered last month.",
+  "date": "2026-12-05",
+  "headline": "Rates Hold at 7.21% as Art Basel Crowds Miami and the Best Buying Window Closes Today",
+  "description": "Freddie Mac's Dec. 3 survey: 30-yr at 7.21%, 15-yr falls to 6.50%. Art Basel luxury projects. Realtor.com's optimal buying window ends today. Palm Beach leads U.S. wealth migration.",
+  "intro": "Saturday, December 5. Art Basel Miami Beach is in its final hours, mortgage rates are holding steady, and today is the last day of what Realtor.com calls Miami's best window to buy — with 35% less competition and 7% more listings than any other week of the year.",
   "snapshot": [
-    {"value": "7.21%", "label": "30-year mortgage rate", "note": "Freddie Mac, Nov. 25, 2026"},
-    {"value": "Dec. 31", "label": "Condo milestone inspection deadline", "note": "30-year buildings under FL statute 553.899"},
-    {"value": "7%+", "label": "MBA mortgage rate forecast", "note": "Through all of 2027"}
+    {"value": "7.21%", "label": "30-yr fixed", "note": "Freddie Mac, Dec. 3"},
+    {"value": "6.50%", "label": "15-yr fixed", "note": "Down from 6.54%"},
+    {"value": "35.4%", "label": "Less competition", "note": "Miami buyers, this week"},
+    {"value": "$22.7B", "label": "Palm Beach net inflows", "note": "2019–2023 IRS data"}
   ],
   "stories": [
     {
-      "tag": "Condo Law · Miami-Dade",
-      "headline": "Florida's 30-Year Condo Inspection Deadline Falls on December 31 — What Every Buyer and Seller Should Know",
+      "tag": "Mortgage Rates",
+      "headline": "15-Year Rate Slips to 6.50% — 30-Year Holds at 7.21% for the Third Straight Week",
       "body": [
-        "Florida Statute 553.899 requires a milestone structural inspection for condo buildings within 30 years of receiving their certificate of occupancy. That means buildings that opened in 1996 hit their mandatory first inspection deadline on December 31, 2026 — this month. Shane Van Anderson's 2026 overview of milestone inspections and SIRS reports confirmed the ongoing wave of compliance deadlines rolling through Miami's 1990s condo inventory, and Berger Singerman's law firm alert called them 'crucial deadlines approaching' on structural integrity reserve requirements. HB 913 (signed 2025) further modified the condo safety framework under a Mondaq analysis titled 'Florida HB 913 Guide: 2026 Impacts.'",
-        "For buyers, the practical question is whether the building under contract has completed its milestone inspection and what the engineer found. A first milestone inspection that reveals structural deficiencies triggers a Phase 2 inspection within 180 days. A building that has not yet completed its Phase 1 inspection but is at the 30-year mark faces state penalties and, critically, potential lender scrutiny. Associations that have not funded reserves to the level indicated in their Structural Integrity Reserve Study may face special assessments — a material fact for any unit sale."
+        "Freddie Mac's Primary Mortgage Market Survey, released December 3, 2026, shows the 30-year fixed-rate mortgage unchanged at 7.21% for the third consecutive week. The 15-year fixed fell to 6.50%, down from 6.54% the week before — the lower of the two rates now reflecting a modest easing in shorter-term financing.",
+        "Freddie Mac chief economist Sam Khater said: 'Mortgage rates have remained within a narrow range in recent weeks, which has led to a gradual uptick in purchase applications.' Purchase application volume has ticked up — a sign that buyers are adjusting to rates in the low-to-mid 7% range rather than waiting for a sharper drop.",
+        "The forward outlook remains flat. The Mortgage Bankers Association forecasts the 30-year rate will average 7.3% through the rest of 2026, then ease to 7.1–7.2% in 2027. Fannie Mae's housing forecast also projects 7.2% at year-end 2026, holding through most of next year. No forecaster currently expects a return to the 6% range before 2028."
       ],
-      "take": "Every condo offer I write includes a due-diligence checklist that starts with the milestone inspection status and the reserve study. For 1990s buildings, those two documents will tell you more about the real cost of ownership than the list price will. If your agent isn't pulling them, that's worth asking about.",
+      "take": "Rates have been in a 7.00–7.30% corridor for two months. The 15-year at 6.50% is relevant for buyers who can handle a higher payment in exchange for significant long-term savings — worth modeling if you plan to hold for 10+ years or refinance within five.",
       "sources": [
-        {"name": "Shane Van Anderson", "url": "https://shanevanderson.com/blog/florida-condo-milestone-inspections-and-sirs-reports-in-2026"},
-        {"name": "Berger Singerman", "url": "https://bergersingerman.com/news-insights/crucial-deadlines-are-approaching-relating-to-the-structural-integrity-reserve-study-required-for-condominiums"},
-        {"name": "Mondaq (HB 913 Guide)", "url": "https://www.mondaq.com/unitedstates/real-estate/1766686/florida-hb-913-guide-2026-impacts"}
+        {"name": "Signal News Binghamton (Freddie Mac PMMS Dec. 3)", "url": "https://www.signalnewsbinghamton.com/2026/12/03/freddie-mac-mortgage-rates-december-3-2026/"},
+        {"name": "Yahoo Finance (Freddie Mac PMMS Dec. 3)", "url": "https://finance.yahoo.com/personal-finance/mortgages/article/mortgage-rates-today-december-3-2026/"}
       ]
     },
     {
-      "tag": "Tax Policy · Investors",
-      "headline": "Amendment 3 Passed — Miami Rental Property Owners Stand to Gain, but the Full Picture Is More Complicated",
+      "tag": "Luxury Market",
+      "headline": "Art Basel Brings Luxury Buyers to Miami — But Most Return in January to Close",
       "body": [
-        "Florida voters approved Amendment 3 in November 2026, delivering what Fox 13 described as 'historic property tax caps.' Florida Realtors, which ran a 'Vote Yes on 3' campaign, confirmed passage. For homestead owners the benefit is clear. But Bay News 9 reported that the amendment could also offer meaningful tax savings for investors who own rental properties, as the caps extend to non-homestead holdings. That investor angle has received less attention than the owner-occupied benefits.",
-        "Newsweek ran a piece warning the Florida property tax change is 'bad news for renters,' noting that landlords gaining tax relief have little regulatory incentive to pass those savings to tenants. Bisnow separately reported that commercial real estate could bear a higher share of local tax burdens as capped residential assessments shift the revenue math for county and municipal governments. For investors evaluating Miami rental properties, Amendment 3 is a tailwind — but the net benefit depends on how Miami-Dade's commission responds on millage rates."
+        "Art Basel Miami Beach, running through today (December 4–6), draws an estimated 93,000 visitors and 272 gallery exhibitors from more than 40 countries to the Miami Beach Convention Center. The fair has long been a showcase for the city's luxury real estate market, and developers time their events and open houses to coincide with Art Week (November 30 through today).",
+        "Among the projects actively courting Art Basel traffic: Cipriani Residences Brickell (from $1.9M), Raffles Residences Coconut Grove (from $4.5M), Villa Miami in Edgewater (from $5.8M), and Rivage Bal Harbour (from $10M). Brokers report that Art Week traffic generates serious inquiries — but that most buyers tour during the fair and return to South Florida in January or February, when they're ready to sign.",
+        "The pattern reflects a broader luxury dynamic in Miami: ultra-high-net-worth buyers treat Art Week as a due-diligence trip, not a closing trip. Those who attend tend to already have a shortlist; Art Week refines it."
       ],
-      "take": "Tax caps that reduce annual assessment growth are real savings on a rental property held for ten years. But Miami-Dade can adjust millage rates to compensate for lower assessed values, which means the benefit isn't guaranteed forever. I underwrite every rental deal with current and projected tax figures. Don't assume last year's tax bill is next year's.",
+      "take": "If you're a buyer or seller in the $2M–$10M+ range, Art Basel traffic is a real signal — not just optics. Sellers who had open houses this weekend may see follow-up offers in January. Buyers who toured projects this week should expect developers to reconnect in the next two to three weeks.",
       "sources": [
-        {"name": "Fox 13 News", "url": "https://www.fox13news.com/news/florida-amendment-3-voters-pass-historic-property-tax-caps"},
-        {"name": "Bay News 9", "url": "https://baynews9.com/fl/tampa/news/2026/09/30/amendment--could-offer-tax-savings-for-investors-that-own-rental-properties"},
-        {"name": "Newsweek", "url": "https://www.newsweek.com/florida-property-tax-change-bad-news-renters-12303736"},
-        {"name": "Florida Realtors", "url": "https://www.floridarealtors.org/news-media/news-articles/2026/11/florida-voters-approve-amendment-3"}
+        {"name": "Ivan & Mike Team (Art Basel Miami real estate)", "url": "https://www.ivanandmike.com/blog/art-basel-miami-real-estate/"},
+        {"name": "MIAMI Realtors December 4 Digest", "url": "https://www.miamirealtors.com/news/"}
       ]
     },
     {
-      "tag": "Mortgage Rates · 2027 Outlook",
-      "headline": "7.21% Holds Into December and Forecasters Say Rates Stay Above 7% Through 2027",
+      "tag": "Buyer Strategy",
+      "headline": "Today Is the Last Day of Miami's Best Window to Buy, Per Realtor.com's 2026 Study",
       "body": [
-        "The 30-year fixed rate stood at 7.21% in the November 25 Freddie Mac Primary Mortgage Market Survey — the last reading before December begins, with the next one due Thursday, December 4. Globe Newswire confirmed the number on November 25; Norada Real Estate added that buyers heading into December face the same rate picture that has persisted since late summer.",
-        "The outlook for relief is not encouraging. The Mortgage Bankers Association, as reported by NowBAM, forecasts mortgage rates above 7% through all of 2027. National Mortgage News cited MBA's posture: 'with 7% rates into 2027.' MPA Magazine reported that Fannie Mae has dramatically raised its 2027 mortgage rate expectations. For Miami buyers, this means December's low-competition market — fewer buyers touring, more motivated sellers — may be more valuable than a rate drop that isn't coming until 2028."
+        "Realtor.com's 2026 Best Time to Buy report identifies the week of November 29 through December 5 as the single best week of the year to purchase a home in Miami. That window closes today.",
+        "The study found that buyers who purchased during this window in Miami faced 35.4% less competition than the annual average, with homes priced 3.7% below their seasonal peak. Active listing counts were 7% higher than average, and homes stayed on the market 14 extra days — giving buyers more time to negotiate.",
+        "Hannah Jones, Realtor.com senior economic analyst, explained the dynamic: sellers who list in late November are often more motivated, inventory from the summer hasn't yet been absorbed, and the typical seasonal slowdown reduces buyer demand. 'The best time to buy is when everyone else thinks it's the wrong time to buy,' Jones said."
       ],
-      "take": "7.21% is the floor now, not a ceiling. The buyers getting the best deals in Miami this December are the ones who stopped waiting for a signal that the data says won't arrive for at least a year. December in Miami has historically rewarded buyers who show up when others don't.",
+      "take": "The 'best time to buy' window is a statistical average across years — but the underlying conditions (more motivated sellers, lower competition, more time to negotiate) are real. If you've been waiting for the right moment, the runway is narrow. I'm available today and this weekend to tour anything that's caught your eye.",
       "sources": [
-        {"name": "Globe Newswire", "url": "https://www.globenewswire.com/news-release/2026/11/25/3410486/0/en/mortgage-rates-dip-to-7-21.html"},
-        {"name": "Norada Real Estate", "url": "https://www.noradarealestate.com/blog/mortgage-rates-drop-7-21-percent-giving-buyers-fresh-relief-ahead-december/"},
-        {"name": "NowBAM (MBA Forecast)", "url": "https://nowbam.com/mortgage-rates-above-7-through-2027-according-to-mbas-latest-forecast/"},
-        {"name": "MPA Magazine", "url": "https://www.mpamag.com/us/mortgage-industry/market-updates/fannie-mae-just-dramatically-upped-its-2027-mortgage-rate-expectations/593529"}
+        {"name": "Florida Realtors (Realtor.com 2026 Best Time to Buy Report)", "url": "https://www.floridarealtors.org/news-media/news-articles/2026/11/whens-best-time-buy-home-florida"},
+        {"name": "MIAMI Realtors December 4 Digest", "url": "https://www.miamirealtors.com/news/"}
+      ]
+    },
+    {
+      "tag": "South Florida Demand",
+      "headline": "Palm Beach County Leads All U.S. Counties for Domestic Income Inflows — $22.7B Net Gain Since 2019",
+      "body": [
+        "Palm Beach County ranked first among all U.S. counties for net income inflows from domestic migration between 2019 and 2023, according to IRS tax return data analyzed by MIAMI Realtors. The county recorded a net gain of $22.7 billion in adjusted gross income over that five-year period — the highest of any county in the nation.",
+        "In 2023 alone, Palm Beach County attracted $3.04 billion in net new income from people relocating from other states, primarily from New York, New Jersey, Connecticut, California and Illinois. Miami-Dade and Broward counties also posted positive inflows during the same period, reinforcing South Florida's position as the country's leading domestic migration destination.",
+        "The data captures a structural shift: high-income households that relocated to South Florida during and after the pandemic have largely stayed, and new arrivals continue to come. The IRS migration data lags by roughly two years, meaning these figures reflect moves completed through 2023 — before the latest wave of financial-sector and tech relocations."
+      ],
+      "take": "Wealth migration is the bedrock story behind South Florida's demand resilience. When more than $22 billion in income moves into a region, that's not a trend — it's a structural shift in where America's highest earners choose to live. Miami-Dade and Broward benefit directly: buyers relocating from Palm Beach often upgrade to waterfront or new construction in Brickell, Coconut Grove and Coral Gables.",
+      "sources": [
+        {"name": "MIAMI Realtors (IRS migration data, March 2026)", "url": "https://www.miamirealtors.com/news/2026/03/palm-beach-county-leads-nation-income-migration/"}
       ]
     }
   ],
   "faq": [
     {
-      "q": "What is a milestone inspection for Florida condos and what happens if a building misses the deadline?",
-      "a": "A milestone inspection is a structural integrity inspection required by Florida Statute 553.899 for condo buildings at their 25th or 30th year of age (depending on proximity to saltwater). Buildings that opened in 1996 have a December 31, 2026 deadline for their first milestone inspection. A building that misses it faces state penalties. If the inspection reveals structural problems, a more detailed Phase 2 inspection is required within 180 days. For buyers, an upcoming or overdue milestone inspection is a material disclosure issue — it can affect the association's insurance, the building's ability to pass lending requirements, and the risk of future special assessments."
+      "q": "What is the current 30-year mortgage rate in Miami?",
+      "a": "As of December 3, 2026, the national average 30-year fixed mortgage rate is 7.21%, according to Freddie Mac's Primary Mortgage Market Survey. The 15-year fixed rate fell to 6.50% that same week."
     },
     {
-      "q": "How does Florida Amendment 3 affect people who own investment properties and rental condos in Miami?",
-      "a": "Amendment 3, approved by Florida voters in November 2026, established new property tax assessment caps that go beyond the homestead exemption. Bay News 9 reported that investors with rental properties stand to benefit from the caps' extension to non-homestead holdings. The practical effect is that your rental property's assessed value — the basis for your annual property tax bill — will grow more slowly than it has in recent years. That said, Miami-Dade's commission sets the local millage rate, and if the county faces revenue shortfalls from capped residential assessments, it can raise millage rates. Investors should model their returns under both a full-benefit and a partial-benefit scenario."
+      "q": "Is Art Basel a good time to buy luxury real estate in Miami?",
+      "a": "Art Basel Miami Beach draws serious luxury buyers and generates real estate inquiries, but most deals close in January or February — not during Art Week itself. It is a good time to tour projects and meet brokers, but expect decisions to follow two to four weeks later."
     },
     {
-      "q": "Should I buy a condo in Miami in December 2026 given rates at 7.21%?",
-      "a": "December in Miami typically offers a window that buyers in other months don't get: fewer competing offers, more motivated sellers, and year-end pricing concessions. At 7.21%, the monthly payment on a $400,000 mortgage runs roughly $2,720. The MBA forecasts rates staying above 7% through 2027, which means waiting for a better rate likely costs you a year of appreciation and competitive spring market dynamics instead. If you're evaluating a condo specifically, make sure the building has completed its milestone inspection and has an up-to-date reserve study — that due diligence matters more than timing the market right now."
+      "q": "When is the best time to buy a home in Miami?",
+      "a": "Realtor.com's 2026 Best Time to Buy report says the week of November 29 through December 5 is statistically the best week to purchase in Miami — with 35.4% less competition, prices 3.7% below seasonal peak, and 7% more listings than the annual average. That window closes December 5."
+    },
+    {
+      "q": "Why is Palm Beach County real estate so expensive?",
+      "a": "Palm Beach County led all U.S. counties in domestic income migration from 2019 to 2023, attracting $22.7 billion in net new income, per IRS data. This sustained influx of high-earning residents drives sustained demand for housing and keeps prices elevated."
     }
   ],
-  "bottomline": "December 2026 opens with rates locked at 7.21%, a condo inspection deadline 30 days away, and a new tax cap that investors are still parsing. The buyers who act in December often do better than the ones who wait for February's competition and identical rates. For condo purchases specifically, inspection compliance and reserve funding are the filters that separate safe deals from expensive surprises — in any month, at any rate.",
+  "bottomline": "Three things worth acting on today: (1) If you have been watching the market and waiting for the right moment, today is literally the last day of what Realtor.com identifies as Miami's most favorable buying week — 35% less competition, more listings, more negotiating room. (2) If you are selling in the $2M+ range and had Art Basel open-house traffic, expect follow-up in the next two to three weeks — position your home for a January offer. (3) The rate picture is clear: 7.21% is likely the floor for the near term. Modeling your purchase around 7% to 7.3% is reasonable planning.",
   "pt_summary": [
-    "Dezembro começa com a taxa de financiamento de 30 anos travada em 7,21% ao ano, confirmada pelo Freddie Mac em 25 de novembro. O Mortgage Bankers Association projeta juros acima de 7% ao longo de 2027 inteiro — ou seja, esperar por uma queda dramática provavelmente significa perder um ano de valorização e enfrentar mais concorrência na primavera.",
-    "Dois assuntos urgentes para quem avalia apartamentos em condomínio na Flórida: primeiro, prédios inaugurados em 1996 têm prazo até 31 de dezembro de 2026 para realizar a inspeção de integridade estrutural exigida pela lei estadual (Florida Statute 553.899). Prédios sem a inspeção completa enfrentam penalidades e potenciais dificuldades de financiamento — o que afeta diretamente a venda e compra de unidades. Segundo, a Emenda 3, aprovada em novembro, cria benefícios fiscais para investidores com imóveis de aluguel — mas o efeito real depende de como o condado ajusta as alíquotas. Antes de fazer qualquer oferta em apartamento em Miami, peço sempre o relatório de reservas e o status da inspeção estrutural."
+    "Taxas de juros: a Freddie Mac divulgou na quarta-feira, 3 de dezembro, que o financiamento imobiliário de 30 anos permanece em 7,21% pela terceira semana consecutiva. O prazo de 15 anos caiu para 6,50%, ante 6,54% na semana anterior.",
+    "Art Basel: a maior feira de arte do mundo encerra hoje em Miami Beach, com 272 galerias de mais de 40 países. Os projetos de luxo mais vistos durante a semana incluem Cipriani Brickell (a partir de US$ 1,9 milhão) e Raffles Coconut Grove (a partir de US$ 4,5 milhões). A maioria dos compradores de alto padrão fecha contratos em janeiro ou fevereiro, após a visita durante o evento.",
+    "Melhor semana para comprar: o Realtor.com identificou a semana de 29 de novembro a 5 de dezembro como a melhor semana do ano para comprar imóvel em Miami — com 35,4% menos concorrência e imóveis 3,7% abaixo do pico sazonal. Essa janela fecha hoje.",
+    "Palm Beach: o condado de Palm Beach liderou todos os condados dos EUA em entrada líquida de renda por migração doméstica entre 2019 e 2023, com ganho de US$ 22,7 bilhões segundo dados do IRS. Isso sustenta a demanda em toda a região sul da Flórida, incluindo Miami-Dade e Broward."
   ],
   "rate30": 7.21,
-  "rate_date": "2026-11-25"
+  "rate15": 6.50,
+  "rate_date": "2026-12-03"
 }
