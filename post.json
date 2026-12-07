@@ -1,95 +1,94 @@
 {
-  "date": "2026-12-05",
-  "headline": "Rates Hold at 7.21% as Art Basel Crowds Miami and the Best Buying Window Closes Today",
-  "description": "Freddie Mac's Dec. 3 survey: 30-yr at 7.21%, 15-yr falls to 6.50%. Art Basel luxury projects. Realtor.com's optimal buying window ends today. Palm Beach leads U.S. wealth migration.",
-  "intro": "Saturday, December 5. Art Basel Miami Beach is in its final hours, mortgage rates are holding steady, and today is the last day of what Realtor.com calls Miami's best window to buy — with 35% less competition and 7% more listings than any other week of the year.",
+  "date": "2026-12-07",
+  "headline": "2027 Loan Limit Jumps to $855,400 as Fed Meeting Looms and Miami Prices Hold Near Record",
+  "description": "FHFA raises 2027 conforming loan limit to $855,400. Fed meets Dec 8–9. Case-Shiller: Miami prices +4.57% year over year, No. 3 among 20 cities. BAAJA permitting reform signed.",
+  "intro": "Monday, December 7. The government just handed Miami buyers a bigger mortgage budget for 2027: the conforming loan limit rises to $855,400 on January 1, the highest on record. The Federal Reserve meets tomorrow and Wednesday, and Case-Shiller's latest data confirms Miami home prices grew 4.57% year over year — third fastest among the nation's largest metros.",
   "snapshot": [
+    {"value": "$855,400", "label": "2027 conforming limit", "note": "Up from $806,500 in 2026"},
     {"value": "7.21%", "label": "30-yr fixed", "note": "Freddie Mac, Dec. 3"},
-    {"value": "6.50%", "label": "15-yr fixed", "note": "Down from 6.54%"},
-    {"value": "35.4%", "label": "Less competition", "note": "Miami buyers, this week"},
-    {"value": "$22.7B", "label": "Palm Beach net inflows", "note": "2019–2023 IRS data"}
+    {"value": "+4.57%", "label": "Miami prices YoY", "note": "Case-Shiller, Sept. 2026"},
+    {"value": "No. 3", "label": "Miami among 20 cities", "note": "Case-Shiller September index"}
   ],
   "stories": [
     {
+      "tag": "Financing",
+      "headline": "2027 Conforming Loan Limit Rises to $855,400 — Biggest Dollar Jump Since 2022",
+      "body": [
+        "The Federal Housing Finance Agency (FHFA) announced the 2027 baseline conforming loan limit will be $855,400, up from $806,500 in 2026 — an increase of $48,900, or about 6.1%. The new limit takes effect January 1, 2027. The conforming loan limit is the maximum mortgage size that Fannie Mae and Freddie Mac are allowed to purchase, which determines whether buyers qualify for conventional (conforming) financing rather than a jumbo loan.",
+        "The increase matters because conforming loans typically carry lower interest rates, require less documentation, and are easier to refinance than jumbo loans. In Miami-Dade and Broward — where the median sale price has held near $700,000 — many buyers purchasing in the $850,000 to $900,000 range will now be able to finance up to $855,400 with a conforming loan rather than paying jumbo rates on the full amount.",
+        "High-cost area limits, which cover counties where local home prices significantly exceed the national baseline, are set at 150% of the standard limit — $1,283,100 for 2027. Miami-Dade and Broward are not currently designated as high-cost areas by the FHFA."
+      ],
+      "take": "If you are buying in the $800,000–$950,000 range in Miami-Dade or Broward, the new $855,400 conforming limit changes your financing options starting January 1. It is worth modeling the difference between a conforming loan at today's rates versus a jumbo loan — the gap can be meaningful, and lenders will start pricing 2027 loans in the coming weeks.",
+      "sources": [
+        {"name": "FHFA (official news release, 2027 conforming loan limits)", "url": "https://www.fhfa.gov/news/news-release/fhfa-announces-conforming-loan-limit-values-for-2027"},
+        {"name": "NAHB (conforming loan limits 2027 analysis)", "url": "https://nahb.org/blog/2026/11/conforming-loan-limits"}
+      ]
+    },
+    {
       "tag": "Mortgage Rates",
-      "headline": "15-Year Rate Slips to 6.50% — 30-Year Holds at 7.21% for the Third Straight Week",
+      "headline": "Rates Hold at 7.21% — Fed Meets Tomorrow and Wednesday With Markets Watching Closely",
       "body": [
-        "Freddie Mac's Primary Mortgage Market Survey, released December 3, 2026, shows the 30-year fixed-rate mortgage unchanged at 7.21% for the third consecutive week. The 15-year fixed fell to 6.50%, down from 6.54% the week before — the lower of the two rates now reflecting a modest easing in shorter-term financing.",
-        "Freddie Mac chief economist Sam Khater said: 'Mortgage rates have remained within a narrow range in recent weeks, which has led to a gradual uptick in purchase applications.' Purchase application volume has ticked up — a sign that buyers are adjusting to rates in the low-to-mid 7% range rather than waiting for a sharper drop.",
-        "The forward outlook remains flat. The Mortgage Bankers Association forecasts the 30-year rate will average 7.3% through the rest of 2026, then ease to 7.1–7.2% in 2027. Fannie Mae's housing forecast also projects 7.2% at year-end 2026, holding through most of next year. No forecaster currently expects a return to the 6% range before 2028."
+        "Freddie Mac's December 3 Primary Mortgage Market Survey showed the 30-year fixed mortgage rate unchanged at 7.21% and the 15-year fixed at 6.50%. The Federal Reserve's Federal Open Market Committee meets December 8 and 9 — tomorrow and Wednesday — with its rate decision expected Wednesday afternoon.",
+        "Mortgage rates do not move one-for-one with the federal funds rate, which is a short-term overnight rate. However, Fed language around the economic outlook and future rate expectations — what markets call 'forward guidance' — does influence the bond market, and mortgage rates move with 10-year Treasury yields. Any signal that the Fed sees inflation running hotter than expected could push yields higher and mortgage rates up; a more dovish tone could ease them.",
+        "The next Freddie Mac survey comes out December 10, the same day as the November Consumer Price Index (CPI) report. The two data releases together — post-Fed rate decision and fresh inflation figures — will give the clearest picture yet of where mortgage rates are headed into 2027. For now, 7.21% remains the benchmark."
       ],
-      "take": "Rates have been in a 7.00–7.30% corridor for two months. The 15-year at 6.50% is relevant for buyers who can handle a higher payment in exchange for significant long-term savings — worth modeling if you plan to hold for 10+ years or refinance within five.",
+      "take": "Buyers asking whether to lock now or wait have two key data points coming this week: the Fed decision Wednesday and CPI on Thursday. Locking before the Fed if your purchase is under contract is generally lower risk; floating through it is a bet on a dovish outcome. I can walk you through how lenders are pricing locks right now.",
       "sources": [
-        {"name": "Signal News Binghamton (Freddie Mac PMMS Dec. 3)", "url": "https://www.signalnewsbinghamton.com/2026/12/03/freddie-mac-mortgage-rates-december-3-2026/"},
-        {"name": "Yahoo Finance (Freddie Mac PMMS Dec. 3)", "url": "https://finance.yahoo.com/personal-finance/mortgages/article/mortgage-rates-today-december-3-2026/"}
+        {"name": "The Mortgage Reports (Freddie Mac PMMS Dec. 3, 2026)", "url": "https://themortgagereports.com/mortgage-rates/december-3-2026"},
+        {"name": "RealtyWire (mortgage rates Dec. 4, 2026)", "url": "https://realtywire.com/mortgage-rates-december-4-2026/"}
       ]
     },
     {
-      "tag": "Luxury Market",
-      "headline": "Art Basel Brings Luxury Buyers to Miami — But Most Return in January to Close",
+      "tag": "Market Data",
+      "headline": "Case-Shiller: Miami Home Prices Rose 4.57% Year Over Year in September, No. 3 in the Nation",
       "body": [
-        "Art Basel Miami Beach, running through today (December 4–6), draws an estimated 93,000 visitors and 272 gallery exhibitors from more than 40 countries to the Miami Beach Convention Center. The fair has long been a showcase for the city's luxury real estate market, and developers time their events and open houses to coincide with Art Week (November 30 through today).",
-        "Among the projects actively courting Art Basel traffic: Cipriani Residences Brickell (from $1.9M), Raffles Residences Coconut Grove (from $4.5M), Villa Miami in Edgewater (from $5.8M), and Rivage Bal Harbour (from $10M). Brokers report that Art Week traffic generates serious inquiries — but that most buyers tour during the fair and return to South Florida in January or February, when they're ready to sign.",
-        "The pattern reflects a broader luxury dynamic in Miami: ultra-high-net-worth buyers treat Art Week as a due-diligence trip, not a closing trip. Those who attend tend to already have a shortlist; Art Week refines it."
+        "S&P CoreLogic Case-Shiller released its September 2026 home price data on November 24. The Miami metropolitan area index rose 4.57% year over year — placing Miami third among the 20 cities tracked by the index. The 20-city composite index rose 2.6% over the same 12-month period; the national U.S. composite rose 2.1%.",
+        "Miami's 4.57% annual gain outpaced the national average by more than two percentage points, continuing a pattern of South Florida price appreciation running above most other large metros. The Case-Shiller index is a repeat-sales measure — it tracks the same properties over time — which makes it a cleaner signal of price direction than median sale price, which can shift with changes in what type of homes sell.",
+        "The September data reflects closings that went under contract roughly 60 to 90 days earlier, meaning it captures transactions negotiated in June through August 2026. Miami's market in that window was characterized by tight inventory and sustained demand from domestic relocations and international buyers."
       ],
-      "take": "If you're a buyer or seller in the $2M–$10M+ range, Art Basel traffic is a real signal — not just optics. Sellers who had open houses this weekend may see follow-up offers in January. Buyers who toured projects this week should expect developers to reconnect in the next two to three weeks.",
+      "take": "A 4.57% annual gain — more than double the national average — tells you two things: Miami is not correcting, and buyers who purchased in 2025 have seen meaningful appreciation. For sellers, this is not the moment to underprice. For buyers, it means that waiting for a dip is not a strategy supported by current data.",
       "sources": [
-        {"name": "Ivan & Mike Team (Art Basel Miami real estate)", "url": "https://www.ivanandmike.com/blog/art-basel-miami-real-estate/"},
-        {"name": "MIAMI Realtors December 4 Digest", "url": "https://www.miamirealtors.com/news/"}
+        {"name": "S&P Global (Case-Shiller press release, September 2026)", "url": "https://press.spglobal.com/2026-11-24-S-P-Cotality-Case-Shiller-Index-Reports-Annual-Gain-in-September-2026"}
       ]
     },
     {
-      "tag": "Buyer Strategy",
-      "headline": "Today Is the Last Day of Miami's Best Window to Buy, Per Realtor.com's 2026 Study",
+      "tag": "Policy",
+      "headline": "Congress Signs Federal Permitting Reform Into Law — 10-Year Wetlands Permits, Faster Reviews",
       "body": [
-        "Realtor.com's 2026 Best Time to Buy report identifies the week of November 29 through December 5 as the single best week of the year to purchase a home in Miami. That window closes today.",
-        "The study found that buyers who purchased during this window in Miami faced 35.4% less competition than the annual average, with homes priced 3.7% below their seasonal peak. Active listing counts were 7% higher than average, and homes stayed on the market 14 extra days — giving buyers more time to negotiate.",
-        "Hannah Jones, Realtor.com senior economic analyst, explained the dynamic: sellers who list in late November are often more motivated, inventory from the summer hasn't yet been absorbed, and the typical seasonal slowdown reduces buyer demand. 'The best time to buy is when everyone else thinks it's the wrong time to buy,' Jones said."
+        "The Bipartisan American Affordability and Jobs Act (BAAJA) was signed into law on December 3, 2026. The legislation focuses on federal permitting reform and is intended to reduce the time and cost of environmental review for housing and infrastructure projects across the United States.",
+        "Key provisions include: 10-year permits for wetland disturbances (replacing the current process which requires permit-by-permit approvals), mandatory deadlines for federal environmental impact reviews under the National Environmental Policy Act (NEPA), and a shortened statute-of-limitations window for legal challenges to approved projects. Developers and housing advocates have argued that the existing permitting process adds years and significant cost to new construction.",
+        "The direct effect on Miami will play out over time. South Florida's coastal geography means that wetlands permitting — overseen by the Army Corps of Engineers — has historically been a significant friction point for large mixed-use and residential developments. Projects that have already applied for permits may be able to shift to the new 10-year framework."
       ],
-      "take": "The 'best time to buy' window is a statistical average across years — but the underlying conditions (more motivated sellers, lower competition, more time to negotiate) are real. If you've been waiting for the right moment, the runway is narrow. I'm available today and this weekend to tour anything that's caught your eye.",
+      "take": "Federal permitting reform does not add units to the market tomorrow — but it lowers the structural barrier to building, particularly for mid-size and large projects in areas like South Florida where wetlands approvals have added years to development timelines. The long-term effect is modestly positive for supply, which matters for affordability. Worth watching which Miami-Dade projects apply under the new framework in Q1 2027.",
       "sources": [
-        {"name": "Florida Realtors (Realtor.com 2026 Best Time to Buy Report)", "url": "https://www.floridarealtors.org/news-media/news-articles/2026/11/whens-best-time-buy-home-florida"},
-        {"name": "MIAMI Realtors December 4 Digest", "url": "https://www.miamirealtors.com/news/"}
-      ]
-    },
-    {
-      "tag": "South Florida Demand",
-      "headline": "Palm Beach County Leads All U.S. Counties for Domestic Income Inflows — $22.7B Net Gain Since 2019",
-      "body": [
-        "Palm Beach County ranked first among all U.S. counties for net income inflows from domestic migration between 2019 and 2023, according to IRS tax return data analyzed by MIAMI Realtors. The county recorded a net gain of $22.7 billion in adjusted gross income over that five-year period — the highest of any county in the nation.",
-        "In 2023 alone, Palm Beach County attracted $3.04 billion in net new income from people relocating from other states, primarily from New York, New Jersey, Connecticut, California and Illinois. Miami-Dade and Broward counties also posted positive inflows during the same period, reinforcing South Florida's position as the country's leading domestic migration destination.",
-        "The data captures a structural shift: high-income households that relocated to South Florida during and after the pandemic have largely stayed, and new arrivals continue to come. The IRS migration data lags by roughly two years, meaning these figures reflect moves completed through 2023 — before the latest wave of financial-sector and tech relocations."
-      ],
-      "take": "Wealth migration is the bedrock story behind South Florida's demand resilience. When more than $22 billion in income moves into a region, that's not a trend — it's a structural shift in where America's highest earners choose to live. Miami-Dade and Broward benefit directly: buyers relocating from Palm Beach often upgrade to waterfront or new construction in Brickell, Coconut Grove and Coral Gables.",
-      "sources": [
-        {"name": "MIAMI Realtors (IRS migration data, March 2026)", "url": "https://www.miamirealtors.com/news/2026/03/palm-beach-county-leads-nation-income-migration/"}
+        {"name": "RealtyWire (BAAJA signed, permitting reform Dec. 3, 2026)", "url": "https://realtywire.com/bipartisan-american-affordability-jobs-act-signed-december-2026/"}
       ]
     }
   ],
   "faq": [
     {
-      "q": "What is the current 30-year mortgage rate in Miami?",
-      "a": "As of December 3, 2026, the national average 30-year fixed mortgage rate is 7.21%, according to Freddie Mac's Primary Mortgage Market Survey. The 15-year fixed rate fell to 6.50% that same week."
+      "q": "What is the conforming loan limit for 2027 in Miami?",
+      "a": "The 2027 baseline conforming loan limit is $855,400, up from $806,500 in 2026, effective January 1, 2027. Miami-Dade and Broward counties are not currently FHFA high-cost areas, so they use the baseline limit. Loans above $855,400 are considered jumbo loans and typically carry different rates and underwriting requirements."
     },
     {
-      "q": "Is Art Basel a good time to buy luxury real estate in Miami?",
-      "a": "Art Basel Miami Beach draws serious luxury buyers and generates real estate inquiries, but most deals close in January or February — not during Art Week itself. It is a good time to tour projects and meet brokers, but expect decisions to follow two to four weeks later."
+      "q": "What are current mortgage rates in Miami in December 2026?",
+      "a": "As of Freddie Mac's December 3, 2026 survey, the national average 30-year fixed mortgage rate is 7.21% and the 15-year fixed rate is 6.50%. The Federal Reserve meets December 8–9, with the next Freddie Mac rate survey releasing December 10."
     },
     {
-      "q": "When is the best time to buy a home in Miami?",
-      "a": "Realtor.com's 2026 Best Time to Buy report says the week of November 29 through December 5 is statistically the best week to purchase in Miami — with 35.4% less competition, prices 3.7% below seasonal peak, and 7% more listings than the annual average. That window closes December 5."
+      "q": "Are Miami home prices still rising?",
+      "a": "Yes. The S&P CoreLogic Case-Shiller September 2026 index shows Miami home prices rose 4.57% year over year — third fastest among 20 large U.S. cities. The national average was 2.1% over the same period. Miami prices have continued to outpace most other major metros."
     },
     {
-      "q": "Why is Palm Beach County real estate so expensive?",
-      "a": "Palm Beach County led all U.S. counties in domestic income migration from 2019 to 2023, attracting $22.7 billion in net new income, per IRS data. This sustained influx of high-earning residents drives sustained demand for housing and keeps prices elevated."
+      "q": "What does the new federal permitting reform law mean for Miami real estate?",
+      "a": "The Bipartisan American Affordability and Jobs Act (BAAJA), signed December 3, 2026, streamlines federal environmental review for housing and infrastructure. For Miami, the most relevant change is 10-year wetlands permits (replacing the current project-by-project process) and faster NEPA review timelines. The impact on supply will be gradual, not immediate."
     }
   ],
-  "bottomline": "Three things worth acting on today: (1) If you have been watching the market and waiting for the right moment, today is literally the last day of what Realtor.com identifies as Miami's most favorable buying week — 35% less competition, more listings, more negotiating room. (2) If you are selling in the $2M+ range and had Art Basel open-house traffic, expect follow-up in the next two to three weeks — position your home for a January offer. (3) The rate picture is clear: 7.21% is likely the floor for the near term. Modeling your purchase around 7% to 7.3% is reasonable planning.",
+  "bottomline": "Three things Miami buyers and sellers should take from today's news: (1) The 2027 conforming loan limit at $855,400 is a real financing upgrade for anyone purchasing between $800,000 and $900,000 — model it before December 31. (2) This week's Fed decision and Friday's CPI are the two inputs that will shape mortgage rate direction for January and beyond — if you're under contract, talk to your lender today about your lock strategy. (3) Case-Shiller's 4.57% Miami appreciation number is not a 2025 story — it reflects transactions from June through August 2026. Miami prices are not falling. If you're a seller pricing for spring, the floor is firm.",
   "pt_summary": [
-    "Taxas de juros: a Freddie Mac divulgou na quarta-feira, 3 de dezembro, que o financiamento imobiliário de 30 anos permanece em 7,21% pela terceira semana consecutiva. O prazo de 15 anos caiu para 6,50%, ante 6,54% na semana anterior.",
-    "Art Basel: a maior feira de arte do mundo encerra hoje em Miami Beach, com 272 galerias de mais de 40 países. Os projetos de luxo mais vistos durante a semana incluem Cipriani Brickell (a partir de US$ 1,9 milhão) e Raffles Coconut Grove (a partir de US$ 4,5 milhões). A maioria dos compradores de alto padrão fecha contratos em janeiro ou fevereiro, após a visita durante o evento.",
-    "Melhor semana para comprar: o Realtor.com identificou a semana de 29 de novembro a 5 de dezembro como a melhor semana do ano para comprar imóvel em Miami — com 35,4% menos concorrência e imóveis 3,7% abaixo do pico sazonal. Essa janela fecha hoje.",
-    "Palm Beach: o condado de Palm Beach liderou todos os condados dos EUA em entrada líquida de renda por migração doméstica entre 2019 e 2023, com ganho de US$ 22,7 bilhões segundo dados do IRS. Isso sustenta a demanda em toda a região sul da Flórida, incluindo Miami-Dade e Broward."
+    "Limite de financiamento 2027: o governo federal anunciou que o limite de empréstimo convencional (conforming loan limit) para 2027 será de US$ 855.400, ante US$ 806.500 em 2026. A mudança entra em vigor em 1º de janeiro e beneficia compradores que financiam imóveis acima de US$ 800 mil, que poderão usar financiamento convencional em vez de jumbo loan.",
+    "Taxas de juros: o financiamento de 30 anos está em 7,21% e o de 15 anos em 6,50%, segundo o levantamento da Freddie Mac de 3 de dezembro. O Federal Reserve se reúne amanhã e quarta-feira (8 e 9 de dezembro), e a próxima pesquisa de taxas sai na quinta-feira, 10 de dezembro — junto com o relatório de inflação de novembro.",
+    "Case-Shiller setembro 2026: os preços dos imóveis em Miami subiram 4,57% em 12 meses, o terceiro maior avanço entre as 20 principais cidades dos EUA monitoradas pelo índice. A média nacional foi de 2,1%. Os dados refletem transações fechadas entre junho e agosto de 2026.",
+    "Reforma federal de licenciamento: o presidente assinou em 3 de dezembro a lei BAAJA (Bipartisan American Affordability and Jobs Act), que agiliza licenças ambientais para projetos habitacionais. As principais mudanças incluem licenças de áreas úmidas com validade de 10 anos e prazos máximos para análises ambientais federais — impacto positivo para a oferta de imóveis a longo prazo, especialmente no sul da Flórida."
   ],
   "rate30": 7.21,
   "rate15": 6.50,
