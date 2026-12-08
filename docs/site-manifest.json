@@ -1,6 +1,6 @@
 {
  "site": "https://realtorvini.com",
- "generated": "2026-12-07T11:08:27Z",
+ "generated": "2026-12-08T11:04:54Z",
  "files": [
   {
    "path": "404.html",
@@ -159,8 +159,8 @@
   },
   {
    "path": "blog/index.html",
-   "size": 10482,
-   "sha1": "2d092f4784c585f99a5bf18d93fb1042848f67f6"
+   "size": 10542,
+   "sha1": "70ae1b55b6396703885177f4cb602f565730a4e2"
   },
   {
    "path": "brazilian-realtor-miami.html",
@@ -668,9 +668,14 @@
    "sha1": "beb44cf001f41b05284a6d8c33ba64bc057607e8"
   },
   {
+   "path": "journal/airbnb-vs-long-term-rental-miami-rules.html",
+   "size": 20156,
+   "sha1": "f2e57a6eae381147676c9453809c2c26a576c0f5"
+  },
+  {
    "path": "journal/articles.json",
-   "size": 4804,
-   "sha1": "53133126370515c339a7450fb43b2d22137e0866"
+   "size": 5336,
+   "sha1": "720e3705edf1160df853023b1871c74080d23f4e"
   },
   {
    "path": "journal/best-neighborhoods-miami-brazilian-families.html",
@@ -694,8 +699,8 @@
   },
   {
    "path": "journal/index.html",
-   "size": 14292,
-   "sha1": "a4dfcc4d5aa6f1a9927c2aa6bb6e8078bf6deabf"
+   "size": 14626,
+   "sha1": "2919a75cb2f6f7bb5a1685813eda40d6f85a04ee"
   },
   {
    "path": "journal/investing-in-miami-real-estate-brazilian-investors.html",
@@ -1284,8 +1289,8 @@
   },
   {
    "path": "sitemap.xml",
-   "size": 30429,
-   "sha1": "fb0032c8127bccae8121357759696203ff8c08a0"
+   "size": 30608,
+   "sha1": "1cebc0ab100afd0ea54b1dcdc19eb8cc0e24d807"
   },
   {
    "path": "sync_site.py",
