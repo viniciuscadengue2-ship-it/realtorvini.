@@ -1,6 +1,6 @@
 {
  "site": "https://realtorvini.com",
- "generated": "2026-12-08T11:05:59Z",
+ "generated": "2026-12-09T10:55:09Z",
  "files": [
   {
    "path": "404.html",
@@ -34,13 +34,13 @@
   },
   {
    "path": "blog/daily/feed.xml",
-   "size": 13842,
-   "sha1": "de61acbba65268e9a3c2f24c14a5baa140a633ad"
+   "size": 14443,
+   "sha1": "7af34b82529925a50c20a1e6f370dda6cbe7c7bc"
   },
   {
    "path": "blog/daily/index.html",
-   "size": 28573,
-   "sha1": "2f6cca7dfbfec67a3b84169f8b7bde638009334b"
+   "size": 29479,
+   "sha1": "fede46fc2f3a40a0e39ea899139322f41ae68025"
   },
   {
    "path": "blog/daily/miami-real-estate-news-december-1-2026.html",
@@ -66,6 +66,11 @@
    "path": "blog/daily/miami-real-estate-news-december-8-2026.html",
    "size": 24292,
    "sha1": "02473cee8d2ff9264d14ee760a071923d8da9d44"
+  },
+  {
+   "path": "blog/daily/miami-real-estate-news-december-9-2026.html",
+   "size": 26181,
+   "sha1": "10f7135354a257dd643effdd5e12c26ffda5002e"
   },
   {
    "path": "blog/daily/miami-real-estate-news-november-11-2026.html",
@@ -159,13 +164,13 @@
   },
   {
    "path": "blog/daily/posts.json",
-   "size": 10897,
-   "sha1": "54ca521a79fb605a999fc4ca7c62eaa04cd0a7cd"
+   "size": 11392,
+   "sha1": "ec6853ff70240b279ea54f87551a9e72789e1e57"
   },
   {
    "path": "blog/index.html",
-   "size": 10585,
-   "sha1": "871a4236af947f032863a03b24e15ad16db32141"
+   "size": 10556,
+   "sha1": "c6ee3c761cb81cc36a222293155ac9bfdadb63ce"
   },
   {
    "path": "brazilian-realtor-miami.html",
@@ -419,8 +424,8 @@
   },
   {
    "path": "espanol/index.html",
-   "size": 371,
-   "sha1": "8a6af0f1b104f5fdbd18c395ec1d5d8a7ec05db1"
+   "size": 368,
+   "sha1": "df9f3c9435599735fde47875c87539c39e80c1da"
   },
   {
    "path": "gh_pages.py",
@@ -558,6 +563,11 @@
    "sha1": "cff907e4f9a5db895c3c491737d10dbe81491ff1"
   },
   {
+   "path": "images/daily/2026-12-09.jpg",
+   "size": 93454,
+   "sha1": "513f15848c0dd054cd467d8e238c58b414aa5fdf"
+  },
+  {
    "path": "images/daily/pt-2026-11-11.jpg",
    "size": 84149,
    "sha1": "bbe5796be3b7b9871faf4bbc1a093c5fe56cc054"
@@ -669,8 +679,8 @@
   },
   {
    "path": "imoveis/index.html",
-   "size": 371,
-   "sha1": "c79015c0a181627ade1f27a91cf428d69b62e424"
+   "size": 368,
+   "sha1": "e64d07aab249abb61871d470ff8a5d52b947897f"
   },
   {
    "path": "index.html",
@@ -759,13 +769,13 @@
   },
   {
    "path": "listings.html",
-   "size": 415,
-   "sha1": "214cf9c6db3c24738f92b3d5c5d649c1d440afdb"
+   "size": 412,
+   "sha1": "ed8f3644ca5b66588b6294a596c753876df0f086"
   },
   {
    "path": "listings/index.html",
-   "size": 415,
-   "sha1": "214cf9c6db3c24738f92b3d5c5d649c1d440afdb"
+   "size": 412,
+   "sha1": "ed8f3644ca5b66588b6294a596c753876df0f086"
   },
   {
    "path": "llms.txt",
@@ -999,8 +1009,8 @@
   },
   {
    "path": "portugues/index.html",
-   "size": 371,
-   "sha1": "c79015c0a181627ade1f27a91cf428d69b62e424"
+   "size": 368,
+   "sha1": "e64d07aab249abb61871d470ff8a5d52b947897f"
   },
   {
    "path": "pt/artigos/investir-em-imoveis-em-miami-brasileiros.html",
@@ -1254,8 +1264,8 @@
   },
   {
    "path": "pt/mercado/index.html",
-   "size": 11124,
-   "sha1": "221203c79ddea8650c3cebad61e89428a8617232"
+   "size": 11130,
+   "sha1": "89899c808ee78a7808df4eba6c5a1e60a529dc6d"
   },
   {
    "path": "pt/mercado/mercado-imobiliario-miami-semana-11-de-novembro-de-2026.html",
@@ -1299,8 +1309,8 @@
   },
   {
    "path": "sitemap.xml",
-   "size": 30795,
-   "sha1": "e572a4321d5a61ca250ace3dc89c023d16518249"
+   "size": 30981,
+   "sha1": "3e4c60e7d24321d949994ded3d111bcdf726e949"
   },
   {
    "path": "sync_site.py",

@@ -1,96 +1,81 @@
 {
-  "date": "2026-12-07",
-  "headline": "2027 Loan Limit Jumps to $855,400 as Fed Meeting Looms and Miami Prices Hold Near Record",
-  "description": "FHFA raises 2027 conforming loan limit to $855,400. Fed meets Dec 8–9. Case-Shiller: Miami prices +4.57% year over year, No. 3 among 20 cities. BAAJA permitting reform signed.",
-  "intro": "Monday, December 7. The government just handed Miami buyers a bigger mortgage budget for 2027: the conforming loan limit rises to $855,400 on January 1, the highest on record. The Federal Reserve meets tomorrow and Wednesday, and Case-Shiller's latest data confirms Miami home prices grew 4.57% year over year — third fastest among the nation's largest metros.",
+  "date": "2026-12-09",
+  "headline": "Fed Decision Lands Today With 30-Year Rates at 7.21%; Miami Votes on Short-Term Rental Complaint Panel",
+  "description": "Fed decision due today, 30-year rate 7.21% (Freddie Mac, Dec. 3). U.S. home sales hit a 3.75M pace in October. Miami weighs a short-term rental advisory committee Dec. 10.",
+  "intro": "Good morning, Miami. The Federal Reserve wraps up its two-day meeting today, and mortgage rates are sitting at 7.21% while national home sales are running at their slowest pace in years. Closer to home, Miami commissioners vote tomorrow on a new panel to hear neighbors' complaints about short-term rentals, and Coral Gables has a new office tower proposal that says a lot about where local demand is going.",
   "snapshot": [
-    {"value": "$855,400", "label": "2027 conforming limit", "note": "Up from $806,500 in 2026"},
     {"value": "7.21%", "label": "30-yr fixed", "note": "Freddie Mac, Dec. 3"},
-    {"value": "+4.57%", "label": "Miami prices YoY", "note": "Case-Shiller, Sept. 2026"},
-    {"value": "No. 3", "label": "Miami among 20 cities", "note": "Case-Shiller September index"}
+    {"value": "3.75M", "label": "U.S. existing-home sales pace", "note": "NAR, October, -5.5% vs. Sept."},
+    {"value": "$416,700", "label": "U.S. median existing-home price", "note": "NAR, October, +0.4% YoY"},
+    {"value": "5.1 mo.", "label": "U.S. inventory", "note": "NAR, October"},
+    {"value": "Dec. 10", "label": "Miami vote", "note": "Short-term rental advisory committee"}
   ],
   "stories": [
     {
-      "tag": "Financing",
-      "headline": "2027 Conforming Loan Limit Rises to $855,400 — Biggest Dollar Jump Since 2022",
+      "tag": "Interest rates",
+      "headline": "Fed Decision Due Today as the 30-Year Mortgage Rate Holds at 7.21%",
       "body": [
-        "The Federal Housing Finance Agency (FHFA) announced the 2027 baseline conforming loan limit will be $855,400, up from $806,500 in 2026 — an increase of $48,900, or about 6.1%. The new limit takes effect January 1, 2027. The conforming loan limit is the maximum mortgage size that Fannie Mae and Freddie Mac are allowed to purchase, which determines whether buyers qualify for conventional (conforming) financing rather than a jumbo loan.",
-        "The increase matters because conforming loans typically carry lower interest rates, require less documentation, and are easier to refinance than jumbo loans. In Miami-Dade and Broward — where the median sale price has held near $700,000 — many buyers purchasing in the $850,000 to $900,000 range will now be able to finance up to $855,400 with a conforming loan rather than paying jumbo rates on the full amount.",
-        "High-cost area limits, which cover counties where local home prices significantly exceed the national baseline, are set at 150% of the standard limit — $1,283,100 for 2027. Miami-Dade and Broward are not currently designated as high-cost areas by the FHFA."
+        "Freddie Mac's most recent survey, released December 3, put the 30-year fixed rate at 7.21%, unchanged from the week before, with the 15-year fixed at 6.50%. According to Mortgage Professional America, the 30-year rate has not been below 7% since late September.",
+        "The Federal Reserve's meeting ends today, and the target range is currently 3.75% to 4%. Mortgage Professional America reports that markets widely expect a quarter-point increase, which would be the second in three months, and quotes mortgage executive Melissa Cohn calling it \"totally baked in.\" In her view, the real question is the Fed's tone. The same report cites a 3.8% annual rise in the PCE price index through October, well above the Fed's 2% goal.",
+        "Mortgage rates follow longer-term bond yields more than the Fed's overnight rate, so the committee's language about what comes next can matter as much as the decision itself. Freddie Mac's next weekly survey is due Thursday, December 10."
       ],
-      "take": "If you are buying in the $800,000–$950,000 range in Miami-Dade or Broward, the new $855,400 conforming limit changes your financing options starting January 1. It is worth modeling the difference between a conforming loan at today's rates versus a jumbo loan — the gap can be meaningful, and lenders will start pricing 2027 loans in the coming weeks.",
+      "take": "If you are under contract or about to write an offer, ask your lender today how a lock works and what it costs to float through the announcement. Nobody can call the direction of rates, so I'd rather you buy a house you can carry at today's rate than one that only works if rates fall.",
       "sources": [
-        {"name": "FHFA (official news release, 2027 conforming loan limits)", "url": "https://www.fhfa.gov/news/news-release/fhfa-announces-conforming-loan-limit-values-for-2027"},
-        {"name": "NAHB (conforming loan limits 2027 analysis)", "url": "https://nahb.org/blog/2026/11/conforming-loan-limits"}
+        {"name": "Mortgage Professional America: Mortgage rates hold at 7.21% as Fed decision looms", "url": "https://www.mpamag.com/us/mortgage-industry/market-updates/mortgage-rates-hold-at-721-as-fed-decision-looms-next-week/599836"},
+        {"name": "Mortgage Professional America: Fed rate hike looms, housing slump", "url": "https://www.mpamag.com/us/mortgage-industry/industry-trends/fed-rate-hike-looms-as-trump-blames-fed-for-housing-slump/600129"},
+        {"name": "The Mortgage Reports: Freddie Mac survey", "url": "https://themortgagereports.com/mortgage-rates-now/mortgage-rates-today-december-1-2026"}
       ]
     },
     {
-      "tag": "Mortgage Rates",
-      "headline": "Rates Hold at 7.21% — Fed Meets Tomorrow and Wednesday With Markets Watching Closely",
+      "tag": "National market",
+      "headline": "U.S. Home Sales Slide to a 3.75 Million Pace, the Slowest Since 2010",
       "body": [
-        "Freddie Mac's December 3 Primary Mortgage Market Survey showed the 30-year fixed mortgage rate unchanged at 7.21% and the 15-year fixed at 6.50%. The Federal Reserve's Federal Open Market Committee meets December 8 and 9 — tomorrow and Wednesday — with its rate decision expected Wednesday afternoon.",
-        "Mortgage rates do not move one-for-one with the federal funds rate, which is a short-term overnight rate. However, Fed language around the economic outlook and future rate expectations — what markets call 'forward guidance' — does influence the bond market, and mortgage rates move with 10-year Treasury yields. Any signal that the Fed sees inflation running hotter than expected could push yields higher and mortgage rates up; a more dovish tone could ease them.",
-        "The next Freddie Mac survey comes out December 10, the same day as the November Consumer Price Index (CPI) report. The two data releases together — post-Fed rate decision and fresh inflation figures — will give the clearest picture yet of where mortgage rates are headed into 2027. For now, 7.21% remains the benchmark."
+        "The National Association of Realtors reported on November 12 that existing-home sales fell 5.5% in October to a seasonally adjusted annual pace of 3.75 million, down 8.8% from a year earlier. The national median price was $416,700, up 0.4% from a year ago, and inventory reached 1.59 million homes, or 5.1 months of supply, up from 4.4 months a year earlier.",
+        "In the South region, which includes Florida, sales fell 6.5% from September, and the regional median price was $360,900, down 0.4% from a year earlier. Mortgage Professional America adds that Zillow measured pending sales down 17% year over year in October.",
+        "Miami-Dade's own October report, covered in last week's edition, showed closed sales down 10.6% from a year earlier, so the local market is feeling the same pressure. The difference is that Miami single-family prices have held up, while the national median is essentially flat."
       ],
-      "take": "Buyers asking whether to lock now or wait have two key data points coming this week: the Fed decision Wednesday and CPI on Thursday. Locking before the Fed if your purchase is under contract is generally lower risk; floating through it is a bet on a dovish outcome. I can walk you through how lenders are pricing locks right now.",
+      "take": "A slow national market does not mean a slow market on your block, but it does mean buyers have more time and more choices than they did a year ago. As a buyer, use that time to inspect carefully and negotiate. As a seller, price to where homes are actually closing, not to last year's number.",
       "sources": [
-        {"name": "The Mortgage Reports (Freddie Mac PMMS Dec. 3, 2026)", "url": "https://themortgagereports.com/mortgage-rates/december-3-2026"},
-        {"name": "RealtyWire (mortgage rates Dec. 4, 2026)", "url": "https://realtywire.com/mortgage-rates-december-4-2026/"}
+        {"name": "NAR: Existing-home sales decreased 5.5% in October", "url": "https://www.nar.realtor/newsroom/existing-home-sales-decreased-5-5-percent-october-nar-report"},
+        {"name": "Mortgage Professional America", "url": "https://www.mpamag.com/us/mortgage-industry/industry-trends/fed-rate-hike-looms-as-trump-blames-fed-for-housing-slump/600129"}
       ]
     },
     {
-      "tag": "Market Data",
-      "headline": "Case-Shiller: Miami Home Prices Rose 4.57% Year Over Year in September, No. 3 in the Nation",
+      "tag": "Short-term rentals",
+      "headline": "Miami Commissioners Vote Dec. 10 on a Short-Term Rental Complaint Committee",
       "body": [
-        "S&P CoreLogic Case-Shiller released its September 2026 home price data on November 24. The Miami metropolitan area index rose 4.57% year over year — placing Miami third among the 20 cities tracked by the index. The 20-city composite index rose 2.6% over the same 12-month period; the national U.S. composite rose 2.1%.",
-        "Miami's 4.57% annual gain outpaced the national average by more than two percentage points, continuing a pattern of South Florida price appreciation running above most other large metros. The Case-Shiller index is a repeat-sales measure — it tracks the same properties over time — which makes it a cleaner signal of price direction than median sale price, which can shift with changes in what type of homes sell.",
-        "The September data reflects closings that went under contract roughly 60 to 90 days earlier, meaning it captures transactions negotiated in June through August 2026. Miami's market in that window was characterized by tight inventory and sustained demand from domestic relocations and international buyers."
+        "Miami commissioners are scheduled to vote tomorrow on a resolution, sponsored by Damian Pardo and Rolando Escalona, that would create a six-member Short-Term Vacation Rental Advisory Committee, according to Miami Today. The panel would hear complaints about transient lodging in residential areas and recommend ways to reduce the disruption. Complaints reached commissioners from the Brickell Homeowners Association, the Biscayne Neighbors Association and other groups.",
+        "Each of the five commissioners and the mayor would appoint one member and one alternate, who must live in the district they represent and serve without pay. Anyone whose unit was cited for a lodging code violation in the past five years would be barred. The committee would dissolve after submitting its recommendations unless commissioners extend it.",
+        "Miami Today also notes the legal backdrop: Florida generally limits how much local governments can regulate the duration or frequency of vacation rentals, with exceptions for rules adopted before June 1, 2011, and a 2018 appeals court ruling upheld the city's zoning limits on rentals that displace permanent residential use. The article also describes a Florida Building Code threshold that applies when more than 25% of a building's units are used for short-term lodging."
       ],
-      "take": "A 4.57% annual gain — more than double the national average — tells you two things: Miami is not correcting, and buyers who purchased in 2025 have seen meaningful appreciation. For sellers, this is not the moment to underprice. For buyers, it means that waiting for a dip is not a strategy supported by current data.",
+      "take": "If you are buying a condo to rent short term, the building's own rules and the city's zoning matter more than any income projection. Ask for the condo documents and the municipality's rules in writing before you make an offer, and check with a real estate attorney. This committee only recommends, but it shows where the pressure is building in Brickell and nearby neighborhoods.",
       "sources": [
-        {"name": "S&P Global (Case-Shiller press release, September 2026)", "url": "https://press.spglobal.com/2026-11-24-S-P-Cotality-Case-Shiller-Index-Reports-Annual-Gain-in-September-2026"}
+        {"name": "Miami Today: Miami eyes a team for short-term rental complaints", "url": "https://www.miamitodaynews.com/2026/12/09/miami-eyes-a-team-for-short-term-rental-complaints/"}
       ]
     },
     {
-      "tag": "Policy",
-      "headline": "Congress Signs Federal Permitting Reform Into Law — 10-Year Wetlands Permits, Faster Reviews",
+      "tag": "Development",
+      "headline": "13-Story Office Building Proposed in Downtown Coral Gables",
       "body": [
-        "The Bipartisan American Affordability and Jobs Act (BAAJA) was signed into law on December 3, 2026. The legislation focuses on federal permitting reform and is intended to reduce the time and cost of environmental review for housing and infrastructure projects across the United States.",
-        "Key provisions include: 10-year permits for wetland disturbances (replacing the current process which requires permit-by-permit approvals), mandatory deadlines for federal environmental impact reviews under the National Environmental Policy Act (NEPA), and a shortened statute-of-limitations window for legal challenges to approved projects. Developers and housing advocates have argued that the existing permitting process adds years and significant cost to new construction.",
-        "The direct effect on Miami will play out over time. South Florida's coastal geography means that wetlands permitting — overseen by the Army Corps of Engineers — has historically been a significant friction point for large mixed-use and residential developments. Projects that have already applied for permits may be able to shift to the new 10-year framework."
+        "Constellation Group and Boschetti Group have proposed a 13-story Class A office building at 283 Catalonia Ave. in downtown Coral Gables, Miami Today reported on December 9. The Arquitectonica-designed project would replace an older office building with about 83,335 square feet of office space, ground-floor retail and restaurants, and a public plaza. It is still going through the city's development review.",
+        "The developers point to demand at their nearby projects: 4225 Ponce, anchored by UBS, is nearing full occupancy, and all planned office space at CORA Merrick Park is pre-sold. Cushman & Wakefield data cited in the story shows nearly 142,000 square feet of positive net office absorption in Coral Gables through the third quarter.",
+        "For residential buyers, offices matter because jobs and daytime foot traffic feed demand for nearby homes, restaurants and services. Coral Gables continues to draw companies that want to be close to where their employees want to live."
       ],
-      "take": "Federal permitting reform does not add units to the market tomorrow — but it lowers the structural barrier to building, particularly for mid-size and large projects in areas like South Florida where wetlands approvals have added years to development timelines. The long-term effect is modestly positive for supply, which matters for affordability. Worth watching which Miami-Dade projects apply under the new framework in Q1 2027.",
+      "take": "I don't read one proposal as a forecast, and it still has to clear city review. But if you are thinking about Coral Gables, it is another sign that the area is adding workplaces, not just apartments, which tends to support neighborhood demand over time.",
       "sources": [
-        {"name": "RealtyWire (BAAJA signed, permitting reform Dec. 3, 2026)", "url": "https://realtywire.com/bipartisan-american-affordability-jobs-act-signed-december-2026/"}
+        {"name": "Miami Today: 13-story boutique office building planned in Coral Gables", "url": "https://www.miamitodaynews.com/2026/12/09/13-story-boutique-office-building-planned-in-coral-gables/"}
       ]
     }
   ],
   "faq": [
-    {
-      "q": "What is the conforming loan limit for 2027 in Miami?",
-      "a": "The 2027 baseline conforming loan limit is $855,400, up from $806,500 in 2026, effective January 1, 2027. Miami-Dade and Broward counties are not currently FHFA high-cost areas, so they use the baseline limit. Loans above $855,400 are considered jumbo loans and typically carry different rates and underwriting requirements."
-    },
-    {
-      "q": "What are current mortgage rates in Miami in December 2026?",
-      "a": "As of Freddie Mac's December 3, 2026 survey, the national average 30-year fixed mortgage rate is 7.21% and the 15-year fixed rate is 6.50%. The Federal Reserve meets December 8–9, with the next Freddie Mac rate survey releasing December 10."
-    },
-    {
-      "q": "Are Miami home prices still rising?",
-      "a": "Yes. The S&P CoreLogic Case-Shiller September 2026 index shows Miami home prices rose 4.57% year over year — third fastest among 20 large U.S. cities. The national average was 2.1% over the same period. Miami prices have continued to outpace most other major metros."
-    },
-    {
-      "q": "What does the new federal permitting reform law mean for Miami real estate?",
-      "a": "The Bipartisan American Affordability and Jobs Act (BAAJA), signed December 3, 2026, streamlines federal environmental review for housing and infrastructure. For Miami, the most relevant change is 10-year wetlands permits (replacing the current project-by-project process) and faster NEPA review timelines. The impact on supply will be gradual, not immediate."
-    }
+    {"q": "What are mortgage rates today in Miami?", "a": "Mortgage rates are set nationally, not by city. Freddie Mac's survey released December 3, 2026 put the 30-year fixed rate at 7.21% and the 15-year at 6.50%. The next survey comes out Thursday, December 10, and your own quote depends on credit score, down payment and loan type."},
+    {"q": "Will the Fed raise rates today?", "a": "The Fed's decision is due at the end of its December 8-9 meeting. Mortgage Professional America reports that markets widely expect a quarter-point hike from the current 3.75% to 4% range, but the committee decides. Mortgage rates track longer-term bond yields, so they do not move one for one with the Fed."},
+    {"q": "Is it a good time to buy a home in Miami?", "a": "It depends on the property type and your budget. Nationally, NAR reported 5.1 months of supply in October, and last week's Miami-Dade data showed a much looser condo market than single-family market. Buyers have more time to negotiate than a year ago, but financing costs are high, so run the monthly payment before you fall in love with a price."},
+    {"q": "Can I rent my Miami condo on Airbnb?", "a": "It depends on the building's rules, the city's zoning and state law. Many Miami buildings and zones restrict short-term rentals, and Miami commissioners vote December 10 on a committee to hear complaints about them. Always read the condo documents and confirm the rules with the municipality and an attorney before buying for short-term rental income."}
   ],
-  "bottomline": "Three things Miami buyers and sellers should take from today's news: (1) The 2027 conforming loan limit at $855,400 is a real financing upgrade for anyone purchasing between $800,000 and $900,000 — model it before December 31. (2) This week's Fed decision and Friday's CPI are the two inputs that will shape mortgage rate direction for January and beyond — if you're under contract, talk to your lender today about your lock strategy. (3) Case-Shiller's 4.57% Miami appreciation number is not a 2025 story — it reflects transactions from June through August 2026. Miami prices are not falling. If you're a seller pricing for spring, the floor is firm.",
+  "bottomline": "Today's decision from the Fed matters for your rate lock, but the bigger picture is a slow national market with 30-year rates above 7%. In Miami that means more time to negotiate, closer scrutiny of condo rules (especially for short-term rentals), and pricing based on recent closings rather than hopes.",
   "pt_summary": [
-    "Limite de financiamento 2027: o governo federal anunciou que o limite de empréstimo convencional (conforming loan limit) para 2027 será de US$ 855.400, ante US$ 806.500 em 2026. A mudança entra em vigor em 1º de janeiro e beneficia compradores que financiam imóveis acima de US$ 800 mil, que poderão usar financiamento convencional em vez de jumbo loan.",
-    "Taxas de juros: o financiamento de 30 anos está em 7,21% e o de 15 anos em 6,50%, segundo o levantamento da Freddie Mac de 3 de dezembro. O Federal Reserve se reúne amanhã e quarta-feira (8 e 9 de dezembro), e a próxima pesquisa de taxas sai na quinta-feira, 10 de dezembro — junto com o relatório de inflação de novembro.",
-    "Case-Shiller setembro 2026: os preços dos imóveis em Miami subiram 4,57% em 12 meses, o terceiro maior avanço entre as 20 principais cidades dos EUA monitoradas pelo índice. A média nacional foi de 2,1%. Os dados refletem transações fechadas entre junho e agosto de 2026.",
-    "Reforma federal de licenciamento: o presidente assinou em 3 de dezembro a lei BAAJA (Bipartisan American Affordability and Jobs Act), que agiliza licenças ambientais para projetos habitacionais. As principais mudanças incluem licenças de áreas úmidas com validade de 10 anos e prazos máximos para análises ambientais federais — impacto positivo para a oferta de imóveis a longo prazo, especialmente no sul da Flórida."
-  ],
-  "rate30": 7.21,
-  "rate15": 6.50,
-  "rate_date": "2026-12-03"
+    "O Federal Reserve encerra hoje sua reunião de dois dias, e o mercado espera um aumento de 0,25 ponto percentual na taxa básica, hoje entre 3,75% e 4%. A taxa do financiamento de 30 anos está em 7,21% (Freddie Mac, 3 de dezembro), e a próxima pesquisa sai na quinta-feira, 10 de dezembro. Se você tem contrato assinado ou vai fazer uma oferta, converse hoje com seu banco sobre travar a taxa.",
+    "Nacionalmente, as vendas de imóveis usados nos EUA caíram 5,5% em outubro, para um ritmo anual de 3,75 milhões, segundo a NAR, e o estoque chegou a 5,1 meses. Em Miami, os comissários votam amanhã a criação de um comitê para ouvir reclamações sobre aluguel de curta temporada. Se você pensa em comprar um condomínio para alugar por temporada, confira as regras do prédio e da cidade antes de fazer a oferta e consulte um advogado."
+  ]
 }
