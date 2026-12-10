@@ -1,6 +1,6 @@
 {
  "site": "https://realtorvini.com",
- "generated": "2026-12-10T10:44:36Z",
+ "generated": "2026-12-10T10:56:50Z",
  "files": [
   {
    "path": "404.html",
@@ -34,18 +34,23 @@
   },
   {
    "path": "blog/daily/feed.xml",
-   "size": 14443,
-   "sha1": "7af34b82529925a50c20a1e6f370dda6cbe7c7bc"
+   "size": 15002,
+   "sha1": "1c98cc072e507ad9a3764dbef390b5972654807a"
   },
   {
    "path": "blog/daily/index.html",
-   "size": 29479,
-   "sha1": "fede46fc2f3a40a0e39ea899139322f41ae68025"
+   "size": 30344,
+   "sha1": "bf3999ad5001378492a7902015b3b01a9b432e74"
   },
   {
    "path": "blog/daily/miami-real-estate-news-december-1-2026.html",
    "size": 26915,
    "sha1": "da171320709437cdc5eb331a4f89ba76c818f9f8"
+  },
+  {
+   "path": "blog/daily/miami-real-estate-news-december-10-2026.html",
+   "size": 24885,
+   "sha1": "cac8a2d94bfa04c9532b695698ed8debe16d69dd"
   },
   {
    "path": "blog/daily/miami-real-estate-news-december-2-2026.html",
@@ -164,13 +169,13 @@
   },
   {
    "path": "blog/daily/posts.json",
-   "size": 11392,
-   "sha1": "ec6853ff70240b279ea54f87551a9e72789e1e57"
+   "size": 11844,
+   "sha1": "7412eb4b15dded2b1128f3293695315a968c34c6"
   },
   {
    "path": "blog/index.html",
-   "size": 10507,
-   "sha1": "464fb96a86a4f971cebd7a9ed117f9f0682ca7eb"
+   "size": 10465,
+   "sha1": "97c6497afffac6f94b936e4a5b27b2179669c8f3"
   },
   {
    "path": "brazilian-realtor-miami.html",
@@ -568,6 +573,11 @@
    "sha1": "513f15848c0dd054cd467d8e238c58b414aa5fdf"
   },
   {
+   "path": "images/daily/2026-12-10.jpg",
+   "size": 80911,
+   "sha1": "3bdd1221797804cad1a0ee176a0b5cb85d66c15e"
+  },
+  {
    "path": "images/daily/pt-2026-11-11.jpg",
    "size": 84149,
    "sha1": "bbe5796be3b7b9871faf4bbc1a093c5fe56cc054"
@@ -709,8 +719,8 @@
   },
   {
    "path": "journal/coral-gables-real-estate-guide-2026.html",
-   "size": 18156,
-   "sha1": "1046a6dd0d17272bf8bd443731fb507cb019bcd5"
+   "size": 18203,
+   "sha1": "5db33d213c9327edd02fe6493d6f2ede77f870e6"
   },
   {
    "path": "journal/firpta-explained-what-foreign-sellers-keep-at-closing.html",
@@ -724,8 +734,8 @@
   },
   {
    "path": "journal/index.html",
-   "size": 15280,
-   "sha1": "4062018a8f7ad82d7e99aaf0e087b64151b8cc1e"
+   "size": 15660,
+   "sha1": "0276ed7197f45b42a861d00a7d5c01b0ad121aae"
   },
   {
    "path": "journal/investing-in-miami-real-estate-brazilian-investors.html",
@@ -1314,8 +1324,8 @@
   },
   {
    "path": "sitemap.xml",
-   "size": 31157,
-   "sha1": "8b005689927bdb56b5c021e752246ad760384c10"
+   "size": 31345,
+   "sha1": "2ff470ee36e16fce80c422a615852b7c30ba175c"
   },
   {
    "path": "sync_site.py",
