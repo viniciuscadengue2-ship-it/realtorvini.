@@ -1,6 +1,6 @@
 {
  "site": "https://realtorvini.com",
- "generated": "2026-12-09T10:55:09Z",
+ "generated": "2026-12-10T10:44:36Z",
  "files": [
   {
    "path": "404.html",
@@ -169,8 +169,8 @@
   },
   {
    "path": "blog/index.html",
-   "size": 10556,
-   "sha1": "c6ee3c761cb81cc36a222293155ac9bfdadb63ce"
+   "size": 10507,
+   "sha1": "464fb96a86a4f971cebd7a9ed117f9f0682ca7eb"
   },
   {
    "path": "brazilian-realtor-miami.html",
@@ -694,8 +694,8 @@
   },
   {
    "path": "journal/articles.json",
-   "size": 5336,
-   "sha1": "720e3705edf1160df853023b1871c74080d23f4e"
+   "size": 5807,
+   "sha1": "9b9ac164113372a26ceb867533af6fa8b16f6ca4"
   },
   {
    "path": "journal/best-neighborhoods-miami-brazilian-families.html",
@@ -706,6 +706,11 @@
    "path": "journal/buying-a-home-in-miami-during-the-holidays.html",
    "size": 14462,
    "sha1": "aef3737c3f7acebf6ef1789fc45cd25fad377dff"
+  },
+  {
+   "path": "journal/coral-gables-real-estate-guide-2026.html",
+   "size": 18156,
+   "sha1": "1046a6dd0d17272bf8bd443731fb507cb019bcd5"
   },
   {
    "path": "journal/firpta-explained-what-foreign-sellers-keep-at-closing.html",
@@ -719,8 +724,8 @@
   },
   {
    "path": "journal/index.html",
-   "size": 15006,
-   "sha1": "0c78bd341ef5b7d08ee0da889c3ae0551a3afec9"
+   "size": 15280,
+   "sha1": "4062018a8f7ad82d7e99aaf0e087b64151b8cc1e"
   },
   {
    "path": "journal/investing-in-miami-real-estate-brazilian-investors.html",
@@ -1309,8 +1314,8 @@
   },
   {
    "path": "sitemap.xml",
-   "size": 30981,
-   "sha1": "3e4c60e7d24321d949994ded3d111bcdf726e949"
+   "size": 31157,
+   "sha1": "8b005689927bdb56b5c021e752246ad760384c10"
   },
   {
    "path": "sync_site.py",
