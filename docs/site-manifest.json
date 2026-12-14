@@ -1,6 +1,6 @@
 {
  "site": "https://realtorvini.com",
- "generated": "2026-12-14T10:45:47Z",
+ "generated": "2026-12-14T10:52:56Z",
  "files": [
   {
    "path": "404.html",
@@ -34,13 +34,13 @@
   },
   {
    "path": "blog/daily/feed.xml",
-   "size": 15584,
-   "sha1": "8012de92fcbc8950975558e182c108cd003a5246"
+   "size": 16158,
+   "sha1": "8dd8f1efa70d31c4a4f21b6c1ea3cbf15d12e22e"
   },
   {
    "path": "blog/daily/index.html",
-   "size": 31232,
-   "sha1": "d65fd2f8de91a89df870cb66fbdcada9ca9ddcbe"
+   "size": 32112,
+   "sha1": "6f5a74335fb52a7ceeb7380561c0c23b4839b588"
   },
   {
    "path": "blog/daily/miami-real-estate-news-december-1-2026.html",
@@ -56,6 +56,11 @@
    "path": "blog/daily/miami-real-estate-news-december-11-2026.html",
    "size": 26549,
    "sha1": "0e9e2fc488bfca8cd561f2b0fd1e915fa9bf4217"
+  },
+  {
+   "path": "blog/daily/miami-real-estate-news-december-14-2026.html",
+   "size": 26128,
+   "sha1": "8d5602eb81ebd325dbce59ff8b8d28bd8870669f"
   },
   {
    "path": "blog/daily/miami-real-estate-news-december-2-2026.html",
@@ -174,13 +179,13 @@
   },
   {
    "path": "blog/daily/posts.json",
-   "size": 12314,
-   "sha1": "65a52171ffe7a392e6f7d4fb16e53ad125473926"
+   "size": 12781,
+   "sha1": "9836c973c24e3f31fe92fa948fc491602f118596"
   },
   {
    "path": "blog/index.html",
-   "size": 10473,
-   "sha1": "0b79dc1e7698e76b0c06303e50526b51aab27c79"
+   "size": 10465,
+   "sha1": "67a04c50a927e95f244f7a62369f143444b79ae7"
   },
   {
    "path": "brazilian-realtor-miami.html",
@@ -588,6 +593,11 @@
    "sha1": "e9650a0c1eb1a8053202d15e534bf01a58680448"
   },
   {
+   "path": "images/daily/2026-12-14.jpg",
+   "size": 88091,
+   "sha1": "5f1961dbe500d8d1df1e51ac0588eeae7c2c7be1"
+  },
+  {
    "path": "images/daily/pt-2026-11-11.jpg",
    "size": 84149,
    "sha1": "bbe5796be3b7b9871faf4bbc1a093c5fe56cc054"
@@ -744,8 +754,8 @@
   },
   {
    "path": "journal/florida-homestead-exemption-march-1-deadline.html",
-   "size": 19553,
-   "sha1": "65d6c026082727e557cef5b0c1cd2dd527c95854"
+   "size": 19600,
+   "sha1": "d42f30aef5d8704695465f19a700be7426a41255"
   },
   {
    "path": "journal/foreign-national-mortgages-miami.html",
@@ -754,8 +764,8 @@
   },
   {
    "path": "journal/index.html",
-   "size": 15961,
-   "sha1": "defbb4a78adc5a092e68b45f6e146d275903a10b"
+   "size": 16341,
+   "sha1": "d301c62f49aace3c85c5fd413afa125aa22d7854"
   },
   {
    "path": "journal/investing-in-miami-real-estate-brazilian-investors.html",
@@ -1349,8 +1359,8 @@
   },
   {
    "path": "sitemap.xml",
-   "size": 31920,
-   "sha1": "a0979229f88c59539105cbe3a6c20ccef366d5f6"
+   "size": 32108,
+   "sha1": "928bc4298548889505eaaa6d974b2d4098b2797c"
   },
   {
    "path": "sync_site.py",
