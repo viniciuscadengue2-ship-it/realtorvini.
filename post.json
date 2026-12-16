@@ -1,81 +1,80 @@
 {
-  "date": "2026-12-09",
-  "headline": "Fed Decision Lands Today With 30-Year Rates at 7.21%; Miami Votes on Short-Term Rental Complaint Panel",
-  "description": "Fed decision due today, 30-year rate 7.21% (Freddie Mac, Dec. 3). U.S. home sales hit a 3.75M pace in October. Miami weighs a short-term rental advisory committee Dec. 10.",
-  "intro": "Good morning, Miami. The Federal Reserve wraps up its two-day meeting today, and mortgage rates are sitting at 7.21% while national home sales are running at their slowest pace in years. Closer to home, Miami commissioners vote tomorrow on a new panel to hear neighbors' complaints about short-term rentals, and Coral Gables has a new office tower proposal that says a lot about where local demand is going.",
+  "date": "2026-12-16",
+  "headline": "Miami-Dade Houses Hit $700,000 Median as Condo Sales Rise and $10M+ Deals Set a Record",
+  "description": "November: Miami-Dade house median $700,000 (+4.3%), condo sales up 3%, listings down 5.9%. $10M+ sales hit a record 249. 30-year rate 7.23%.",
+  "rate30": "7.23%",
+  "rate15": "6.51%",
+  "rate_date": "2026-12-10",
+  "intro": "Good morning, Miami. The November numbers for Miami-Dade came out this week, and they tell a clear two-speed story: houses are pricier and scarce, condos are slowly picking up, and the very top of the market just set a record. Below each story is what I'm telling my own clients.",
   "snapshot": [
-    {"value": "7.21%", "label": "30-yr fixed", "note": "Freddie Mac, Dec. 3"},
-    {"value": "3.75M", "label": "U.S. existing-home sales pace", "note": "NAR, October, -5.5% vs. Sept."},
-    {"value": "$416,700", "label": "U.S. median existing-home price", "note": "NAR, October, +0.4% YoY"},
-    {"value": "5.1 mo.", "label": "U.S. inventory", "note": "NAR, October"},
-    {"value": "Dec. 10", "label": "Miami vote", "note": "Short-term rental advisory committee"}
+    {"value": "$700,000", "label": "Miami-Dade single-family median", "note": "November 2026, up 4.3% from $671,250 (MIAMI Realtors)"},
+    {"value": "$397,490", "label": "Miami-Dade condo median", "note": "November 2026, up 0.63% (MIAMI Realtors)"},
+    {"value": "−5.9%", "label": "Active listings, all property types", "note": "17,198 vs. 18,287 a year earlier"},
+    {"value": "249", "label": "Sales of $10M+ homes so far in 2026", "note": "A new annual record; the old one was 230 in 2021"},
+    {"value": "7.23%", "label": "30-yr fixed mortgage rate", "note": "Freddie Mac, Dec. 10 (6.22% a year ago); next reading Dec. 17"}
   ],
   "stories": [
     {
-      "tag": "Interest rates",
-      "headline": "Fed Decision Due Today as the 30-Year Mortgage Rate Holds at 7.21%",
+      "tag": "Miami-Dade Market",
+      "headline": "November: house prices up, house sales down, and inventory still tighter than last year",
       "body": [
-        "Freddie Mac's most recent survey, released December 3, put the 30-year fixed rate at 7.21%, unchanged from the week before, with the 15-year fixed at 6.50%. According to Mortgage Professional America, the 30-year rate has not been below 7% since late September.",
-        "The Federal Reserve's meeting ends today, and the target range is currently 3.75% to 4%. Mortgage Professional America reports that markets widely expect a quarter-point increase, which would be the second in three months, and quotes mortgage executive Melissa Cohn calling it \"totally baked in.\" In her view, the real question is the Fed's tone. The same report cites a 3.8% annual rise in the PCE price index through October, well above the Fed's 2% goal.",
-        "Mortgage rates follow longer-term bond yields more than the Fed's overnight rate, so the committee's language about what comes next can matter as much as the decision itself. Freddie Mac's next weekly survey is due Thursday, December 10."
+        "MIAMI Realtors reports that the Miami-Dade single-family median sale price reached $700,000 in November, up 4.3% from $671,250 a year earlier. Single-family closings were 664, down 11.9% from 754, and single-family inventory was 4,828 listings, down 13.07%. Across all property types there were 1,452 closed sales, down 4.3% from 1,518, with active listings at 17,198, down 5.9%.",
+        "A second brokerage report built on BeachesMLS data, dated December 16, also shows a $700,000 house median and 664 closings for the month. Its year-over-year percentages differ a little from MIAMI Realtors' because it uses a different year-ago baseline, so treat the direction as the message: higher prices, fewer closed sales. MIAMI Realtors puts the year-to-date total at 19,946 sales, up 3.3% from 19,311."
       ],
-      "take": "If you are under contract or about to write an offer, ask your lender today how a lock works and what it costs to float through the announcement. Nobody can call the direction of rates, so I'd rather you buy a house you can carry at today's rate than one that only works if rates fall.",
+      "take": "Fewer houses are selling, but the ones that do are selling at higher prices, which tells me buyers are still paying up for the right home and skipping the rest. Sellers: that is a price-it-right market, not a price-it-high market. Buyers: with about 5.5 months of supply for houses, you are not facing a bidding frenzy, but good houses in the right school zones and neighborhoods still go quickly, so get your financing letter ready before you tour.",
       "sources": [
-        {"name": "Mortgage Professional America: Mortgage rates hold at 7.21% as Fed decision looms", "url": "https://www.mpamag.com/us/mortgage-industry/market-updates/mortgage-rates-hold-at-721-as-fed-decision-looms-next-week/599836"},
-        {"name": "Mortgage Professional America: Fed rate hike looms, housing slump", "url": "https://www.mpamag.com/us/mortgage-industry/industry-trends/fed-rate-hike-looms-as-trump-blames-fed-for-housing-slump/600129"},
-        {"name": "The Mortgage Reports: Freddie Mac survey", "url": "https://themortgagereports.com/mortgage-rates-now/mortgage-rates-today-december-1-2026"}
+        {"name": "MIAMI Realtors + RWorld, Nov. 2026 data (Dec. 15)", "url": "https://www.miamirealtors.com/2026/12/15/miami-condo-sales-rise-as-ultra-luxury-market-breaks-annual-records/"},
+        {"name": "PBP Real Estate, Miami-Dade November 2026 report", "url": "https://www.pbprealestate.com/market-report-miami-dade/"}
       ]
     },
     {
-      "tag": "National market",
-      "headline": "U.S. Home Sales Slide to a 3.75 Million Pace, the Slowest Since 2010",
+      "tag": "Condos",
+      "headline": "Condo sales edge up 3%, with the $300,000 to $400,000 range leading, but supply is still 13 months deep",
       "body": [
-        "The National Association of Realtors reported on November 12 that existing-home sales fell 5.5% in October to a seasonally adjusted annual pace of 3.75 million, down 8.8% from a year earlier. The national median price was $416,700, up 0.4% from a year ago, and inventory reached 1.59 million homes, or 5.1 months of supply, up from 4.4 months a year earlier.",
-        "In the South region, which includes Florida, sales fell 6.5% from September, and the regional median price was $360,900, down 0.4% from a year earlier. Mortgage Professional America adds that Zillow measured pending sales down 17% year over year in October.",
-        "Miami-Dade's own October report, covered in last week's edition, showed closed sales down 10.6% from a year earlier, so the local market is feeling the same pressure. The difference is that Miami single-family prices have held up, while the national median is essentially flat."
+        "Miami-Dade condo sales were 788 in November, up 3% from 764, and the condo median price was $397,490, up 0.63%. MIAMI Realtors says condos priced between $300,000 and $400,000 posted a 23% jump in sales. Condo inventory was 12,370 listings, down 2.85%, which works out to 13.1 months of supply. The release calls that a buyer's market and says a balanced market falls between six and nine months.",
+        "The release also flags a financing barrier: of the 2,397 condominium buildings in Miami-Dade, Broward and Palm Beach counties, only 21 are approved for FHA loans, according to HUD data it cites."
       ],
-      "take": "A slow national market does not mean a slow market on your block, but it does mean buyers have more time and more choices than they did a year ago. As a buyer, use that time to inspect carefully and negotiate. As a seller, price to where homes are actually closing, not to last year's number.",
+      "take": "Thirteen months of supply means condo buyers have room to negotiate, and in the $300,000 to $400,000 range buyers are already acting on that. Before you make an offer, ask your lender whether the building is approved for the loan type you plan to use. With only 21 FHA-approved buildings in the three counties, a low-down-payment buyer has very few options, and that can also limit your own pool of buyers when you resell. I review the milestone inspection, the reserve study and the budget with every condo client.",
       "sources": [
-        {"name": "NAR: Existing-home sales decreased 5.5% in October", "url": "https://www.nar.realtor/newsroom/existing-home-sales-decreased-5-5-percent-october-nar-report"},
-        {"name": "Mortgage Professional America", "url": "https://www.mpamag.com/us/mortgage-industry/industry-trends/fed-rate-hike-looms-as-trump-blames-fed-for-housing-slump/600129"}
+        {"name": "MIAMI Realtors + RWorld, Nov. 2026 data (Dec. 15)", "url": "https://www.miamirealtors.com/2026/12/15/miami-condo-sales-rise-as-ultra-luxury-market-breaks-annual-records/"}
       ]
     },
     {
-      "tag": "Short-term rentals",
-      "headline": "Miami Commissioners Vote Dec. 10 on a Short-Term Rental Complaint Committee",
+      "tag": "Luxury",
+      "headline": "Sales of $10 million-plus homes set an annual record, and $1M still buys 58 square meters of prime Miami",
       "body": [
-        "Miami commissioners are scheduled to vote tomorrow on a resolution, sponsored by Damian Pardo and Rolando Escalona, that would create a six-member Short-Term Vacation Rental Advisory Committee, according to Miami Today. The panel would hear complaints about transient lodging in residential areas and recommend ways to reduce the disruption. Complaints reached commissioners from the Brickell Homeowners Association, the Biscayne Neighbors Association and other groups.",
-        "Each of the five commissioners and the mayor would appoint one member and one alternate, who must live in the district they represent and serve without pay. Anyone whose unit was cited for a lodging code violation in the past five years would be barred. The committee would dissolve after submitting its recommendations unless commissioners extend it.",
-        "Miami Today also notes the legal backdrop: Florida generally limits how much local governments can regulate the duration or frequency of vacation rentals, with exceptions for rules adopted before June 1, 2011, and a 2018 appeals court ruling upheld the city's zoning limits on rentals that displace permanent residential use. The article also describes a Florida Building Code threshold that applies when more than 25% of a building's units are used for short-term lodging."
+        "Per MIAMI Realtors, Miami-Dade recorded 249 sales at $10 million or more in the first 11 months of 2026, a new annual record that tops the previous high of 230 set in 2021. Sales of $30 million and above reached 27, also a record, up from the old mark of 21 set in 2025.",
+        "The same release cites Knight Frank's 2026 Wealth Report: $1 million buys about 58 square meters of prime property in Miami, versus 16 in Monaco, 34 in New York and 33 in London."
       ],
-      "take": "If you are buying a condo to rent short term, the building's own rules and the city's zoning matter more than any income projection. Ask for the condo documents and the municipality's rules in writing before you make an offer, and check with a real estate attorney. This committee only recommends, but it shows where the pressure is building in Brickell and nearby neighborhoods.",
+      "take": "For my international and Brazilian clients, the comparison matters more than the record. Compared with other global cities, Miami still offers a lot of space per dollar, and cash buyers are 37.3% of all Miami-Dade closings, according to the same release. That demand at the top supports confidence further down the price range, but it does not mean every price tier is rising. If you are buying from abroad, we should look at taxes, financing options and how you plan to hold the property before you pick a neighborhood. Talk to your CPA and attorney about the tax side.",
       "sources": [
-        {"name": "Miami Today: Miami eyes a team for short-term rental complaints", "url": "https://www.miamitodaynews.com/2026/12/09/miami-eyes-a-team-for-short-term-rental-complaints/"}
+        {"name": "MIAMI Realtors + RWorld, Nov. 2026 data (Dec. 15)", "url": "https://www.miamirealtors.com/2026/12/15/miami-condo-sales-rise-as-ultra-luxury-market-breaks-annual-records/"}
       ]
     },
     {
-      "tag": "Development",
-      "headline": "13-Story Office Building Proposed in Downtown Coral Gables",
+      "tag": "Mortgage Rates",
+      "headline": "The 30-year rate sits at 7.23% a day before the next Freddie Mac reading",
       "body": [
-        "Constellation Group and Boschetti Group have proposed a 13-story Class A office building at 283 Catalonia Ave. in downtown Coral Gables, Miami Today reported on December 9. The Arquitectonica-designed project would replace an older office building with about 83,335 square feet of office space, ground-floor retail and restaurants, and a public plaza. It is still going through the city's development review.",
-        "The developers point to demand at their nearby projects: 4225 Ponce, anchored by UBS, is nearing full occupancy, and all planned office space at CORA Merrick Park is pre-sold. Cushman & Wakefield data cited in the story shows nearly 142,000 square feet of positive net office absorption in Coral Gables through the third quarter.",
-        "For residential buyers, offices matter because jobs and daytime foot traffic feed demand for nearby homes, restaurants and services. Coral Gables continues to draw companies that want to be close to where their employees want to live."
+        "Freddie Mac's weekly survey put the average 30-year fixed rate at 7.23% on December 10, up from 7.21% the week before and the first rise in three weeks. The 15-year averaged 6.51%, up from 6.50%. A year earlier the 30-year was at 6.22%.",
+        "The next reading comes out tomorrow, Thursday, December 17. MIAMI Realtors' release adds that national existing-home sales fell 14.7% from a year earlier in November to a 3.49 million annual pace, according to NAR, with a median price of $409,400."
       ],
-      "take": "I don't read one proposal as a forecast, and it still has to clear city review. But if you are thinking about Coral Gables, it is another sign that the area is adding workplaces, not just apartments, which tends to support neighborhood demand over time.",
+      "take": "On a $400,000 loan, 7.23% means about $2,723 a month in principal and interest, versus about $2,455 at last year's 6.22%, a difference of roughly $268 a month (my calculation). On the $560,000 loan you would need to buy a $700,000 house with 20% down, the same gap is about $375 a month. I would not wait for a rate drop that may not come. Get pre-approved, compare lenders, and ask sellers for credits toward a rate buydown, which is a lever buyers actually have right now.",
       "sources": [
-        {"name": "Miami Today: 13-story boutique office building planned in Coral Gables", "url": "https://www.miamitodaynews.com/2026/12/09/13-story-boutique-office-building-planned-in-coral-gables/"}
+        {"name": "Times Free Press (AP), Dec. 10", "url": "https://www.timesfreepress.com/news/2026/dec/10/the-average-us-30-year-mortgage-rate-rises-to-7-23-its-first-increase-in-three-weeks/"},
+        {"name": "24/7 Wall St., Dec. 11", "url": "https://247wallst.com/investing/2026/12/11/mortgage-rates-climb-to-7-23-a-full-point-above-last-year/"},
+        {"name": "Mortgage Professional America", "url": "https://www.mpamag.com/us/mortgage-industry/market-updates/mortgage-rates-barely-move-in-first-rise-in-three-weeks/600684"}
       ]
     }
   ],
   "faq": [
-    {"q": "What are mortgage rates today in Miami?", "a": "Mortgage rates are set nationally, not by city. Freddie Mac's survey released December 3, 2026 put the 30-year fixed rate at 7.21% and the 15-year at 6.50%. The next survey comes out Thursday, December 10, and your own quote depends on credit score, down payment and loan type."},
-    {"q": "Will the Fed raise rates today?", "a": "The Fed's decision is due at the end of its December 8-9 meeting. Mortgage Professional America reports that markets widely expect a quarter-point hike from the current 3.75% to 4% range, but the committee decides. Mortgage rates track longer-term bond yields, so they do not move one for one with the Fed."},
-    {"q": "Is it a good time to buy a home in Miami?", "a": "It depends on the property type and your budget. Nationally, NAR reported 5.1 months of supply in October, and last week's Miami-Dade data showed a much looser condo market than single-family market. Buyers have more time to negotiate than a year ago, but financing costs are high, so run the monthly payment before you fall in love with a price."},
-    {"q": "Can I rent my Miami condo on Airbnb?", "a": "It depends on the building's rules, the city's zoning and state law. Many Miami buildings and zones restrict short-term rentals, and Miami commissioners vote December 10 on a committee to hear complaints about them. Always read the condo documents and confirm the rules with the municipality and an attorney before buying for short-term rental income."}
+    {"q": "What is the median home price in Miami-Dade right now?", "a": "According to MIAMI Realtors, the November 2026 median sale price was $700,000 for single-family homes (up 4.3% from a year earlier) and $397,490 for condos (up 0.63%)."},
+    {"q": "What are mortgage rates today in Miami?", "a": "Freddie Mac's national weekly average for a 30-year fixed mortgage was 7.23% on December 10, 2026, and 6.51% for a 15-year fixed. Your own rate depends on credit, down payment and loan type. The next weekly figure is due Thursday, December 17."},
+    {"q": "Is Miami a buyer's market or a seller's market?", "a": "It depends on the property type. MIAMI Realtors reports about 5.5 months of supply for single-family homes, which it calls a seller's market, and 13.1 months for condos, which it calls a buyer's market. A balanced market is generally six to nine months."},
+    {"q": "Can I use an FHA loan to buy a condo in Miami?", "a": "Only in an approved building. MIAMI Realtors cites HUD data showing just 21 of 2,397 condominium buildings in Miami-Dade, Broward and Palm Beach counties are approved for FHA loans, so ask your lender about the specific building before you make an offer."}
   ],
-  "bottomline": "Today's decision from the Fed matters for your rate lock, but the bigger picture is a slow national market with 30-year rates above 7%. In Miami that means more time to negotiate, closer scrutiny of condo rules (especially for short-term rentals), and pricing based on recent closings rather than hopes.",
+  "bottomline": "Houses in Miami-Dade are more expensive and still scarce, condos are slowly gaining ground but carry more than a year of supply, and the luxury tier just set a record. With the 30-year rate at 7.23%, the best move for most buyers is to get pre-approved, negotiate on price and seller credits, and verify the building before making a condo offer.",
   "pt_summary": [
-    "O Federal Reserve encerra hoje sua reunião de dois dias, e o mercado espera um aumento de 0,25 ponto percentual na taxa básica, hoje entre 3,75% e 4%. A taxa do financiamento de 30 anos está em 7,21% (Freddie Mac, 3 de dezembro), e a próxima pesquisa sai na quinta-feira, 10 de dezembro. Se você tem contrato assinado ou vai fazer uma oferta, converse hoje com seu banco sobre travar a taxa.",
-    "Nacionalmente, as vendas de imóveis usados nos EUA caíram 5,5% em outubro, para um ritmo anual de 3,75 milhões, segundo a NAR, e o estoque chegou a 5,1 meses. Em Miami, os comissários votam amanhã a criação de um comitê para ouvir reclamações sobre aluguel de curta temporada. Se você pensa em comprar um condomínio para alugar por temporada, confira as regras do prédio e da cidade antes de fazer a oferta e consulte um advogado."
+    "Os números de novembro em Miami-Dade (MIAMI Realtors): o preço mediano das casas chegou a US$ 700.000, alta de 4,3%, enquanto as vendas de casas caíram 11,9%. As vendas de condomínios subiram 3%, com mediana de US$ 397.490, e o número total de imóveis à venda ficou 5,9% menor que há um ano. As vendas acima de US$ 10 milhões chegaram a 249 em 2026, um recorde.",
+    "A taxa média de 30 anos está em 7,23% (Freddie Mac, 10 de dezembro). Para quem quer comprar um condomínio, o estoque equivale a 13,1 meses, o que dá espaço para negociar, mas só 21 de 2.397 prédios na região são aprovados para financiamento FHA. Antes de fazer uma oferta, vamos analisar o prédio e as opções de financiamento juntos, inclusive para quem compra do Brasil."
   ]
 }

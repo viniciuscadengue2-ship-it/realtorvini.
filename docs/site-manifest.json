@@ -1,6 +1,6 @@
 {
  "site": "https://realtorvini.com",
- "generated": "2026-12-16T10:45:52Z",
+ "generated": "2026-12-16T10:52:49Z",
  "files": [
   {
    "path": "404.html",
@@ -34,13 +34,13 @@
   },
   {
    "path": "blog/daily/feed.xml",
-   "size": 16733,
-   "sha1": "1f599fe7af7ef9e5bc6d303d935fadb6799877ee"
+   "size": 17290,
+   "sha1": "96e16645c1b32091a7651eea190ea79bd2c4f170"
   },
   {
    "path": "blog/daily/index.html",
-   "size": 32993,
-   "sha1": "1bb90525d347adbaf10e79bcbe45a901fd9af1c2"
+   "size": 33856,
+   "sha1": "3c7af7628d02eb1874f83004c104638d77dfb7d2"
   },
   {
    "path": "blog/daily/miami-real-estate-news-december-1-2026.html",
@@ -66,6 +66,11 @@
    "path": "blog/daily/miami-real-estate-news-december-15-2026.html",
    "size": 26094,
    "sha1": "cc282d1d196fcf6639e770526173fb70dc731f9e"
+  },
+  {
+   "path": "blog/daily/miami-real-estate-news-december-16-2026.html",
+   "size": 24220,
+   "sha1": "d44b296062d54f77570ad921a60ae6424a21356f"
   },
   {
    "path": "blog/daily/miami-real-estate-news-december-2-2026.html",
@@ -184,13 +189,13 @@
   },
   {
    "path": "blog/daily/posts.json",
-   "size": 13239,
-   "sha1": "dfa10bb96ebeb771c699f9685235d11be4d46eec"
+   "size": 13689,
+   "sha1": "f587c10a68b4f4d9c5beecfa859c957ac66f8088"
   },
   {
    "path": "blog/index.html",
-   "size": 10501,
-   "sha1": "ec9d8c502126d185bbe9eb2158c2885606943ba5"
+   "size": 10483,
+   "sha1": "699d03da1c68f61601bfbb2a6f29ef397bcc03f1"
   },
   {
    "path": "brazilian-realtor-miami.html",
@@ -608,6 +613,11 @@
    "sha1": "964df10c2ddfcc59640cc9428befc830ca08da90"
   },
   {
+   "path": "images/daily/2026-12-16.jpg",
+   "size": 89323,
+   "sha1": "47b81c3bd242ba2e6c7a295933b516db2376ab63"
+  },
+  {
    "path": "images/daily/pt-2026-11-11.jpg",
    "size": 84149,
    "sha1": "bbe5796be3b7b9871faf4bbc1a093c5fe56cc054"
@@ -774,8 +784,8 @@
   },
   {
    "path": "journal/index.html",
-   "size": 16629,
-   "sha1": "579f3eeb4b4c589b8d85d9a5f0bee9ac84ca444f"
+   "size": 17009,
+   "sha1": "3fee86373958d0da3860fd327ba9ae5c0d0e3ad8"
   },
   {
    "path": "journal/investing-in-miami-real-estate-brazilian-investors.html",
@@ -789,8 +799,8 @@
   },
   {
    "path": "journal/moving-to-miami-with-kids-schools-neighborhoods.html",
-   "size": 17162,
-   "sha1": "8a3bd621c3d8e560881edcd3de49038a9930e9df"
+   "size": 17209,
+   "sha1": "14cb8d2c1d14d7504aeee5541e559278f5f8680a"
   },
   {
    "path": "journal/relocating-to-miami-from-brazil.html",
@@ -1374,8 +1384,8 @@
   },
   {
    "path": "sitemap.xml",
-   "size": 32483,
-   "sha1": "c56acc6bdd2be0db0a0ce909128828feff62c4f9"
+   "size": 32671,
+   "sha1": "83579abec331fa3fe1b7b837fa516b9555a2fe8b"
   },
   {
    "path": "sync_site.py",
