@@ -1,6 +1,6 @@
 {
  "site": "https://realtorvini.com",
- "generated": "2026-12-15T10:53:02Z",
+ "generated": "2026-12-16T10:45:52Z",
  "files": [
   {
    "path": "404.html",
@@ -189,8 +189,8 @@
   },
   {
    "path": "blog/index.html",
-   "size": 10466,
-   "sha1": "f916028b76fa4f7c85aa9a4399e9a75af47e9bbf"
+   "size": 10501,
+   "sha1": "ec9d8c502126d185bbe9eb2158c2885606943ba5"
   },
   {
    "path": "brazilian-realtor-miami.html",
@@ -739,8 +739,8 @@
   },
   {
    "path": "journal/articles.json",
-   "size": 6273,
-   "sha1": "7bfeff7d5bdaf97363de143e40b77f2da6acc59a"
+   "size": 6766,
+   "sha1": "04b0963f80bbb562b94bc8fb52b39efe2ff1d51b"
   },
   {
    "path": "journal/best-neighborhoods-miami-brazilian-families.html",
@@ -774,8 +774,8 @@
   },
   {
    "path": "journal/index.html",
-   "size": 16341,
-   "sha1": "d301c62f49aace3c85c5fd413afa125aa22d7854"
+   "size": 16629,
+   "sha1": "579f3eeb4b4c589b8d85d9a5f0bee9ac84ca444f"
   },
   {
    "path": "journal/investing-in-miami-real-estate-brazilian-investors.html",
@@ -786,6 +786,11 @@
    "path": "journal/kendall-real-estate-guide-2026.html",
    "size": 17943,
    "sha1": "0b20be8980531b7816c2b8742cb1e905d7b3e305"
+  },
+  {
+   "path": "journal/moving-to-miami-with-kids-schools-neighborhoods.html",
+   "size": 17162,
+   "sha1": "8a3bd621c3d8e560881edcd3de49038a9930e9df"
   },
   {
    "path": "journal/relocating-to-miami-from-brazil.html",
@@ -1369,8 +1374,8 @@
   },
   {
    "path": "sitemap.xml",
-   "size": 32295,
-   "sha1": "db7b4612e52145b0f4c6d0a14f07db16544c943b"
+   "size": 32483,
+   "sha1": "c56acc6bdd2be0db0a0ce909128828feff62c4f9"
   },
   {
    "path": "sync_site.py",
