@@ -1,80 +1,82 @@
 {
-  "date": "2026-12-16",
-  "headline": "Miami-Dade Houses Hit $700,000 Median as Condo Sales Rise and $10M+ Deals Set a Record",
-  "description": "November: Miami-Dade house median $700,000 (+4.3%), condo sales up 3%, listings down 5.9%. $10M+ sales hit a record 249. 30-year rate 7.23%.",
+  "date": "2026-12-17",
+  "headline": "Amendment 3 Puts a $386 Million Hole in Miami-Dade's Budget as the Dollar Holds at R$5.77",
+  "description": "Miami-Dade projects a $386M property tax loss from Amendment 3, lawmakers act March 2, the 30-year rate is 7.23% and the dollar sits near R$5.77.",
   "rate30": "7.23%",
   "rate15": "6.51%",
   "rate_date": "2026-12-10",
-  "intro": "Good morning, Miami. The November numbers for Miami-Dade came out this week, and they tell a clear two-speed story: houses are pricier and scarce, condos are slowly picking up, and the very top of the market just set a record. Below each story is what I'm telling my own clients.",
+  "intro": "Good morning, Miami. The Freddie Mac rate update lands later today, so this edition looks at what is already on the table: what Florida's new homestead tax rules are doing to local budgets, why the dollar-real rate matters for Brazilian buyers right now, and which new condo projects are putting real money on the line. Below each story is what I'm telling my own clients.",
   "snapshot": [
-    {"value": "$700,000", "label": "Miami-Dade single-family median", "note": "November 2026, up 4.3% from $671,250 (MIAMI Realtors)"},
-    {"value": "$397,490", "label": "Miami-Dade condo median", "note": "November 2026, up 0.63% (MIAMI Realtors)"},
-    {"value": "−5.9%", "label": "Active listings, all property types", "note": "17,198 vs. 18,287 a year earlier"},
-    {"value": "249", "label": "Sales of $10M+ homes so far in 2026", "note": "A new annual record; the old one was 230 in 2021"},
-    {"value": "7.23%", "label": "30-yr fixed mortgage rate", "note": "Freddie Mac, Dec. 10 (6.22% a year ago); next reading Dec. 17"}
+    {"value": "$386M", "label": "Miami-Dade first-year revenue loss", "note": "County estimate from Amendment 3, starting Jan. 1, 2027"},
+    {"value": "7.23%", "label": "30-yr fixed mortgage", "note": "Freddie Mac weekly avg, Dec. 10 (was 7.21%)"},
+    {"value": "6.51%", "label": "15-yr fixed mortgage", "note": "Freddie Mac weekly avg, Dec. 10"},
+    {"value": "R$5.77", "label": "Dollar in reais", "note": "Market close, Dec. 14 and Dec. 15"},
+    {"value": "11.8%", "label": "ARM share of mortgage applications", "note": "MBA, week ending Dec. 4, highest since Sept. 2025"}
   ],
   "stories": [
     {
-      "tag": "Miami-Dade Market",
-      "headline": "November: house prices up, house sales down, and inventory still tighter than last year",
+      "tag": "Taxes",
+      "headline": "Amendment 3 is now a budget problem: Miami-Dade projects a $386 million loss and lawmakers will not act before March 2",
       "body": [
-        "MIAMI Realtors reports that the Miami-Dade single-family median sale price reached $700,000 in November, up 4.3% from $671,250 a year earlier. Single-family closings were 664, down 11.9% from 754, and single-family inventory was 4,828 listings, down 13.07%. Across all property types there were 1,452 closed sales, down 4.3% from 1,518, with active listings at 17,198, down 5.9%.",
-        "A second brokerage report built on BeachesMLS data, dated December 16, also shows a $700,000 house median and 664 closings for the month. Its year-over-year percentages differ a little from MIAMI Realtors' because it uses a different year-ago baseline, so treat the direction as the message: higher prices, fewer closed sales. MIAMI Realtors puts the year-to-date total at 19,946 sales, up 3.3% from 19,311."
+        "Florida voters approved Amendment 3 on November 3 with about 62%. It raises the homestead exemption for non-school property taxes from $50,000 to $150,000 in 2027 and $250,000 in 2028, effective January 1, 2027. Miami-Dade estimates it will lose about $386 million in property tax revenue in the first year, and Axios Miami reported a projected $697 million for 2028. Broward is projecting about $195 million in the first year.",
+        "On December 2, Governor DeSantis signaled that the details are likely to be handled in the regular legislative session that starts March 2, not in a special session. Miami-Dade's fire chief told state lawmakers on December 9 that the county cannot remove emergency units without hurting service, and a county hiring freeze has been reported."
       ],
-      "take": "Fewer houses are selling, but the ones that do are selling at higher prices, which tells me buyers are still paying up for the right home and skipping the rest. Sellers: that is a price-it-right market, not a price-it-high market. Buyers: with about 5.5 months of supply for houses, you are not facing a bidding frenzy, but good houses in the right school zones and neighborhoods still go quickly, so get your financing letter ready before you tour.",
+      "take": "For homeowners, the bigger exemption is real, but how much you save depends on your city's tax rate and on what local governments decide to do about their budgets, so I won't promise you a number. If you are buying a primary residence, file your homestead exemption as soon as you are eligible, and the deadline is March 1. If you are buying a second home or an investment property, ask me to model the tax bill with today's rules and with some room for change, because the rules that apply to non-homestead property are still being sorted out. Talk to a CPA or attorney about your own situation.",
       "sources": [
-        {"name": "MIAMI Realtors + RWorld, Nov. 2026 data (Dec. 15)", "url": "https://www.miamirealtors.com/2026/12/15/miami-condo-sales-rise-as-ultra-luxury-market-breaks-annual-records/"},
-        {"name": "PBP Real Estate, Miami-Dade November 2026 report", "url": "https://www.pbprealestate.com/market-report-miami-dade/"}
-      ]
-    },
-    {
-      "tag": "Condos",
-      "headline": "Condo sales edge up 3%, with the $300,000 to $400,000 range leading, but supply is still 13 months deep",
-      "body": [
-        "Miami-Dade condo sales were 788 in November, up 3% from 764, and the condo median price was $397,490, up 0.63%. MIAMI Realtors says condos priced between $300,000 and $400,000 posted a 23% jump in sales. Condo inventory was 12,370 listings, down 2.85%, which works out to 13.1 months of supply. The release calls that a buyer's market and says a balanced market falls between six and nine months.",
-        "The release also flags a financing barrier: of the 2,397 condominium buildings in Miami-Dade, Broward and Palm Beach counties, only 21 are approved for FHA loans, according to HUD data it cites."
-      ],
-      "take": "Thirteen months of supply means condo buyers have room to negotiate, and in the $300,000 to $400,000 range buyers are already acting on that. Before you make an offer, ask your lender whether the building is approved for the loan type you plan to use. With only 21 FHA-approved buildings in the three counties, a low-down-payment buyer has very few options, and that can also limit your own pool of buyers when you resell. I review the milestone inspection, the reserve study and the budget with every condo client.",
-      "sources": [
-        {"name": "MIAMI Realtors + RWorld, Nov. 2026 data (Dec. 15)", "url": "https://www.miamirealtors.com/2026/12/15/miami-condo-sales-rise-as-ultra-luxury-market-breaks-annual-records/"}
-      ]
-    },
-    {
-      "tag": "Luxury",
-      "headline": "Sales of $10 million-plus homes set an annual record, and $1M still buys 58 square meters of prime Miami",
-      "body": [
-        "Per MIAMI Realtors, Miami-Dade recorded 249 sales at $10 million or more in the first 11 months of 2026, a new annual record that tops the previous high of 230 set in 2021. Sales of $30 million and above reached 27, also a record, up from the old mark of 21 set in 2025.",
-        "The same release cites Knight Frank's 2026 Wealth Report: $1 million buys about 58 square meters of prime property in Miami, versus 16 in Monaco, 34 in New York and 33 in London."
-      ],
-      "take": "For my international and Brazilian clients, the comparison matters more than the record. Compared with other global cities, Miami still offers a lot of space per dollar, and cash buyers are 37.3% of all Miami-Dade closings, according to the same release. That demand at the top supports confidence further down the price range, but it does not mean every price tier is rising. If you are buying from abroad, we should look at taxes, financing options and how you plan to hold the property before you pick a neighborhood. Talk to your CPA and attorney about the tax side.",
-      "sources": [
-        {"name": "MIAMI Realtors + RWorld, Nov. 2026 data (Dec. 15)", "url": "https://www.miamirealtors.com/2026/12/15/miami-condo-sales-rise-as-ultra-luxury-market-breaks-annual-records/"}
+        {"name": "NBC 6 Miami, Dec. 2", "url": "https://www.nbcmiami.com/news/local/amendment-3-budget-cuts-government/3895511/"},
+        {"name": "Axios Miami, Nov. 4", "url": "https://www.axios.com/local/miami/2026/11/04/florida-amendment-3-miami-budget-property-tax"},
+        {"name": "FireRescue1, Dec. 11", "url": "https://www.firerescue1.com/fire-chief/miami-dade-fire-chief-urges-lawmakers-to-act-on-amendment-3-revenue-loss"},
+        {"name": "CubaHeadlines, Dec. 4", "url": "https://www.cubaheadlines.com/articles/347330"}
       ]
     },
     {
       "tag": "Mortgage Rates",
-      "headline": "The 30-year rate sits at 7.23% a day before the next Freddie Mac reading",
+      "headline": "Rates edged up to 7.23% after the Fed's December hike, and more buyers are looking at adjustable loans",
       "body": [
-        "Freddie Mac's weekly survey put the average 30-year fixed rate at 7.23% on December 10, up from 7.21% the week before and the first rise in three weeks. The 15-year averaged 6.51%, up from 6.50%. A year earlier the 30-year was at 6.22%.",
-        "The next reading comes out tomorrow, Thursday, December 17. MIAMI Realtors' release adds that national existing-home sales fell 14.7% from a year earlier in November to a 3.49 million annual pace, according to NAR, with a median price of $409,400."
+        "Freddie Mac's survey put the 30-year fixed rate at 7.23% on December 10, up from 7.21% the week before, with the 15-year at 6.51%. The Federal Reserve raised its target range by a quarter point to 4.00%-4.25% on December 9. The next Freddie Mac reading is scheduled for later today.",
+        "The Mortgage Bankers Association's latest report I could confirm, for the week ending December 4, showed purchase applications down 18% from a year earlier and the average 30-year contract rate at 7.35%. Adjustable-rate loans made up 11.8% of applications, the highest share since September 2025."
       ],
-      "take": "On a $400,000 loan, 7.23% means about $2,723 a month in principal and interest, versus about $2,455 at last year's 6.22%, a difference of roughly $268 a month (my calculation). On the $560,000 loan you would need to buy a $700,000 house with 20% down, the same gap is about $375 a month. I would not wait for a rate drop that may not come. Get pre-approved, compare lenders, and ask sellers for credits toward a rate buydown, which is a lever buyers actually have right now.",
+      "take": "The weekly move is small: on a $500,000 loan, 7.23% instead of 7.21% costs about $7 more a month in principal and interest (about $3,404 versus $3,397). I would not time my purchase around a few hundredths of a point. An adjustable loan can lower the first payment, but the rate resets later, so ask your lender to show the payment after the first adjustment before you decide. Seller credits toward a rate buydown are often worth more than a small price cut.",
       "sources": [
-        {"name": "Times Free Press (AP), Dec. 10", "url": "https://www.timesfreepress.com/news/2026/dec/10/the-average-us-30-year-mortgage-rate-rises-to-7-23-its-first-increase-in-three-weeks/"},
-        {"name": "24/7 Wall St., Dec. 11", "url": "https://247wallst.com/investing/2026/12/11/mortgage-rates-climb-to-7-23-a-full-point-above-last-year/"},
-        {"name": "Mortgage Professional America", "url": "https://www.mpamag.com/us/mortgage-industry/market-updates/mortgage-rates-barely-move-in-first-rise-in-three-weeks/600684"}
+        {"name": "The Mortgage Reports, Dec. 10 survey", "url": "https://themortgagereports.com/93895/mortgage-and-refinance-rates-today-july-30-2022"},
+        {"name": "Freddie Mac via Morningstar (Dec. 3 release)", "url": "https://www.morningstar.com/news/globe-newswire/9889565/mortgage-rates-hold-steady-at-721"},
+        {"name": "Mortgage News Daily, MBA weekly survey", "url": "https://mortgagenewsdaily.com/news/12112026-mortgage-applications-mba"}
+      ]
+    },
+    {
+      "tag": "Brazilian Buyers",
+      "headline": "The dollar holds near R$5.77, which keeps a Miami purchase expensive for buyers paid in reais",
+      "body": [
+        "The dollar closed at R$5.7733 on Monday, December 14, up 0.40% on the day, and at about R$5.77 on Tuesday, December 15, down roughly 0.03%. Brasil 61 reports the dollar is up 5.18% for the year, and Brazilian coverage tied Tuesday's calm to the central bank's meeting minutes, which kept the need for restrictive policy, and to a high Selic of 13.75%."
+      ],
+      "take": "At R$5.77, a $600,000 Miami condo costs about R$3.46 million before closing costs and taxes (that is $600,000 times 5.771, calculated for illustration). If you earn in reais, the exchange rate and the timing of your transfers matter as much as the sale price, so talk to a licensed currency or wire provider early and ask your attorney about the paperwork for moving money. Foreign buyers can usually buy with cash or with a foreign national loan, and I can walk you through both in Portuguese.",
+      "sources": [
+        {"name": "Brasil 61, Dec. 14 close", "url": "https://brasil61.com/n/dolar-fecha-a-r-5-77-e-euro-encerra-cotado-a-r-6-20-bras2617620"},
+        {"name": "Times Brasil (CNBC), Dec. 15 close", "url": "https://timesbrasil.com.br/brasil/economia-brasileira/dolar-termina-quase-estavel-a-r-577/"}
+      ]
+    },
+    {
+      "tag": "New Development",
+      "headline": "New condo towers keep launching: Brickell, Edgewater and Coconut Grove projects set prices from $1.65 million",
+      "body": [
+        "Condo Black Book's November roundup lists 75 Broadway in Brickell, a 52-story tower with 106 residences priced from $3 million and completion in 2029, and LILLI Miami in Edgewater, a 53-story tower with 117 homes from $1.65 million. Raffles Residences Coconut Grove will offer 35 residences from $4.5 million.",
+        "The same report says Faena Residences Miami closed an $817 million construction loan, the Residences at Mandarin Oriental, Miami broke ground on Brickell Key in October, and the north tower of Aria Reserve in Edgewater received its temporary certificate of occupancy, with closings underway."
+      ],
+      "take": "Pre-construction buyers are betting on completion dates two to four years away, so the questions that matter are the developer's track record, how much of the project has presold, how the deposits are held and what happens if the closing date slips. I will read the contract and the escrow terms with you before you sign, and I recommend a real estate attorney too. If you need to close sooner, finished and nearly finished buildings are worth comparing.",
+      "sources": [
+        {"name": "Condo Black Book, November 2026 Miami-Dade luxury preconstruction updates", "url": "https://www.condoblackbook.com/blog/november-2026-miami-dade-luxury-preconstruction-condo-updates"}
       ]
     }
   ],
   "faq": [
-    {"q": "What is the median home price in Miami-Dade right now?", "a": "According to MIAMI Realtors, the November 2026 median sale price was $700,000 for single-family homes (up 4.3% from a year earlier) and $397,490 for condos (up 0.63%)."},
-    {"q": "What are mortgage rates today in Miami?", "a": "Freddie Mac's national weekly average for a 30-year fixed mortgage was 7.23% on December 10, 2026, and 6.51% for a 15-year fixed. Your own rate depends on credit, down payment and loan type. The next weekly figure is due Thursday, December 17."},
-    {"q": "Is Miami a buyer's market or a seller's market?", "a": "It depends on the property type. MIAMI Realtors reports about 5.5 months of supply for single-family homes, which it calls a seller's market, and 13.1 months for condos, which it calls a buyer's market. A balanced market is generally six to nine months."},
-    {"q": "Can I use an FHA loan to buy a condo in Miami?", "a": "Only in an approved building. MIAMI Realtors cites HUD data showing just 21 of 2,397 condominium buildings in Miami-Dade, Broward and Palm Beach counties are approved for FHA loans, so ask your lender about the specific building before you make an offer."}
+    {"q": "What are mortgage rates today in Miami?", "a": "Freddie Mac's national weekly average for a 30-year fixed mortgage was 7.23% on December 10, 2026, and 6.51% for a 15-year fixed. Miami buyers get rates in line with national averages, and your rate depends on credit, down payment and loan type. Freddie Mac publishes the next weekly figure on Thursdays."},
+    {"q": "What does Florida's Amendment 3 change for Miami homeowners?", "a": "Starting January 1, 2027, the homestead exemption for non-school property taxes rises from $50,000 to $150,000, and to $250,000 in 2028. Your savings depend on your local tax rate, and local governments are projecting budget shortfalls. Lawmakers are expected to take up the details in the session that starts March 2, 2027."},
+    {"q": "When is the Florida homestead exemption deadline?", "a": "The deadline to file for a homestead exemption is March 1 of the tax year, and you must own and live in the home as your permanent residence on January 1. Check with the Miami-Dade Property Appraiser or an attorney for your situation."},
+    {"q": "Is the strong dollar a problem for Brazilian buyers in Miami?", "a": "A dollar near R$5.77 means a Miami purchase costs more in reais than it did earlier in the year, when the dollar was lower. Plan your transfers early, compare currency providers and confirm the rules with your bank and attorney."}
   ],
-  "bottomline": "Houses in Miami-Dade are more expensive and still scarce, condos are slowly gaining ground but carry more than a year of supply, and the luxury tier just set a record. With the 30-year rate at 7.23%, the best move for most buyers is to get pre-approved, negotiate on price and seller credits, and verify the building before making a condo offer.",
+  "bottomline": "Taxes, rates and currency are all moving at the same time. Homeowners should file their homestead exemption on time, buyers should compare total monthly cost instead of chasing the rate by a few hundredths of a point, and buyers paid in reais should plan their dollar transfers early. If you want me to run the numbers for a specific property, send me the address or the neighborhood and budget.",
   "pt_summary": [
-    "Os números de novembro em Miami-Dade (MIAMI Realtors): o preço mediano das casas chegou a US$ 700.000, alta de 4,3%, enquanto as vendas de casas caíram 11,9%. As vendas de condomínios subiram 3%, com mediana de US$ 397.490, e o número total de imóveis à venda ficou 5,9% menor que há um ano. As vendas acima de US$ 10 milhões chegaram a 249 em 2026, um recorde.",
-    "A taxa média de 30 anos está em 7,23% (Freddie Mac, 10 de dezembro). Para quem quer comprar um condomínio, o estoque equivale a 13,1 meses, o que dá espaço para negociar, mas só 21 de 2.397 prédios na região são aprovados para financiamento FHA. Antes de fazer uma oferta, vamos analisar o prédio e as opções de financiamento juntos, inclusive para quem compra do Brasil."
+    "A Emenda 3 da Flórida, aprovada em novembro com cerca de 62% dos votos, aumenta a isenção de homestead para US$ 150 mil em 2027 e US$ 250 mil em 2028. Miami-Dade estima uma perda de cerca de US$ 386 milhões em arrecadação no primeiro ano, e os detalhes devem ser decididos na sessão legislativa que começa em 2 de março. Se você compra a casa para morar, lembre-se do prazo de 1º de março para pedir o homestead.",
+    "A taxa média de 30 anos ficou em 7,23% (Freddie Mac, 10 de dezembro) e o dólar fechou perto de R$ 5,77 nesta semana. Isso significa que um imóvel de US$ 600 mil custa cerca de R$ 3,46 milhões, sem contar impostos e custos de fechamento. Fale comigo em português antes de planejar suas transferências."
   ]
 }
