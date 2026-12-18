@@ -1,6 +1,6 @@
 {
  "site": "https://realtorvini.com",
- "generated": "2026-12-17T10:57:49Z",
+ "generated": "2026-12-18T10:45:54Z",
  "files": [
   {
    "path": "404.html",
@@ -199,8 +199,8 @@
   },
   {
    "path": "blog/index.html",
-   "size": 10496,
-   "sha1": "a1492f1c8e5ebc820ac43efec7d4528a180920ec"
+   "size": 10488,
+   "sha1": "0ef098be8c8f0ae2624aea633db79e1af4c136f2"
   },
   {
    "path": "brazilian-realtor-miami.html",
@@ -759,8 +759,8 @@
   },
   {
    "path": "journal/articles.json",
-   "size": 6766,
-   "sha1": "04b0963f80bbb562b94bc8fb52b39efe2ff1d51b"
+   "size": 7206,
+   "sha1": "332f6361f4abc125645d67245a1e6e335d89cbca"
   },
   {
    "path": "journal/best-neighborhoods-miami-brazilian-families.html",
@@ -794,8 +794,8 @@
   },
   {
    "path": "journal/index.html",
-   "size": 17009,
-   "sha1": "3fee86373958d0da3860fd327ba9ae5c0d0e3ad8"
+   "size": 17260,
+   "sha1": "46a435ba71a6e4e6bd6f226c34737f2d4b75bc9d"
   },
   {
    "path": "journal/investing-in-miami-real-estate-brazilian-investors.html",
@@ -806,6 +806,11 @@
    "path": "journal/kendall-real-estate-guide-2026.html",
    "size": 17943,
    "sha1": "0b20be8980531b7816c2b8742cb1e905d7b3e305"
+  },
+  {
+   "path": "journal/miami-real-estate-2027-what-buyers-sellers-should-expect.html",
+   "size": 17592,
+   "sha1": "57122b5fce9957bc7fca92328545de1b58433991"
   },
   {
    "path": "journal/moving-to-miami-with-kids-schools-neighborhoods.html",
@@ -1394,8 +1399,8 @@
   },
   {
    "path": "sitemap.xml",
-   "size": 32858,
-   "sha1": "ae0b274d8ca58d49083e0d3cd36246039cb7b3d9"
+   "size": 33055,
+   "sha1": "617aacb53cd653be712e5e67c8dc7996c5c8fc1e"
   },
   {
    "path": "sync_site.py",
