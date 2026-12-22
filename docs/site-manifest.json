@@ -1,6 +1,6 @@
 {
  "site": "https://realtorvini.com",
- "generated": "2026-12-22T10:46:01Z",
+ "generated": "2026-12-22T10:52:51Z",
  "files": [
   {
    "path": "404.html",
@@ -34,13 +34,13 @@
   },
   {
    "path": "blog/daily/feed.xml",
-   "size": 17894,
-   "sha1": "45765550a37fd7a67efa552c4d5435038c3b5881"
+   "size": 17876,
+   "sha1": "5af909a6c7ae528691a74e49c207c940eacec380"
   },
   {
    "path": "blog/daily/index.html",
-   "size": 35956,
-   "sha1": "f80745d557ed0a7847d24ce7ebc3ac0da75b2e48"
+   "size": 36511,
+   "sha1": "a09ab86ae27b1f7f2efe97bd8719b3bc44f66be7"
   },
   {
    "path": "blog/daily/miami-real-estate-news-december-1-2026.html",
@@ -91,6 +91,11 @@
    "path": "blog/daily/miami-real-estate-news-december-21-2026.html",
    "size": 23928,
    "sha1": "c01b3e7d819b757fa6282fb29fcf2052dc439a2e"
+  },
+  {
+   "path": "blog/daily/miami-real-estate-news-december-22-2026.html",
+   "size": 24435,
+   "sha1": "da3b311a6df71b2d623d4bd2bf264bf5eba3b972"
   },
   {
    "path": "blog/daily/miami-real-estate-news-december-5-2026.html",
@@ -204,13 +209,13 @@
   },
   {
    "path": "blog/daily/posts.json",
-   "size": 15140,
-   "sha1": "74eccc4093f7118114f79b328d0678e93766efe2"
+   "size": 15579,
+   "sha1": "5a54982eb4fac2f968837a60a0e4071c3f49b90a"
   },
   {
    "path": "blog/index.html",
-   "size": 10515,
-   "sha1": "82ce1564d83d362411aaffa4b05b45e57303dd1f"
+   "size": 10458,
+   "sha1": "47dda5373a055f53a802a07bfeba62ffe20db843"
   },
   {
    "path": "brazilian-realtor-miami.html",
@@ -648,6 +653,11 @@
    "sha1": "4de3289a5b7a09b894b24fb33a24cc7f6226115e"
   },
   {
+   "path": "images/daily/2026-12-22.jpg",
+   "size": 82318,
+   "sha1": "3cb1ee9a2f960f3e7a499bc63ac877b4c97b841e"
+  },
+  {
    "path": "images/daily/pt-2026-11-11.jpg",
    "size": 84149,
    "sha1": "bbe5796be3b7b9871faf4bbc1a093c5fe56cc054"
@@ -819,13 +829,13 @@
   },
   {
    "path": "journal/home-inspection-miami-what-buyers-should-know.html",
-   "size": 19095,
-   "sha1": "76a56367e33846dc62cfe70c729d7b3d1dc5bc8b"
+   "size": 19142,
+   "sha1": "1088f08f5ac02f41fe2b52442a70448365e8b702"
   },
   {
    "path": "journal/index.html",
-   "size": 17921,
-   "sha1": "9940b2719d9a65c4d58f357994612b7821334374"
+   "size": 18301,
+   "sha1": "2ee98cb7c93338152a37b8fcec0b9423ed2a0653"
   },
   {
    "path": "journal/investing-in-miami-real-estate-brazilian-investors.html",
@@ -1434,8 +1444,8 @@
   },
   {
    "path": "sitemap.xml",
-   "size": 33819,
-   "sha1": "46222224d2fb34012878a62c5998474495bc7584"
+   "size": 34007,
+   "sha1": "f2193a91e42c7d496b750a74933ef957089e9de8"
   },
   {
    "path": "sync_site.py",
