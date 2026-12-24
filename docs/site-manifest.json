@@ -1,6 +1,6 @@
 {
  "site": "https://realtorvini.com",
- "generated": "2026-12-23T10:53:00Z",
+ "generated": "2026-12-24T10:45:45Z",
  "files": [
   {
    "path": "404.html",
@@ -219,8 +219,8 @@
   },
   {
    "path": "blog/index.html",
-   "size": 10503,
-   "sha1": "2240e8b3aa5e2c8f8d9aad88d17bb922deabeced"
+   "size": 10498,
+   "sha1": "cbce313387e83e330c578dc53cf16bb9b2590fd5"
   },
   {
    "path": "brazilian-realtor-miami.html",
@@ -804,13 +804,18 @@
   },
   {
    "path": "journal/articles.json",
-   "size": 7661,
-   "sha1": "62996f0c1a07b55c524d8de18498492d718995f5"
+   "size": 8072,
+   "sha1": "3d7b46e668abded1cc94dd62cbf0df4405b70f73"
   },
   {
    "path": "journal/best-neighborhoods-miami-brazilian-families.html",
    "size": 20426,
    "sha1": "0ec4e37929619ac91c87af28b03d34f9ca8eceb1"
+  },
+  {
+   "path": "journal/brickell-buyers-guide-2026.html",
+   "size": 18285,
+   "sha1": "9fd0efe65cfbe912a45f71016330828c03ceb4f0"
   },
   {
    "path": "journal/buying-a-home-in-miami-during-the-holidays.html",
@@ -844,8 +849,8 @@
   },
   {
    "path": "journal/index.html",
-   "size": 18301,
-   "sha1": "2ee98cb7c93338152a37b8fcec0b9423ed2a0653"
+   "size": 18498,
+   "sha1": "531f0c0174b1c14345c3be12b4e30784b082c0a0"
   },
   {
    "path": "journal/investing-in-miami-real-estate-brazilian-investors.html",
@@ -1454,8 +1459,8 @@
   },
   {
    "path": "sitemap.xml",
-   "size": 34194,
-   "sha1": "560848b09757a605e49b122c70cd439982826da2"
+   "size": 34361,
+   "sha1": "23f2c41c57790fdf3fb58e86c702a3ed6f73e91d"
   },
   {
    "path": "sync_site.py",
