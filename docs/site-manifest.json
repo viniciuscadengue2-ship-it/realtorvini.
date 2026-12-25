@@ -1,6 +1,6 @@
 {
  "site": "https://realtorvini.com",
- "generated": "2026-12-24T10:57:58Z",
+ "generated": "2026-12-25T10:52:58Z",
  "files": [
   {
    "path": "404.html",
@@ -34,13 +34,13 @@
   },
   {
    "path": "blog/daily/feed.xml",
-   "size": 17949,
-   "sha1": "d56a3d6a4d6e012e2b464394d02f25bf7fb0ecb6"
+   "size": 18007,
+   "sha1": "d17299a2af2f0e43d33a15a84f6e6957d6fb0c9d"
   },
   {
    "path": "blog/daily/index.html",
-   "size": 37700,
-   "sha1": "538c33d1c45d5eba6fa3054bfd1ed8cab86ca078"
+   "size": 38324,
+   "sha1": "64d6fe6627ec6bd6939a1f59e8a785100f0044d3"
   },
   {
    "path": "blog/daily/miami-real-estate-news-december-1-2026.html",
@@ -106,6 +106,11 @@
    "path": "blog/daily/miami-real-estate-news-december-24-2026.html",
    "size": 25358,
    "sha1": "f3e4ce560cb71ade763a0617e9c584b747a5925f"
+  },
+  {
+   "path": "blog/daily/miami-real-estate-news-december-25-2026.html",
+   "size": 25281,
+   "sha1": "2d33b6c4ef954e55f131ab3577f5310c4af889b4"
   },
   {
    "path": "blog/daily/miami-real-estate-news-december-5-2026.html",
@@ -219,13 +224,13 @@
   },
   {
    "path": "blog/daily/posts.json",
-   "size": 16551,
-   "sha1": "8340464d3bde217b3f88a0dc1ad203958ec2966f"
+   "size": 17064,
+   "sha1": "e32431eaf8472e2c20188304df5cc2d64a9e5597"
   },
   {
    "path": "blog/index.html",
-   "size": 10487,
-   "sha1": "a672b8f60f590859bcb31a97125ff0e246507f15"
+   "size": 10522,
+   "sha1": "996e6c47178db6bf742687f69a6089f7df7aa03e"
   },
   {
    "path": "brazilian-realtor-miami.html",
@@ -255,7 +260,7 @@
   {
    "path": "data/market.json",
    "size": 95,
-   "sha1": "1fc7a495556604790b39d3d3456a2fa4a7640268"
+   "sha1": "f1c6ad8050499368badb2273de096909befb56ba"
   },
   {
    "path": "es/barrios/aventura/index.html",
@@ -678,6 +683,11 @@
    "sha1": "490988203ca0f4fd1f1c6641211e3d55699a241c"
   },
   {
+   "path": "images/daily/2026-12-25.jpg",
+   "size": 99482,
+   "sha1": "306ea1603f33377640d4b04dd38f02832d06a7c0"
+  },
+  {
    "path": "images/daily/pt-2026-11-11.jpg",
    "size": 84149,
    "sha1": "bbe5796be3b7b9871faf4bbc1a093c5fe56cc054"
@@ -706,6 +716,11 @@
    "path": "images/daily/pt-2026-12-18.jpg",
    "size": 97817,
    "sha1": "bdef470642e2c5f00200f843829e55e25ed13a57"
+  },
+  {
+   "path": "images/daily/pt-2026-12-25.jpg",
+   "size": 97911,
+   "sha1": "1196abf83c079eaa49f17756a7ccdb12974b8163"
   },
   {
    "path": "images/favicon.svg",
@@ -1414,8 +1429,8 @@
   },
   {
    "path": "pt/mercado/index.html",
-   "size": 13050,
-   "sha1": "65d10d3e2af5b692fb1b8a9c176cbc1dd8243a26"
+   "size": 14029,
+   "sha1": "adb53966fe22688c3ba819817b21e8b6178e2806"
   },
   {
    "path": "pt/mercado/mercado-imobiliario-miami-semana-11-de-dezembro-de-2026.html",
@@ -1443,14 +1458,19 @@
    "sha1": "253208d87e59b858ed7cafcc394c32e08b6bc31d"
   },
   {
+   "path": "pt/mercado/mercado-imobiliario-miami-semana-25-de-dezembro-de-2026.html",
+   "size": 25031,
+   "sha1": "ae1961a0901debc7f4cc0d261f8c9c6d7ee1c2b3"
+  },
+  {
    "path": "pt/mercado/mercado-imobiliario-miami-semana-30-de-novembro-de-2026.html",
    "size": 23777,
    "sha1": "89f505c3c6f038356515c98a8dfb65a41e5bf25e"
   },
   {
    "path": "pt/mercado/posts.json",
-   "size": 3103,
-   "sha1": "dbca6272cfc5ed0404629312f3d8b136d03937e5"
+   "size": 3656,
+   "sha1": "785de6a78439de727c95409cf0ce3f16c86fbc1d"
   },
   {
    "path": "robots.txt",
@@ -1469,8 +1489,8 @@
   },
   {
    "path": "sitemap.xml",
-   "size": 34549,
-   "sha1": "08fbdc1e83a0621412ca906c62eb9a3ecf16e847"
+   "size": 34939,
+   "sha1": "e347dbbc41a022a0b7b3738b2682bf12c60d6755"
   },
   {
    "path": "sync_site.py",
