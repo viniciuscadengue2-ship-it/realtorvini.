@@ -1,6 +1,6 @@
 {
  "site": "https://realtorvini.com",
- "generated": "2026-12-25T10:52:58Z",
+ "generated": "2026-12-26T18:25:05Z",
  "files": [
   {
    "path": "404.html",
@@ -34,13 +34,13 @@
   },
   {
    "path": "blog/daily/feed.xml",
-   "size": 18007,
-   "sha1": "d17299a2af2f0e43d33a15a84f6e6957d6fb0c9d"
+   "size": 18090,
+   "sha1": "f01d2a8c842b30c720082e25baf132602aa2f537"
   },
   {
    "path": "blog/daily/index.html",
-   "size": 38324,
-   "sha1": "64d6fe6627ec6bd6939a1f59e8a785100f0044d3"
+   "size": 38978,
+   "sha1": "a9e367e956f29ae7205d291392742424d73c2278"
   },
   {
    "path": "blog/daily/miami-real-estate-news-december-1-2026.html",
@@ -111,6 +111,11 @@
    "path": "blog/daily/miami-real-estate-news-december-25-2026.html",
    "size": 25281,
    "sha1": "2d33b6c4ef954e55f131ab3577f5310c4af889b4"
+  },
+  {
+   "path": "blog/daily/miami-real-estate-news-december-26-2026.html",
+   "size": 25745,
+   "sha1": "47f5020650d7cdf0718539858258014baa7250ed"
   },
   {
    "path": "blog/daily/miami-real-estate-news-december-5-2026.html",
@@ -224,13 +229,13 @@
   },
   {
    "path": "blog/daily/posts.json",
-   "size": 17064,
-   "sha1": "e32431eaf8472e2c20188304df5cc2d64a9e5597"
+   "size": 17587,
+   "sha1": "0e6875d796dd83fdf1c0c3a0d1b2621eff53593b"
   },
   {
    "path": "blog/index.html",
-   "size": 10522,
-   "sha1": "996e6c47178db6bf742687f69a6089f7df7aa03e"
+   "size": 10552,
+   "sha1": "50224e8122342a3663763ca1e092f07d5960b507"
   },
   {
    "path": "brazilian-realtor-miami.html",
@@ -686,6 +691,11 @@
    "path": "images/daily/2026-12-25.jpg",
    "size": 99482,
    "sha1": "306ea1603f33377640d4b04dd38f02832d06a7c0"
+  },
+  {
+   "path": "images/daily/2026-12-26.jpg",
+   "size": 101590,
+   "sha1": "cf3ec3fa0e3d611181d09b741153c756fe94df78"
   },
   {
    "path": "images/daily/pt-2026-11-11.jpg",
@@ -1489,8 +1499,8 @@
   },
   {
    "path": "sitemap.xml",
-   "size": 34939,
-   "sha1": "e347dbbc41a022a0b7b3738b2682bf12c60d6755"
+   "size": 35126,
+   "sha1": "be4d244e7cda1cf578e4aaf545ebfcb567d0940d"
   },
   {
    "path": "sync_site.py",
