@@ -1,6 +1,6 @@
 {
  "site": "https://realtorvini.com",
- "generated": "2026-12-26T18:25:05Z",
+ "generated": "2026-12-26T18:32:52Z",
  "files": [
   {
    "path": "404.html",
@@ -234,8 +234,8 @@
   },
   {
    "path": "blog/index.html",
-   "size": 10552,
-   "sha1": "50224e8122342a3663763ca1e092f07d5960b507"
+   "size": 10581,
+   "sha1": "d81558261bc6870a2b945d2e17a90a480e533a08"
   },
   {
    "path": "brazilian-realtor-miami.html",
@@ -839,8 +839,8 @@
   },
   {
    "path": "journal/articles.json",
-   "size": 8072,
-   "sha1": "3d7b46e668abded1cc94dd62cbf0df4405b70f73"
+   "size": 8565,
+   "sha1": "066babfc36d7128a0a7d058a90bad788e68c4ad9"
   },
   {
    "path": "journal/best-neighborhoods-miami-brazilian-families.html",
@@ -884,8 +884,8 @@
   },
   {
    "path": "journal/index.html",
-   "size": 18878,
-   "sha1": "961a236ed023755b04c3e9793c555f7ba8657aea"
+   "size": 19560,
+   "sha1": "8ca3a6521913be6d96bdaa3869104883a83798fe"
   },
   {
    "path": "journal/investing-in-miami-real-estate-brazilian-investors.html",
@@ -906,6 +906,11 @@
    "path": "journal/moving-to-miami-with-kids-schools-neighborhoods.html",
    "size": 17209,
    "sha1": "14cb8d2c1d14d7504aeee5541e559278f5f8680a"
+  },
+  {
+   "path": "journal/rate-buydowns-points-credits-explained.html",
+   "size": 18380,
+   "sha1": "36c7cb47263be188bb71de43b8127ea65420e35f"
   },
   {
    "path": "journal/relocating-to-miami-from-brazil.html",
@@ -1499,8 +1504,8 @@
   },
   {
    "path": "sitemap.xml",
-   "size": 35126,
-   "sha1": "be4d244e7cda1cf578e4aaf545ebfcb567d0940d"
+   "size": 35305,
+   "sha1": "e10b973b7e90761a7bce29ed82a8076087a2dc61"
   },
   {
    "path": "sync_site.py",
