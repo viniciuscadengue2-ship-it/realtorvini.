@@ -1,6 +1,6 @@
 {
  "site": "https://realtorvini.com",
- "generated": "2026-12-26T18:32:52Z",
+ "generated": "2026-12-28T10:45:57Z",
  "files": [
   {
    "path": "404.html",
@@ -234,8 +234,8 @@
   },
   {
    "path": "blog/index.html",
-   "size": 10581,
-   "sha1": "d81558261bc6870a2b945d2e17a90a480e533a08"
+   "size": 10573,
+   "sha1": "f776f2ee9c3c295fca3abc5e93c5a27ace7858c4"
   },
   {
    "path": "brazilian-realtor-miami.html",
@@ -839,8 +839,8 @@
   },
   {
    "path": "journal/articles.json",
-   "size": 8565,
-   "sha1": "066babfc36d7128a0a7d058a90bad788e68c4ad9"
+   "size": 9056,
+   "sha1": "841054ec02c9136a896267f22ef49906261fe0d6"
   },
   {
    "path": "journal/best-neighborhoods-miami-brazilian-families.html",
@@ -878,14 +878,19 @@
    "sha1": "090edab22cc4623a5a31967837514837663d1f6f"
   },
   {
+   "path": "journal/from-junior-college-all-american-to-miami-realtor.html",
+   "size": 14878,
+   "sha1": "0ef58b0d0b35c08cd90109767036f2177837b85b"
+  },
+  {
    "path": "journal/home-inspection-miami-what-buyers-should-know.html",
    "size": 19142,
    "sha1": "1088f08f5ac02f41fe2b52442a70448365e8b702"
   },
   {
    "path": "journal/index.html",
-   "size": 19560,
-   "sha1": "8ca3a6521913be6d96bdaa3869104883a83798fe"
+   "size": 19863,
+   "sha1": "bfe737730d67069d00f118f1dbec25c1e05293a0"
   },
   {
    "path": "journal/investing-in-miami-real-estate-brazilian-investors.html",
@@ -1504,8 +1509,8 @@
   },
   {
    "path": "sitemap.xml",
-   "size": 35305,
-   "sha1": "e10b973b7e90761a7bce29ed82a8076087a2dc61"
+   "size": 35495,
+   "sha1": "a38786b0c879de043eb4ee2520237c0e2e91c12f"
   },
   {
    "path": "sync_site.py",
