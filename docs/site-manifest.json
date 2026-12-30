@@ -1,6 +1,6 @@
 {
  "site": "https://realtorvini.com",
- "generated": "2026-12-29T10:51:53Z",
+ "generated": "2026-12-30T10:45:56Z",
  "files": [
   {
    "path": "404.html",
@@ -244,8 +244,8 @@
   },
   {
    "path": "blog/index.html",
-   "size": 10510,
-   "sha1": "db5458b15aff3f7f6378daab41df310eb0ae4fc3"
+   "size": 10480,
+   "sha1": "c9ba1eeab9e87a0ec0f8ed5e6facd4afdbd1053d"
   },
   {
    "path": "brazilian-realtor-miami.html",
@@ -859,8 +859,8 @@
   },
   {
    "path": "journal/articles.json",
-   "size": 9056,
-   "sha1": "841054ec02c9136a896267f22ef49906261fe0d6"
+   "size": 9509,
+   "sha1": "5772837944b5bac9bef48f517366d34bff2abcbf"
   },
   {
    "path": "journal/best-neighborhoods-miami-brazilian-families.html",
@@ -908,9 +908,14 @@
    "sha1": "1088f08f5ac02f41fe2b52442a70448365e8b702"
   },
   {
+   "path": "journal/how-to-price-miami-home-first-two-weeks.html",
+   "size": 17669,
+   "sha1": "59d58e7905d39a42fb1fbe5f52dbf0877a31abef"
+  },
+  {
    "path": "journal/index.html",
-   "size": 20243,
-   "sha1": "15d92c4db58adbb79942d1192b5f30750b24c2a7"
+   "size": 20522,
+   "sha1": "dc96edc6a85b11914456a352d9851e20c20bcd9a"
   },
   {
    "path": "journal/investing-in-miami-real-estate-brazilian-investors.html",
@@ -1529,8 +1534,8 @@
   },
   {
    "path": "sitemap.xml",
-   "size": 35871,
-   "sha1": "2b70b2aefe78d72c7b4a28dabb251679fd92c245"
+   "size": 36051,
+   "sha1": "9b0c462cb8002d7b6a3d1529af2a8e998db29381"
   },
   {
    "path": "sync_site.py",
