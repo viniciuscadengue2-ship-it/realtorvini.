@@ -1,6 +1,6 @@
 {
  "site": "https://realtorvini.com",
- "generated": "2026-12-30T10:58:39Z",
+ "generated": "2026-12-31T10:52:02Z",
  "files": [
   {
    "path": "404.html",
@@ -34,13 +34,13 @@
   },
   {
    "path": "blog/daily/feed.xml",
-   "size": 18179,
-   "sha1": "9eff359812a9b855e977c9afb2e01e71efe8251f"
+   "size": 18173,
+   "sha1": "54a1b3016b06ae2e358d42063cb2f7ba4463f691"
   },
   {
    "path": "blog/daily/index.html",
-   "size": 40762,
-   "sha1": "3d21d6d784b06a7a1d1550415a3e306c46a1ea7a"
+   "size": 41317,
+   "sha1": "cd4565c1d374a4259a985abae5de00f9b5b46f10"
   },
   {
    "path": "blog/daily/miami-real-estate-news-december-1-2026.html",
@@ -131,6 +131,11 @@
    "path": "blog/daily/miami-real-estate-news-december-30-2026.html",
    "size": 24068,
    "sha1": "9a6cbf535d3994a646fde5f75d162493c6c50534"
+  },
+  {
+   "path": "blog/daily/miami-real-estate-news-december-31-2026.html",
+   "size": 26872,
+   "sha1": "2b5e7fccc68d14d9df8b3b12735bd90f02fbd60a"
   },
   {
    "path": "blog/daily/miami-real-estate-news-december-5-2026.html",
@@ -244,13 +249,13 @@
   },
   {
    "path": "blog/daily/posts.json",
-   "size": 19043,
-   "sha1": "fc6022c9adbe01ba206495bc2c0e0ec86ee6e3ec"
+   "size": 19492,
+   "sha1": "270b2dc8cc781ce1cc98af43138a793ea459d1e8"
   },
   {
    "path": "blog/index.html",
-   "size": 10492,
-   "sha1": "6bebac19d556892a97fefae368da94b5d4e21ff3"
+   "size": 10444,
+   "sha1": "98d954f93fc4f0e2e0447afa856385be2576e11b"
   },
   {
    "path": "brazilian-realtor-miami.html",
@@ -499,8 +504,8 @@
   },
   {
    "path": "es/index.html",
-   "size": 20462,
-   "sha1": "9917461654466b717fdb4ab36754d88ce8aa7eb3"
+   "size": 21066,
+   "sha1": "e69347da7ec47241a569b3b133c01ec008f01920"
   },
   {
    "path": "espanol/index.html",
@@ -726,6 +731,11 @@
    "path": "images/daily/2026-12-30.jpg",
    "size": 99279,
    "sha1": "23b2807dabc4ba2091eb9b2f1d52b8cd32806ca4"
+  },
+  {
+   "path": "images/daily/2026-12-31.jpg",
+   "size": 87051,
+   "sha1": "66dbb3f50c43067f298a2cf42bc40bb5147f7bb8"
   },
   {
    "path": "images/daily/pt-2026-11-11.jpg",
@@ -1479,8 +1489,8 @@
   },
   {
    "path": "pt/index.html",
-   "size": 24069,
-   "sha1": "7e10f4b995f20bbb19ce5a9dfa5449ec929497fd"
+   "size": 24694,
+   "sha1": "b1f0994aabd91bc76e5bf550e3a336901dffc7cb"
   },
   {
    "path": "pt/mercado/index.html",
@@ -1544,8 +1554,8 @@
   },
   {
    "path": "sitemap.xml",
-   "size": 36239,
-   "sha1": "9f56725a188b1a534de7b4f836f9031b3bdb48f5"
+   "size": 36426,
+   "sha1": "5465af680dd3344d0a7afbf9efeaee0703b8aee6"
   },
   {
    "path": "sync_site.py",
