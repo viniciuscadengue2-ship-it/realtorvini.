@@ -1,6 +1,6 @@
 {
  "site": "https://realtorvini.com",
- "generated": "2026-12-31T10:52:02Z",
+ "generated": "2027-01-01T11:00:05Z",
  "files": [
   {
    "path": "404.html",
@@ -34,13 +34,13 @@
   },
   {
    "path": "blog/daily/feed.xml",
-   "size": 18173,
-   "sha1": "54a1b3016b06ae2e358d42063cb2f7ba4463f691"
+   "size": 18150,
+   "sha1": "e0480d952456374beb50a67fe643344eb11456db"
   },
   {
    "path": "blog/daily/index.html",
-   "size": 41317,
-   "sha1": "cd4565c1d374a4259a985abae5de00f9b5b46f10"
+   "size": 41871,
+   "sha1": "69b075015128390efd9c326a285ae55970799a00"
   },
   {
    "path": "blog/daily/miami-real-estate-news-december-1-2026.html",
@@ -158,6 +158,11 @@
    "sha1": "10f7135354a257dd643effdd5e12c26ffda5002e"
   },
   {
+   "path": "blog/daily/miami-real-estate-news-january-1-2027.html",
+   "size": 25634,
+   "sha1": "7fad3ce54d266165635d212d0f74237ff03e5d12"
+  },
+  {
    "path": "blog/daily/miami-real-estate-news-november-11-2026.html",
    "size": 23195,
    "sha1": "6d74c3f7a17ea079a9dc8e3fea7408ee264f6034"
@@ -249,13 +254,13 @@
   },
   {
    "path": "blog/daily/posts.json",
-   "size": 19492,
-   "sha1": "270b2dc8cc781ce1cc98af43138a793ea459d1e8"
+   "size": 19939,
+   "sha1": "acb1e4bd64cc7867f9448bff58c228b6f165cea9"
   },
   {
    "path": "blog/index.html",
-   "size": 10444,
-   "sha1": "98d954f93fc4f0e2e0447afa856385be2576e11b"
+   "size": 10517,
+   "sha1": "38dde1acf87ecf60ea62fc922d0eeb11c85b6c45"
   },
   {
    "path": "brazilian-realtor-miami.html",
@@ -285,7 +290,7 @@
   {
    "path": "data/market.json",
    "size": 95,
-   "sha1": "f1c6ad8050499368badb2273de096909befb56ba"
+   "sha1": "d5aac020243f42934e27f660259f9dbaa9ab34ae"
   },
   {
    "path": "es/barrios/aventura/index.html",
@@ -738,6 +743,11 @@
    "sha1": "66dbb3f50c43067f298a2cf42bc40bb5147f7bb8"
   },
   {
+   "path": "images/daily/2027-01-01.jpg",
+   "size": 86107,
+   "sha1": "7d1266aadf67041eb7f681359efa7f5a5e48e760"
+  },
+  {
    "path": "images/daily/pt-2026-11-11.jpg",
    "size": 84149,
    "sha1": "bbe5796be3b7b9871faf4bbc1a093c5fe56cc054"
@@ -771,6 +781,11 @@
    "path": "images/daily/pt-2026-12-25.jpg",
    "size": 97911,
    "sha1": "1196abf83c079eaa49f17756a7ccdb12974b8163"
+  },
+  {
+   "path": "images/daily/pt-2027-01-01.jpg",
+   "size": 85186,
+   "sha1": "ce86fcd89ea1653483b3e692f22476e9574c4dd7"
   },
   {
    "path": "images/favicon.svg",
@@ -879,8 +894,8 @@
   },
   {
    "path": "journal/articles.json",
-   "size": 9509,
-   "sha1": "5772837944b5bac9bef48f517366d34bff2abcbf"
+   "size": 10012,
+   "sha1": "fbfbf9ba85a61be536fac2844c2fccf73a6ade96"
   },
   {
    "path": "journal/best-neighborhoods-miami-brazilian-families.html",
@@ -896,6 +911,11 @@
    "path": "journal/buying-a-home-in-miami-during-the-holidays.html",
    "size": 14462,
    "sha1": "aef3737c3f7acebf6ef1789fc45cd25fad377dff"
+  },
+  {
+   "path": "journal/buying-miami-home-from-latin-america-remote-closing.html",
+   "size": 18618,
+   "sha1": "da494a8d084d5efc84d96e5725f946dfa234181f"
   },
   {
    "path": "journal/coral-gables-real-estate-guide-2026.html",
@@ -934,8 +954,8 @@
   },
   {
    "path": "journal/index.html",
-   "size": 20902,
-   "sha1": "b1ac20c7f4d854132ffcafd8eb2e2b201d9709ef"
+   "size": 21186,
+   "sha1": "f75867e18acfb3671d81fb6fabc8bcd2054b56ea"
   },
   {
    "path": "journal/investing-in-miami-real-estate-brazilian-investors.html",
@@ -1494,8 +1514,13 @@
   },
   {
    "path": "pt/mercado/index.html",
-   "size": 14029,
-   "sha1": "adb53966fe22688c3ba819817b21e8b6178e2806"
+   "size": 14941,
+   "sha1": "a747f08628d38b19f12abd8c0d2f6d9ba178c9d2"
+  },
+  {
+   "path": "pt/mercado/mercado-imobiliario-miami-semana-1-de-janeiro-de-2027.html",
+   "size": 22989,
+   "sha1": "24b0087023f528710db9960ff14e531e6050319f"
   },
   {
    "path": "pt/mercado/mercado-imobiliario-miami-semana-11-de-dezembro-de-2026.html",
@@ -1534,8 +1559,8 @@
   },
   {
    "path": "pt/mercado/posts.json",
-   "size": 3656,
-   "sha1": "785de6a78439de727c95409cf0ce3f16c86fbc1d"
+   "size": 4145,
+   "sha1": "ca290da0e92ad1172a58888ef045e4edd56d7c02"
   },
   {
    "path": "robots.txt",
@@ -1554,8 +1579,8 @@
   },
   {
    "path": "sitemap.xml",
-   "size": 36426,
-   "sha1": "5465af680dd3344d0a7afbf9efeaee0703b8aee6"
+   "size": 37005,
+   "sha1": "83d5a8cb6327d676b50ee419cee24294084ee690"
   },
   {
    "path": "sync_site.py",
